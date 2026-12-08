@@ -1,0 +1,2802 @@
+co_trong_top10,chon_dung,nhom,i
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,0
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,3
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,4
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,5
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,6
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,7
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,8
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,9
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,10
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,11
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,12
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,13
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,14
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,15
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,16
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,17
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,18
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,19
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,20
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,21
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,22
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,23
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,24
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,25
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,26
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,27
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,28
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,29
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,30
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,31
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,32
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,33
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,34
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,35
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,36
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,37
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,38
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,39
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,40
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,41
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,42
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,43
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,44
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,45
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,46
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,47
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,48
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,49
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,50
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,51
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,52
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,53
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,54
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,55
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,56
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,57
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,58
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,59
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,60
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,61
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,62
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,63
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,64
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,65
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,66
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,67
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,68
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,69
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,70
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,71
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,72
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,73
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,74
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,75
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,76
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,77
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,78
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,79
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,80
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,81
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,82
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,83
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,84
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,85
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,86
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,87
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,88
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,89
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,90
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,91
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,92
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,93
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,94
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,95
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,96
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,97
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,98
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,99
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,100
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,101
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,102
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,103
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,104
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,105
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,106
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,107
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,108
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,109
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,110
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,111
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,112
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,113
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,114
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,115
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,116
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,117
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,118
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,119
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,120
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,121
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,122
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,123
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,124
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,125
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,126
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,127
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,128
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,129
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,130
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,131
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,132
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,133
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,134
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,135
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,136
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,137
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,138
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,139
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,140
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,141
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,142
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,143
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,144
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,145
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,146
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,147
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,148
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,149
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,150
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,151
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,152
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,153
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,154
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,155
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,156
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,157
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,158
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,159
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,160
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,161
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,162
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,163
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,164
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,165
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,166
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,167
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,168
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,169
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,170
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,171
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,172
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,173
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,174
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,175
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,176
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,177
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,178
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,179
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,180
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,181
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,182
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,183
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,184
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,185
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,186
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,187
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,188
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,189
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,190
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,191
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,192
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,193
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,194
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,195
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,196
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,197
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,198
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,199
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,200
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,201
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,202
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,203
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,204
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,205
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,206
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,207
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,208
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,209
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,210
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,211
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,212
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,213
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,214
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,215
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,216
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,217
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,218
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,219
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,220
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,221
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,222
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,223
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,224
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,225
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,226
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,227
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,228
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,229
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,230
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,231
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,232
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,233
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,234
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,235
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,236
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,237
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,238
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,239
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,240
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,241
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,242
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,243
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,244
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,245
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,246
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,247
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,248
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,249
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,250
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,251
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,252
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,253
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,254
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,255
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,256
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,257
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,258
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,259
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,260
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,261
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,262
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,263
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,264
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,265
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,266
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,267
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,268
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,269
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,270
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,271
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,272
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,273
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,274
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,275
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,276
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,277
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,278
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,279
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,280
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,281
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,282
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,283
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,284
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,285
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,286
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,287
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,288
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,289
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,290
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,291
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,292
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,293
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,294
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,295
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,296
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,297
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,298
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,299
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,300
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,301
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,302
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,303
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,304
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,305
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,306
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,307
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,308
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,309
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,310
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,311
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,312
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,313
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,314
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,315
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,316
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,317
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,318
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,319
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,320
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,321
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,322
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,323
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,324
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,325
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,326
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,327
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,328
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,329
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,330
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,331
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,332
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,333
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,334
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,335
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,336
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,337
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,338
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,339
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,340
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,341
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,342
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,343
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,344
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,345
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,346
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,347
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,348
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,349
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,350
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,351
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,352
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,353
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,354
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,355
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,356
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,357
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,358
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,359
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,360
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,361
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,362
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,363
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,364
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,365
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,366
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,367
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,368
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,369
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,370
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,371
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,372
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,373
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,374
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,375
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,376
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,377
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,378
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,379
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,380
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,381
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,382
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,383
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,384
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,385
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,386
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,387
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,388
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,389
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,390
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,391
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,392
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,393
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,394
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,395
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,396
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,397
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,398
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,399
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,400
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,401
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,402
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,403
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,404
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,405
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,406
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,407
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,408
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,409
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,410
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,411
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,412
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,413
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,414
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,415
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,416
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,417
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,418
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,419
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,420
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,421
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,422
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,423
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,424
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,425
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,426
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,427
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,428
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,429
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,430
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,431
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,432
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,433
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,434
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,435
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,436
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,437
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,438
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,439
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,440
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,441
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,442
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,443
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,444
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,445
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,446
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,447
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,448
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,449
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,450
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,451
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,452
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,453
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,454
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,455
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,456
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,457
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,458
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,459
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,460
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,461
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,462
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,463
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,464
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,465
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,466
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,467
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,468
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,469
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,470
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,471
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,472
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,473
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,474
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,475
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,476
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,477
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,478
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,479
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,480
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,481
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,482
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,483
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,484
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,485
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,486
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,487
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,488
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,489
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,490
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,491
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,492
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,493
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,494
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,495
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,496
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,497
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,498
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,499
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,500
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,501
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,502
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,503
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,504
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,505
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,506
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,507
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,508
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,509
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,510
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,511
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,512
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,513
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,514
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,515
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,516
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,517
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,518
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,519
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,520
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,521
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,522
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,523
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,524
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,525
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,526
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,527
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,528
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,529
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,530
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,531
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,532
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,533
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,534
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,535
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,536
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,537
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,538
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,539
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,540
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,541
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,542
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,543
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,544
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,545
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,546
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,547
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,548
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,549
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,550
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,551
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,552
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,553
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,554
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,555
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,556
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,557
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,558
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,559
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,560
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,561
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,562
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,563
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,564
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,565
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,566
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,567
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,568
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,569
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,570
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,571
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,572
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,573
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,574
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,575
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,576
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,577
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,578
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,579
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,580
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,581
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,582
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,583
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,584
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,585
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,586
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,587
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,588
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,589
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,590
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,591
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,592
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,593
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,594
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,595
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,596
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,597
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,598
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,599
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,600
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,601
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,602
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,603
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,604
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,605
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,606
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,607
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,608
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,609
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,610
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,611
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,612
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,613
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,614
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,615
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,616
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,617
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,618
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,619
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,620
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,621
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,622
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,623
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,624
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,625
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,626
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,627
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,628
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,629
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,630
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,631
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,632
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,633
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,634
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,635
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,636
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,637
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,638
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,639
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,640
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,641
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,642
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,643
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,644
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,645
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,646
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,647
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,648
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,649
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,650
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,651
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,652
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,653
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,654
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,655
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,656
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,657
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,658
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,659
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,660
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,661
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,662
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,663
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,664
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,665
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,666
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,667
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,668
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,669
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,670
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,671
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,672
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,673
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,674
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,675
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,676
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,677
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,678
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,679
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,680
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,681
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,682
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,683
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,684
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,685
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,686
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,687
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,688
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,689
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,690
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,691
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,692
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,693
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,694
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,695
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,696
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,697
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,698
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,699
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,700
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,701
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,702
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,703
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,704
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,705
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,706
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,707
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,708
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,709
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,710
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,711
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,712
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,713
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,714
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,715
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,716
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,717
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,718
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,719
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,720
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,721
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,722
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,723
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,724
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,725
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,726
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,727
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,728
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,729
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,730
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,731
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,732
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,733
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,734
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,735
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,736
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,737
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,738
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,739
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,740
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,741
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,742
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,743
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,744
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,745
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,746
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,747
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,748
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,749
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,750
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,751
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,752
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,753
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,754
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,755
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,756
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,757
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,758
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,759
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,760
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,761
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,762
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,763
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,764
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,765
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,766
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,767
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,768
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,769
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,770
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,771
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,772
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,773
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,774
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,775
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,776
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,777
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,778
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,779
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,780
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,781
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,782
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,783
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,784
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,785
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,786
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,787
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,788
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,789
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,790
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,791
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,792
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,793
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,794
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,795
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,796
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,797
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,798
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,799
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,800
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,801
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,802
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,803
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,804
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,805
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,806
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,807
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,808
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,809
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,810
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,811
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,812
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,813
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,814
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,815
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,816
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,817
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,818
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,819
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,820
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,821
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,822
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,823
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,824
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,825
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,826
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,827
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,828
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,829
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,830
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,831
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,832
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,833
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,834
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,835
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,836
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,837
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,838
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,839
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,840
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,841
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,842
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,843
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,844
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,845
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,846
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,847
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,848
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,849
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,850
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,851
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,852
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,853
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,854
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,855
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,856
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,857
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,858
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,859
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,860
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,861
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,862
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,863
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,864
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,865
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,866
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,867
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,868
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,869
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,870
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,871
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,872
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,873
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,874
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,875
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,876
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,877
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,878
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,879
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,880
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,881
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,882
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,883
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,884
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,885
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,886
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,887
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,888
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,889
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,890
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,891
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,892
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,893
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,894
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,895
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,896
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,897
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,898
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,899
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,900
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,901
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,902
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,903
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,904
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,905
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,906
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,907
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,908
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,909
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,910
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,911
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,912
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,913
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,914
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,915
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,916
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,917
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,918
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,919
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,920
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,921
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,922
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,923
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,924
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,925
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,926
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,927
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,928
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,929
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,930
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,931
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,932
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,933
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,934
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,935
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,936
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,937
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,938
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,939
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,940
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,941
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,942
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,943
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,944
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,945
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,946
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,947
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,948
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,949
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,950
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,951
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,952
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,953
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,954
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,955
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,956
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,957
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,958
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,959
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,960
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,961
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,962
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,963
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,964
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,965
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,966
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,967
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,968
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,969
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,970
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,971
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,972
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,973
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,974
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,975
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,976
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,977
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,978
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,979
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,980
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,981
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,982
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,983
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,984
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,985
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,986
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,987
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,988
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,989
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,990
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,991
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,992
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,993
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,994
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,995
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,996
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,997
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,998
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,999
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1000
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1001
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1002
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1003
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1004
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1005
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1006
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1007
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1008
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1009
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1010
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1011
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1012
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1013
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1014
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1015
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1016
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1017
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1018
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1019
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1020
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1021
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1022
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1023
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1024
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1025
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1026
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1027
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1028
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1029
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1030
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1031
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1032
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1033
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1034
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1035
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1036
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1037
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1038
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1039
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1040
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1041
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1042
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1043
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1044
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1045
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1046
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1047
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1048
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1049
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1050
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1051
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1052
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1053
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1054
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1055
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1056
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1057
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1058
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1059
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1060
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1061
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1062
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1063
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1064
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1065
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1066
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1067
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1068
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1069
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1070
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1071
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1072
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1073
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1074
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1075
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1076
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1077
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1078
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1079
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1080
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1081
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1082
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1083
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1084
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1085
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1086
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1087
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1088
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1089
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1090
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1091
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1092
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1093
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1094
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1095
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1096
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1097
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1098
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1099
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1100
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1101
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1102
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1103
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1104
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1105
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1106
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1107
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1108
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1109
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1110
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1111
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1112
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1113
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1114
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1115
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1116
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1117
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1118
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1119
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1120
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1121
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1122
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1123
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1124
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1125
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1126
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1127
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1128
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1129
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1130
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1131
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1132
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1133
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1134
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1135
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1136
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1137
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1138
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1139
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1140
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1141
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1142
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1143
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1144
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1145
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1146
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1147
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1148
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1149
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1150
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1151
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1152
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1153
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1154
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1155
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1156
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1157
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1158
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1159
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1160
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1161
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1162
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1163
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1164
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1165
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1166
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1167
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1168
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1169
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1170
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1171
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1172
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1173
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1174
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1175
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1176
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1177
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1178
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1179
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1180
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1181
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1182
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1183
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1184
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1185
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1186
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1187
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1188
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1189
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1190
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1191
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1192
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1193
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1194
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1195
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1196
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1197
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1198
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1199
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1200
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1201
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1202
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1203
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1204
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1205
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1206
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1207
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1208
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1209
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1210
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1211
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1212
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1213
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1214
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1215
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1216
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1217
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1218
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1219
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1220
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1221
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1222
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1223
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1224
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1225
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1226
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1227
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1228
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1229
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1230
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1231
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1232
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1233
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1234
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1235
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1236
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1237
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1238
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1239
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1240
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1241
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1242
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1243
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1244
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1245
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1246
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1247
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1248
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1249
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1250
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1251
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1252
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1253
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1254
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1255
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1256
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1257
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1258
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1259
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1260
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1261
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1262
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1263
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1264
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1265
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1266
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1267
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1268
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1269
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1270
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1271
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1272
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1273
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1274
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1275
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1276
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1277
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1278
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1279
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1280
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1281
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1282
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1283
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1284
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1285
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1286
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1287
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1288
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1289
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1290
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1291
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1292
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1293
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1294
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1295
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1296
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1297
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1298
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1299
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1300
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1301
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1302
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1303
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1304
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1305
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1306
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1307
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1308
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1309
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1310
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1311
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1312
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1313
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1314
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1315
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1316
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1317
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1318
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1319
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1320
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1321
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1322
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1323
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1324
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1325
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1326
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1327
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1328
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1329
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1330
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1331
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1332
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1333
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1334
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1335
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1336
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1337
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1338
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1339
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1340
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1341
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1342
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1343
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1344
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1345
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1346
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1347
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1348
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1349
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1350
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1351
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1352
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1353
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1354
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1355
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1356
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1357
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1358
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1359
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1360
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1361
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1362
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1363
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1364
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1365
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1366
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1367
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1368
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1369
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1370
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1371
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1372
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1373
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1374
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1375
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1376
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1377
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1378
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1379
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1380
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1381
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1382
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1383
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1384
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1385
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1386
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1387
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1388
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1389
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1390
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1391
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1392
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1393
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1394
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1395
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1396
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1397
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1398
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1399
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1400
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1401
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1402
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1403
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1404
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1405
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1406
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1407
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1408
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1409
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1410
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1411
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1412
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1413
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1414
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1415
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1416
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1417
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1418
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1419
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1420
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1421
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1422
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1423
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1424
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1425
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1426
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1427
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1428
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1429
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1430
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1431
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1432
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1433
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1434
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1435
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1436
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1437
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1438
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1439
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1440
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1441
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1442
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1443
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1444
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1445
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1446
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1447
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1448
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1449
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1450
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1451
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1452
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1453
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1454
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1455
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1456
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1457
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1458
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1459
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1460
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1461
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1462
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1463
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1464
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1465
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1466
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1467
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1468
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1469
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1470
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1471
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1472
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1473
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1474
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1475
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1476
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1477
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1478
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1479
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1480
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1481
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1482
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1483
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1484
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1485
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1486
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1487
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1488
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1489
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1490
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1491
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1492
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1493
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1494
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1495
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1496
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1497
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1498
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1499
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1500
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1501
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1502
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1503
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1504
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1505
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1506
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1507
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1508
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1509
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1510
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1511
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1512
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1513
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1514
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1515
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1516
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1517
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1518
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1519
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1520
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1521
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1522
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1523
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1524
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1525
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1526
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1527
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1528
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1529
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1530
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1531
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1532
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1533
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1534
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1535
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1536
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1537
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1538
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1539
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1540
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1541
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1542
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1543
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1544
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1545
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1546
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1547
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1548
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1549
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1550
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1551
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1552
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1553
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1554
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1555
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1556
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1557
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1558
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1559
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1560
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1561
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1562
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1563
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1564
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1565
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1566
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1567
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1568
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1569
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1570
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1571
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1572
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1573
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1574
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1575
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1576
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1577
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1578
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1579
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1580
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1581
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1582
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1583
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1584
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1585
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1586
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1587
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1588
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1589
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1590
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1591
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1592
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1593
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1594
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1595
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1596
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1597
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1598
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1599
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1600
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1601
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1602
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1603
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1604
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1605
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1606
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1607
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1608
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1609
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1610
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1611
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1612
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1613
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1614
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1615
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1616
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1617
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1618
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1619
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1620
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1621
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1622
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1623
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1624
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1625
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1626
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1627
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1628
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1629
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1630
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1631
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1632
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1633
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1634
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1635
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1636
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1637
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1638
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1639
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1640
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1641
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1642
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1643
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1644
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1645
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1646
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1647
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1648
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1649
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1650
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1651
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1652
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1653
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1654
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1655
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1656
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1657
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1658
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1659
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1660
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1661
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1662
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1663
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1664
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1665
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1666
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1667
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1668
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1669
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1670
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1671
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1672
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1673
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1674
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1675
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1676
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1677
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1678
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1679
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1680
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1681
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1682
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1683
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1684
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1685
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1686
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1687
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1688
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1689
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1690
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1691
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1692
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1693
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1694
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1695
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1696
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1697
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1698
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1699
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1700
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1701
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1702
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1703
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1704
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1705
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1706
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1707
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1708
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1709
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1710
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1711
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1712
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1713
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1714
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1715
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1716
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1717
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1718
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1719
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1720
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1721
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1722
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1723
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1724
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1725
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1726
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1727
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1728
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1729
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1730
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1731
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1732
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1733
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1734
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1735
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1736
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1737
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1738
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1739
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1740
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1741
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1742
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1743
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1744
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1745
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1746
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1747
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1748
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1749
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1750
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1751
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1752
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1753
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1754
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1755
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1756
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1757
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1758
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1759
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1760
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1761
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1762
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1763
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1764
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1765
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1766
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1767
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1768
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1769
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1770
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1771
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1772
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1773
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1774
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1775
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1776
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1777
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1778
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1779
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1780
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1781
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1782
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1783
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1784
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1785
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1786
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1787
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1788
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1789
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1790
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1791
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1792
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1793
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1794
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1795
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1796
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1797
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1798
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1799
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1800
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1801
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1802
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1803
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1804
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1805
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1806
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1807
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1808
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1809
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1810
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1811
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1812
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1813
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1814
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1815
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1816
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1817
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1818
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1819
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1820
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1821
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1822
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1823
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1824
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1825
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1826
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1827
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1828
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1829
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1830
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1831
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1832
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1833
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1834
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1835
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1836
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1837
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1838
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1839
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1840
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1841
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1842
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1843
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1844
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1845
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1846
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1847
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1848
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1849
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1850
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1851
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1852
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1853
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1854
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1855
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1856
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1857
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1858
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1859
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1860
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1861
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1862
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1863
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1864
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1865
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1866
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1867
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1868
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1869
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1870
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1871
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1872
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1873
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1874
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1875
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1876
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1877
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1878
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1879
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1880
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1881
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1882
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1883
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1884
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1885
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1886
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1887
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1888
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1889
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1890
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1891
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1892
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1893
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1894
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1895
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1896
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1897
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1898
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1899
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1900
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1901
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1902
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1903
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1904
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1905
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1906
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1907
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1908
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1909
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1910
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1911
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1912
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1913
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1914
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1915
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1916
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1917
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1918
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1919
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1920
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1921
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1922
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1923
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1924
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1925
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1926
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1927
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1928
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1929
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1930
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1931
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1932
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1933
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1934
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1935
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1936
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1937
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1938
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1939
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1940
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1941
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1942
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1943
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1944
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1945
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1946
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1947
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1948
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1949
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1950
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1951
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1952
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1953
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1954
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1955
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1956
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1957
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1958
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1959
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1960
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1961
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1962
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1963
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1964
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1965
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1966
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1967
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,1968
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1969
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1970
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1971
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1972
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1973
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1974
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1975
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1976
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1977
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1978
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1979
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1980
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1981
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1982
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1983
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1984
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1985
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1986
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1987
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1988
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1989
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1990
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1991
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1992
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1993
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,1994
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1995
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1996
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1997
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1998
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,1999
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2000
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2001
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2002
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2003
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2004
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2005
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2006
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2007
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2008
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2009
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2010
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2011
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2012
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2013
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2014
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2015
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2016
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2017
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2018
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2019
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2020
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2021
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2022
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2023
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2024
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2025
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2026
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2027
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2028
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2029
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2030
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2031
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2032
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2033
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2034
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2035
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2036
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2037
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2038
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2039
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2040
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2041
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2042
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2043
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2044
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2045
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2046
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2047
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2048
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2049
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2050
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2051
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2052
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2053
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2054
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2055
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2056
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2057
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2058
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2059
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2060
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2061
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2062
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2063
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2064
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2065
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2066
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2067
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2068
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2069
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2070
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2071
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2072
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2073
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2074
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2075
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2076
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2077
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2078
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2079
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2080
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2081
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2082
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2083
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2084
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2085
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2086
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2087
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2088
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2089
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2090
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2091
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2092
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2093
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2094
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2095
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2096
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2097
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2098
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2099
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2100
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2101
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2102
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2103
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2104
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2105
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2106
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2107
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2108
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2109
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2110
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2111
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2112
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2113
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2114
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2115
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2116
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2117
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2118
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2119
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2120
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2121
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2122
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2123
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2124
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2125
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2126
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2127
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2128
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2129
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2130
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2131
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2132
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2133
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2134
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2135
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2136
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2137
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2138
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2139
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2140
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2141
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2142
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2143
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2144
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2145
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2146
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2147
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2148
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2149
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2150
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2151
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2152
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2153
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2154
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2155
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2156
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2157
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2158
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2159
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2160
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2161
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2162
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2163
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2164
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2165
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2166
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2167
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2168
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2169
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2170
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2171
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2172
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2173
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2174
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2175
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2176
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2177
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2178
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2179
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2180
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2181
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2182
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2183
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2184
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2185
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2186
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2187
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2188
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2189
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2190
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2191
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2192
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2193
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2194
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2195
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2196
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2197
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2198
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2199
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2200
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2201
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2202
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2203
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2204
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2205
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2206
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2207
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2208
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2209
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2210
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2211
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2212
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2213
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2214
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2215
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2216
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2217
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2218
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2219
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2220
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2221
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2222
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2223
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2224
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2225
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2226
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2227
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2228
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2229
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2230
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2231
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2232
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2233
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2234
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2235
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2236
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2237
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2238
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2239
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2240
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2241
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2242
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2243
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2244
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2245
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2246
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2247
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2248
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2249
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2250
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2251
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2252
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2253
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2254
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2255
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2256
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2257
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2258
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2259
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2260
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2261
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2262
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2263
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2264
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2265
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2266
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2267
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2268
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2269
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2270
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2271
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2272
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2273
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2274
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2275
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2276
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2277
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2278
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2279
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2280
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2281
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2282
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2283
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2284
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2285
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2286
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2287
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2288
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2289
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2290
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2291
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2292
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2293
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2294
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2295
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2296
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2297
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2298
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2299
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2300
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2301
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2302
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2303
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2304
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2305
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2306
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2307
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2308
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2309
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2310
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2311
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2312
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2313
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2314
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2315
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2316
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2317
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2318
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2319
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2320
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2321
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2322
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2323
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2324
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2325
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2326
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2327
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2328
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2329
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2330
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2331
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2332
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2333
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2334
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2335
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2336
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2337
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2338
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2339
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2340
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2341
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2342
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2343
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2344
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2345
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2346
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2347
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2348
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2349
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2350
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2351
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2352
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2353
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2354
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2355
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2356
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2357
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2358
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2359
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2360
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2361
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2362
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2363
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2364
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2365
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2366
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2367
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2368
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2369
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2370
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2371
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2372
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2373
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2374
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2375
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2376
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2377
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2378
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2379
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2380
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2381
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2382
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2383
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2384
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2385
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2386
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2387
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2388
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2389
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2390
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2391
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2392
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2393
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2394
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2395
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2396
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2397
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2398
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2399
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2400
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2401
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2402
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2403
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2404
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2405
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2406
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2407
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2408
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2409
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2410
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2411
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2412
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2413
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2414
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2415
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2416
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2417
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2418
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2419
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2420
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2421
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2422
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2423
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2424
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2425
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2426
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2427
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2428
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2429
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2430
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2431
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2432
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2433
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2434
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2435
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2436
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2437
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2438
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2439
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2440
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2441
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2442
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2443
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2444
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2445
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2446
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2447
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2448
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2449
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2450
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2451
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2452
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2453
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2454
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2455
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2456
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2457
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2458
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2459
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2460
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2461
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2462
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2463
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2464
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2465
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2466
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2467
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2468
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2469
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2470
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2471
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2472
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2473
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2474
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2475
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2476
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2477
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2478
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2479
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2480
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2481
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2482
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2483
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2484
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2485
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2486
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2487
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2488
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2489
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2490
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2491
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2492
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2493
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2494
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2495
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2496
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2497
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2498
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2499
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2500
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2501
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2502
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2503
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2504
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2505
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2506
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2507
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2508
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2509
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2510
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2511
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2512
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2513
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2514
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2515
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2516
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2517
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2518
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2519
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2520
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2521
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2522
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2523
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2524
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2525
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2526
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2527
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2528
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2529
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2530
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2531
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2532
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2533
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2534
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2535
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2536
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2537
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2538
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2539
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2540
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2541
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2542
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2543
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2544
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2545
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2546
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2547
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2548
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2549
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2550
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2551
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2552
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2553
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2554
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2555
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2556
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2557
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2558
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2559
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2560
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2561
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2562
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2563
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2564
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2565
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2566
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2567
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2568
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2569
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2570
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2571
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2572
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2573
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2574
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2575
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2576
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2577
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2578
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2579
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2580
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2581
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2582
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2583
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2584
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2585
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2586
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2587
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2588
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2589
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2590
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2591
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2592
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2593
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2594
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2595
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2596
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2597
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2598
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2599
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2600
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2601
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2602
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2603
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2604
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2605
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2606
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2607
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2608
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2609
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2610
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2611
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2612
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2613
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2614
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2615
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2616
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2617
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2618
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2619
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2620
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2621
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2622
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2623
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2624
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2625
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2626
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2627
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2628
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2629
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2630
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2631
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2632
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2633
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2634
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2635
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2636
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2637
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2638
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2639
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2640
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2641
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2642
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2643
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2644
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2645
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2646
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2647
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2648
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2649
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2650
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2651
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2652
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2653
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2654
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2655
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2656
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2657
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2658
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2659
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2660
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2661
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2662
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2663
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2664
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2665
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2666
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2667
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2668
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2669
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2670
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2671
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2672
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2673
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2674
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2675
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2676
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2677
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2678
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2679
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2680
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2681
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2682
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2683
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2684
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2685
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2686
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2687
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2688
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2689
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2690
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2691
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2692
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2693
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2694
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2695
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2696
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2697
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2698
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2699
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2700
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2701
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2702
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2703
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2704
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2705
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2706
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2707
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2708
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2709
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2710
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2711
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2712
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2713
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2714
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2715
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2716
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2717
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2718
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2719
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2720
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2721
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2722
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2723
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2724
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2725
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2726
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2727
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2728
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2729
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2730
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2731
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2732
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2733
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2734
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2735
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2736
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2737
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2738
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2739
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2740
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2741
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2742
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2743
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2744
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2745
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2746
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2747
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2748
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2749
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2750
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2751
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2752
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2753
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2754
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2755
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2756
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2757
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2758
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2759
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2760
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2761
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2762
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2763
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2764
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2765
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2766
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2767
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2768
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2769
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2770
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2771
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2772
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2773
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2774
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2775
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2776
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2777
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2778
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2779
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2780
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2781
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2782
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2783
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2784
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2785
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2786
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2787
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2788
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2789
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2790
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2791
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2792
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2793
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2794
+True,False,B. LLM chọn sai: có đáp án trong top-10 nhưng không chọn được,2795
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2796
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2797
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2798
+False,False,A. Retrieval bỏ sót: không có đáp án nào trong top-10,2799
+True,True,C. LLM chọn đúng ít nhất 1 đáp án,2800
