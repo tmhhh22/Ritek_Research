@@ -1,0 +1,758 @@
+{"id": "0", "answers": ["SLC28A1"]}
+{"id": "1", "answers": ["Diseases of glycosylation", "Defective CHST14 causes EDS, musculocontractural type"]}
+{"id": "2", "answers": ["myocarditis", "geniculate ganglionitis", "endocarditis", "tenosynovitis", "neuronitis"]}
+{"id": "3", "answers": ["kwashiorkor", "nutritional deficiency disease", "marasmus"]}
+{"id": "4", "answers": ["Liposarcoma", "Abdominal pain", "Varicose veins", "Paresthesia", "Weight loss", "Abnormality of the kidney", "Nausea and vomiting", "Fatigue"]}
+{"id": "5", "answers": ["Canrenone", "Apalutamide"]}
+{"id": "6", "answers": ["Toxicity of botulinum toxin type A (botA)"]}
+{"id": "7", "answers": ["GPX1", "GPX4"]}
+{"id": "8", "answers": ["glaucoma", "neovascular glaucoma", "traumatic glaucoma", "glaucomatous atrophy of optic disc", "steroid-induced glaucoma", "open-angle glaucoma", "phacogenic glaucoma", "borderline glaucoma", "angle-closure glaucoma"]}
+{"id": "9", "answers": ["CLDN19", "CLDN18"]}
+{"id": "10", "answers": ["Ferumoxytol"]}
+{"id": "11", "answers": ["acellular anatomical structure"]}
+{"id": "12", "answers": ["HSPA6"]}
+{"id": "13", "answers": ["reflex epilepsy", "eating seizures", "visual epilepsy", "audiogenic seizures", "reading seizures", "variable age onset epilepsy", "micturation-induced seizures"]}
+{"id": "14", "answers": ["POMC", "KLHL42"]}
+{"id": "15", "answers": ["xanthinuria", "hereditary xanthinuria"]}
+{"id": "16", "answers": ["VPS33B", "ATP9A", "ATP11C", "ATP6V0A2", "ATP6V1A"]}
+{"id": "17", "answers": ["factor V deficiency", "congenital vitamin K-dependent coagulation factors deficiency"]}
+{"id": "18", "answers": ["HMOX1"]}
+{"id": "19", "answers": ["Cation-coupled Chloride cotransporters"]}
+{"id": "20", "answers": ["SPAG17"]}
+{"id": "21", "answers": ["epithelial neoplasm of rectum"]}
+{"id": "22", "answers": ["liver neoplasm", "nodular regenerative hyperplasia of the liver"]}
+{"id": "23", "answers": ["acquired neuromuscular junction disease", "rippling muscle disease with myasthenia gravis", "myasthenia gravis", "Lambert-Eaton myasthenic syndrome", "neuromuscular junction disease", "adult-onset myasthenia gravis", "myasthenia, limb-girdle, autoimmune", "myasthenia gravis with thymus hyperplasia"]}
+{"id": "24", "answers": ["cleidorhizomelic syndrome", "craniofrontonasal syndrome", "craniosynostosis-anal anomalies-porokeratosis syndrome", "diastrophic dysplasia", "oculodentodigital dysplasia"]}
+{"id": "25", "answers": ["CLEC7A (Dectin-1) signaling", "The NLRP3 inflammasome", "NOD1/2 Signaling Pathway"]}
+{"id": "26", "answers": ["LGALS16", "PHLDA3"]}
+{"id": "27", "answers": ["Downstream signal transduction", "Nuclear Receptor transcription pathway", "Growth hormone receptor signaling", "MAPK6/MAPK4 signaling", "Ca2+ pathway", "TRAF3-dependent IRF activation pathway", "Formation of the beta-catenin:TCF transactivating complex"]}
+{"id": "28", "answers": ["PITX2", "OTX2"]}
+{"id": "29", "answers": ["Magnesium carbonate", "Sodium phosphate, dibasic", "Magnesium hydroxide"]}
+{"id": "30", "answers": ["anxiety disorder", "mixed anxiety and depressive disorder", "major depressive disorder", "bipolar disorder"]}
+{"id": "31", "answers": ["Bromocriptine"]}
+{"id": "32", "answers": ["neuralgia"]}
+{"id": "33", "answers": ["macrocephaly, acquired, with impaired intellectual development", "macrocephaly-developmental delay syndrome", "macrocephaly, dysmorphic facies, and psychomotor retardation", "cobblestone lissencephaly without muscular or ocular involvement", "macrocephaly, benign familial", "macrocephaly/megalencephaly syndrome, autosomal recessive", "X-linked intellectual disability-macrocephaly-macroorchidism syndrome", "macrocephaly-spastic paraplegia-dysmorphism syndrome", "macrocephaly-intellectual disability-neurodevelopmental disorder-small thorax syndrome", "seizures-scoliosis-macrocephaly syndrome"]}
+{"id": "34", "answers": ["Diethylcarbamazine", "Ivermectin"]}
+{"id": "35", "answers": ["skin development", "hair follicle development", "hormone-mediated signaling pathway", "skin morphogenesis", "collagen-activated signaling pathway", "collagen-activated tyrosine kinase receptor signaling pathway"]}
+{"id": "36", "answers": ["SERPINA6"]}
+{"id": "37", "answers": ["Hypothyroidism", "Hyperthyroidism", "Abnormal thyroid morphology", "Graves disease", "Hashimoto thyroiditis", "Euthyroid goiter"]}
+{"id": "38", "answers": ["Jeune syndrome"]}
+{"id": "39", "answers": ["Activation of gene expression by SREBF (SREBP)", "NR1H2 & NR1H3 regulate gene expression linked to lipogenesis", "PPARA activates gene expression", "Metabolism of lipids"]}
+{"id": "40", "answers": ["Tenofovir disoproxil", "Tenofovir alafenamide"]}
+{"id": "41", "answers": ["TWIST1"]}
+{"id": "42", "answers": ["palindromic rheumatism"]}
+{"id": "43", "answers": ["metabolic disease with epilepsy", "inborn errors of metabolism"]}
+{"id": "44", "answers": ["Fostamatinib"]}
+{"id": "45", "answers": ["digitalis poisoning"]}
+{"id": "46", "answers": ["angioosteohypertrophic syndrome"]}
+{"id": "47", "answers": ["endoderm-derived structure", "ectoderm-derived structure", "acellular anatomical structure"]}
+{"id": "48", "answers": ["AP2B1"]}
+{"id": "49", "answers": ["Cerlapirdine"]}
+{"id": "50", "answers": ["Acyl chain remodelling of PG", "Acyl chain remodelling of PC", "Acyl chain remodelling of PE", "Acyl chain remodelling of PS", "Synthesis of PA", "Acyl chain remodelling of PI", "Myogenesis", "Glycerophospholipid biosynthesis", "phospho-PLA2 pathway", "P2Y receptors"]}
+{"id": "51", "answers": ["CRx-139"]}
+{"id": "52", "answers": ["vulvar carcinoma", "vaginal carcinoma"]}
+{"id": "53", "answers": ["SUFU", "SHH", "DHH", "IHH", "HHIP", "PTCH1", "HHAT", "TCTN3"]}
+{"id": "54", "answers": ["Ropeginterferon alfa-2b"]}
+{"id": "55", "answers": ["pyridoxal phosphate-responsive seizures", "pyridoxine-dependent epilepsy"]}
+{"id": "56", "answers": ["Alveolar cell carcinoma", "Soft tissue sarcoma"]}
+{"id": "57", "answers": ["Prulifloxacin"]}
+{"id": "58", "answers": ["Pomalidomide"]}
+{"id": "59", "answers": ["immunodeficiency due to absence of thymus"]}
+{"id": "60", "answers": ["unilateral polymicrogyria", "bilateral perisylvian polymicrogyria", "bilateral parasagittal parieto-occipital polymicrogyria", "bilateral frontal polymicrogyria", "bilateral frontoparietal polymicrogyria"]}
+{"id": "61", "answers": ["RHO GTPases Activate Formins"]}
+{"id": "62", "answers": ["USH1G"]}
+{"id": "63", "answers": ["foot and mouth disease"]}
+{"id": "64", "answers": ["Opicapone"]}
+{"id": "65", "answers": ["Cemiplimab", "Durvalumab", "Pembrolizumab", "Atezolizumab", "Nivolumab"]}
+{"id": "66", "answers": ["malignant colon neoplasm", "colonic neoplasm", "colon carcinoma"]}
+{"id": "67", "answers": ["Erdafitinib"]}
+{"id": "68", "answers": ["RYR1", "CYP2C8"]}
+{"id": "69", "answers": ["Clonidine", "Xylazine", "Cloranolol", "Clonixin", "Chlorproethazine", "Cadralazine", "Alphaprodine", "Cerlapirdine", "Endralazine", "Linsidomine"]}
+{"id": "70", "answers": ["MBOAT2", "ANXA3", "LPCAT4", "LPCAT3"]}
+{"id": "71", "answers": ["Increased serum serotonin", "Abnormal circulating lipid concentration"]}
+{"id": "72", "answers": ["Meprednisone", "Prednisolone hemisuccinate", "Fluprednisolone", "Proxyphylline", "Prenalterol", "Prednisone acetate", "Aminophylline"]}
+{"id": "73", "answers": ["FCGR3A"]}
+{"id": "74", "answers": ["Telomere Maintenance", "Extension of Telomeres", "Packaging Of Telomere Ends", "Inhibition of DNA recombination at telomere", "Cell Cycle Checkpoints", "Meiosis"]}
+{"id": "75", "answers": ["MKS1", "CEP131", "B9D2", "CC2D2B", "PCM1"]}
+{"id": "76", "answers": ["reproductive structure", "embryonic structure", "developing anatomical structure", "mormyromast organ", "regenerating anatomical structure", "molecular system", "structure with developmental contribution from neural crest", "multicellular anatomical structure"]}
+{"id": "77", "answers": ["TNFR1-induced NFkappaB signaling pathway"]}
+{"id": "78", "answers": ["proctitis", "radiation proctitis", "proctosigmoiditis", "ulcerative colitis (disease)", "ulcerative proctosigmoiditis"]}
+{"id": "79", "answers": ["corneal disease", "isolated congenital megalocornea"]}
+{"id": "80", "answers": ["ATP8A1", "ATP11B", "ATP10A", "ATP1A3"]}
+{"id": "81", "answers": ["protein complex involved in cell adhesion"]}
+{"id": "82", "answers": ["Lentiglobus", "Long-chain dicarboxylic aciduria"]}
+{"id": "83", "answers": ["Signaling by MAP2K mutants", "Tie2 Signaling", "Interleukin-2 signaling", "Signal regulatory protein family interactions", "NOD1/2 Signaling Pathway", "Regulation of the apoptosome activity", "Signaling by ERBB2", "MAP2K and MAPK activation", "Integrin signaling", "Signaling by FGFR2 in disease"]}
+{"id": "84", "answers": ["PLCG1 events in ERBB2 signaling", "PLC-gamma1 signalling", "EGFR interacts with phospholipase C-gamma"]}
+{"id": "85", "answers": ["pineal region choriocarcinoma", "pediatric CNS choriocarcinoma", "adult central nervous system choriocarcinoma", "choriocarcinoma (disease)", "central nervous system nongerminomatous germ cell tumor", "central nervous system cancer", "primary germ cell tumor of central nervous system", "extragonadal nonseminomatous germ cell tumor", "malignant pineal area germ cell neoplasm"]}
+{"id": "86", "answers": ["non-genetic cardiac rhythm disease", "atrial fibrillation (disease)"]}
+{"id": "87", "answers": ["infantile glycine encephalopathy"]}
+{"id": "88", "answers": ["partial deletion of chromosome 6", "hereditary periodic fever syndrome", "partial deletion of the short arm of chromosome 6"]}
+{"id": "89", "answers": ["SMAD4 MH2 Domain Mutants in Cancer", "Signaling by TGF-beta Receptor Complex in Cancer"]}
+{"id": "90", "answers": ["SCP2D1", "LIPK", "OSBP"]}
+{"id": "91", "answers": ["Hirschsprung disease", "colorectal neoplasm", "colorectal cancer"]}
+{"id": "92", "answers": ["Dibenzofuran-4,6-Dicarboxylic Acid"]}
+{"id": "93", "answers": ["Thiothixene", "Mesoridazine", "Chlorpromazine", "Aripiprazole", "Baclofen"]}
+{"id": "94", "answers": ["TIE1"]}
+{"id": "95", "answers": ["Elagolix"]}
+{"id": "96", "answers": ["Amoxicillin", "Hydrocortisone", "eustachian salpingitis", "Colistin", "Ticarcillin", "Clavulanic acid"]}
+{"id": "97", "answers": ["friedreich ataxia"]}
+{"id": "98", "answers": ["Quinfamide", "Diiodohydroxyquinoline", "Diloxanide furoate"]}
+{"id": "99", "answers": ["Ocriplasmin"]}
+{"id": "100", "answers": ["torsion dystonia"]}
+{"id": "101", "answers": ["Rokitamycin", "Foscarnet", "Aripiprazole lauroxil"]}
+{"id": "102", "answers": ["CEP85", "CEP170", "CEP295", "CSPP1", "CEP44", "CETN1", "CEP350", "CEP152"]}
+{"id": "103", "answers": ["Amino acid transport across the plasma membrane", "Transport of inorganic cations/anions and amino acids/oligopeptides"]}
+{"id": "104", "answers": ["PIGV"]}
+{"id": "105", "answers": ["Insulin pork", "Gibberellic acid"]}
+{"id": "106", "answers": ["congenital mitral stenosis (disease)", "congenital anomaly of the mitral subvalvular apparatus"]}
+{"id": "107", "answers": ["BUB1B", "BUB3", "CDC14B", "TBC1D2", "CDK1", "CDC20", "RBBP8", "MAD2L1", "SPC25"]}
+{"id": "108", "answers": ["sublingual gland adenoid cystic carcinoma"]}
+{"id": "109", "answers": ["HSF1", "HSBP1L1"]}
+{"id": "110", "answers": ["disease associated with non-acquired combined pituitary hormone deficiency", "agnathia-microstomia-synotia", "isolated anophthalmia-microphthalmia syndrome", "anophthalmia/microphthalmia-esophageal atresia syndrome", "microphthalmia"]}
+{"id": "111", "answers": ["Linezolid"]}
+{"id": "112", "answers": ["Localization of the PINCH-ILK-PARVIN complex to focal adhesions"]}
+{"id": "113", "answers": ["severe combined immunodeficiency (disease)", "T-B+ severe combined immunodeficiency due to JAK3 deficiency", "T-B+ severe combined immunodeficiency due to CD3delta/CD3epsilon/CD3zeta", "T-B+ severe combined immunodeficiency due to gamma chain deficiency", "T-B+ severe combined immunodeficiency due to CD45 deficiency", "T-B+ severe combined immunodeficiency due to IL-7Ralpha deficiency"]}
+{"id": "114", "answers": ["Alpelisib"]}
+{"id": "115", "answers": ["Levacetylmethadol", "Methadone", "Naldemedine", "Naloxegol"]}
+{"id": "116", "answers": ["progressive rubella panencephalitis", "infectious encephalitis"]}
+{"id": "117", "answers": ["partial deletion of the long arm of chromosome 15"]}
+{"id": "118", "answers": ["PSTPIP2", "TP53BP2", "ARPC5L", "NRBP2", "CD2AP"]}
+{"id": "119", "answers": ["MAPK1 (ERK2) activation", "MAP2K and MAPK activation", "ERK/MAPK targets", "RSK activation", "Activation of the AP-1 family of transcription factors", "Signaling by MAP2K mutants", "Signaling by MAPK mutants", "Frs2-mediated activation", "RAF-independent MAPK1/3 activation", "FCERI mediated MAPK activation"]}
+{"id": "120", "answers": ["epithelial tumor of anal canal", "colonic neoplasm", "colon carcinoma"]}
+{"id": "121", "answers": ["ECHS1-related paroxysmal dyskinesia"]}
+{"id": "122", "answers": ["SERPINA6", "NR3C1"]}
+{"id": "123", "answers": ["PHBP4", "LAMA4", "CNTN4"]}
+{"id": "124", "answers": ["IL12RB2"]}
+{"id": "125", "answers": ["systemic lupus erythematosus (disease)"]}
+{"id": "126", "answers": ["UQCR11", "ACTR10"]}
+{"id": "127", "answers": ["DPF1", "ZIK1", "ZNF222"]}
+{"id": "128", "answers": ["diabetes mellitus (disease)"]}
+{"id": "129", "answers": ["COL6A6", "COL6A5", "COL6A2"]}
+{"id": "130", "answers": ["Becaplermin", "Mecasermin", "Abatacept"]}
+{"id": "131", "answers": ["PDXK", "MTPAP", "MTERF1"]}
+{"id": "132", "answers": ["PPIL3", "FKBP15", "PPIE", "PPIC"]}
+{"id": "133", "answers": ["THEM4"]}
+{"id": "134", "answers": ["Ergometrine"]}
+{"id": "135", "answers": ["bronchus adenoma"]}
+{"id": "136", "answers": ["Solifenacin", "Mirabegron"]}
+{"id": "137", "answers": ["hypercalcemia disease", "humoral hypercalcemia of malignancy"]}
+{"id": "138", "answers": ["EVT-101"]}
+{"id": "139", "answers": ["myelomeningocele", "thoracolumbosacral spina bifida cystica", "total spina bifida cystica", "upper thoracic spina bifida cystica", "cervicothoracic spina bifida cystica", "spina bifida cystica"]}
+{"id": "140", "answers": ["Acenocoumarol"]}
+{"id": "141", "answers": ["Pyridoxal"]}
+{"id": "142", "answers": ["West Nile fever", "Zika virus infectious disease"]}
+{"id": "143", "answers": ["trisomy X"]}
+{"id": "144", "answers": ["pyogenic arthritis-pyoderma gangrenosum-acne syndrome"]}
+{"id": "145", "answers": ["RAC1"]}
+{"id": "146", "answers": ["Danazol"]}
+{"id": "147", "answers": ["1D09C3"]}
+{"id": "148", "answers": ["congenital fiber-type disproportion myopathy", "myopathy, proximal, and ophthalmoplegia", "mitochondrial DNA depletion syndrome", "Bethlem myopathy", "early-onset myopathy with fatal cardiomyopathy", "congenital muscular dystrophy without intellectual disability", "congenital myopathy with reduced type 2 muscle fibers", "severe X-linked mitochondrial encephalomyopathy", "muscular dystrophy-dystroglycanopathy (congenital with brain and eye anomalies), type a", "mitochondrial DNA depletion syndrome, myopathic form"]}
+{"id": "149", "answers": ["cytomegalovirus retinitis", "histoplasmosis retinitis", "retinal vasculitis", "acute retinal necrosis syndrome", "retinal disease", "optic papillitis", "posterior uveitis", "autoimmune retinopathy", "retinal vascular disease"]}
+{"id": "150", "answers": ["LNPEP"]}
+{"id": "151", "answers": ["Dexamethasone", "Methylprednisolone", "Prednisolone", "Prednisone", "Triamcinolone", "Desonide", "Amprenavir", "Betamethasone", "Budesonide"]}
+{"id": "152", "answers": ["centra precocious puberty 1"]}
+{"id": "153", "answers": ["Cupric Chloride"]}
+{"id": "154", "answers": ["TFAP2C"]}
+{"id": "155", "answers": ["Signaling by FGFR2 IIIa TM", "PI-3K cascade:FGFR2"]}
+{"id": "156", "answers": ["Benznidazole"]}
+{"id": "157", "answers": ["fragile X syndrome", "fragile X-associated tremor/ataxia syndrome"]}
+{"id": "158", "answers": ["conjunctival squamous cell carcinoma"]}
+{"id": "159", "answers": ["Constitutive Signaling by NOTCH1 HD Domain Mutants", "Constitutive Signaling by NOTCH1 PEST Domain Mutants", "Constitutive Signaling by NOTCH1 t(7;9)(NOTCH1:M1580_K2555) Translocation Mutant", "Activated NOTCH1 Transmits Signal to the Nucleus", "Growth hormone receptor signaling", "Nuclear signaling by ERBB4", "Signaling by EGFR", "TNF signaling", "Regulated proteolysis of p75NTR"]}
+{"id": "160", "answers": ["cecum villous adenoma", "villous adenoma"]}
+{"id": "161", "answers": ["hemochromatosis"]}
+{"id": "162", "answers": ["ZNF24", "ZNF628"]}
+{"id": "163", "answers": ["R-1487"]}
+{"id": "164", "answers": ["genetic nervous system disorder", "cluster headache, familial"]}
+{"id": "165", "answers": ["acute intestinal ischemia"]}
+{"id": "166", "answers": ["MLN0415"]}
+{"id": "167", "answers": ["focal dystonia", "dystonia, focal, task-specific", "cervical dystonia", "oromandibular dystonia"]}
+{"id": "168", "answers": ["atopic conjunctivitis", "keratoconjunctivitis"]}
+{"id": "169", "answers": ["Gray matter heterotopia", "Polymicrogyria"]}
+{"id": "170", "answers": ["DG051", "Ubenimex"]}
+{"id": "171", "answers": ["Calcium phosphate dihydrate", "Phosphate ion", "Vitamin D", "Calcium acetate", "Tacalcitol"]}
+{"id": "172", "answers": ["VN1R1", "VN1R2", "VN1R4", "VN1R5", "VN1R3"]}
+{"id": "173", "answers": ["FBXL22", "FBXL2", "FBXL14", "FBLIM1", "FBLN5"]}
+{"id": "174", "answers": ["hyperammonemic encephalopathy due to carbonic anhydrase VA deficiency"]}
+{"id": "175", "answers": ["malignant tumor of parathyroid gland", "tumor of parathyroid gland", "malignant endocrine neoplasm"]}
+{"id": "176", "answers": ["metanephric mesenchyme"]}
+{"id": "177", "answers": ["VEGFB", "KDR"]}
+{"id": "178", "answers": ["SHC1 events in EGFR signaling"]}
+{"id": "179", "answers": ["p-Toluenesulfonic acid"]}
+{"id": "180", "answers": ["lung disease, immunodeficiency, and chromosome breakage syndrome;"]}
+{"id": "181", "answers": ["Mogamulizumab", "Pralatrexate"]}
+{"id": "182", "answers": ["NDE1-related microhydranencephaly", "lissencephaly 6 with microcephaly", "microcephalic primordial dwarfism due to ZNF335 deficiency"]}
+{"id": "183", "answers": ["Ibrutinib", "Zanubrutinib"]}
+{"id": "184", "answers": ["acellular anatomical structure"]}
+{"id": "185", "answers": ["coronary restenosis"]}
+{"id": "186", "answers": ["Estradiol acetate", "Megestrol acetate"]}
+{"id": "187", "answers": ["Odanacatib"]}
+{"id": "188", "answers": ["galactosemia"]}
+{"id": "189", "answers": ["GABA aminotransferase deficiency"]}
+{"id": "190", "answers": ["ATXN10"]}
+{"id": "191", "answers": ["FAM83F"]}
+{"id": "192", "answers": ["congenital fibrosis of extraocular muscles", "eye adnexa disease", "myopathy", "skeletal muscle disease", "disease of visual system", "lacrimal apparatus disease"]}
+{"id": "193", "answers": ["scalp syndrome", "epidermal nevus syndrome", "Angora hair nevus", "neurocutaneous melanocytosis"]}
+{"id": "194", "answers": ["anxiety disorder", "unipolar depression", "schizoaffective disorder", "presynaptic congenital myasthenic syndrome", "schizophreniform disorder", "bipolar disorder"]}
+{"id": "195", "answers": ["extrinsic apoptotic signaling pathway", "extrinsic apoptotic signaling pathway via death domain receptors", "Fas signaling pathway"]}
+{"id": "196", "answers": ["regenerating anatomical structure", "remnant of embryonic structure", "molecular system", "mesoderm-derived structure", "structure with developmental contribution from neural crest", "linear nucleus", "ventral nuclear group", "reuniens nucleus"]}
+{"id": "197", "answers": ["major depressive disorder", "unipolar depression"]}
+{"id": "198", "answers": ["developmental and epileptic encephalopathy"]}
+{"id": "199", "answers": ["Niacin"]}
+{"id": "200", "answers": ["ITGB1BP1", "ITGB1"]}
+{"id": "201", "answers": ["AGAT deficiency", "cerebral creatine deficiency syndrome", "creatine biosynthetic process disease", "childhood encephalopathy due to thiamine pyrophosphokinase deficiency", "neurometabolic disorder due to serine deficiency", "Hartnup disease", "congenital brain dysgenesis due to glutamine synthetase deficiency", "inherited amino acid metabolic disorder"]}
+{"id": "202", "answers": ["Vardenafil", "Tadalafil", "Udenafil", "Avanafil", "Mirodenafil", "Yohimbine"]}
+{"id": "203", "answers": ["myopathy with abnormal lipid metabolism"]}
+{"id": "204", "answers": ["Mirabegron", "Tolterodine", "Darifenacin"]}
+{"id": "205", "answers": ["Belinostat", "Panobinostat"]}
+{"id": "206", "answers": ["RNASEH2B", "RNASEH2A"]}
+{"id": "207", "answers": ["keratoderma hereditarium mutilans"]}
+{"id": "208", "answers": ["human HOXA1 syndromes"]}
+{"id": "209", "answers": ["osteomalacia (disease)"]}
+{"id": "210", "answers": ["cyclin D2-CDK6 complex", "cyclin D2-CDK4 complex", "cyclin-dependent protein kinase activating kinase holoenzyme complex", "cyclin-dependent protein kinase holoenzyme complex"]}
+{"id": "211", "answers": ["CLIC6", "CLCN6", "CLIC3", "CLIC2", "CLCN1", "CLIC5", "CLEC2A"]}
+{"id": "212", "answers": ["degeneration of macula and posterior pole"]}
+{"id": "213", "answers": ["urinary bladder disease", "urinary bladder tuberculosis", "Hinman syndrome"]}
+{"id": "214", "answers": ["Nizatidine", "Mepenzolate"]}
+{"id": "215", "answers": ["Lenvatinib", "Axitinib"]}
+{"id": "216", "answers": ["POMK", "POMGNT2"]}
+{"id": "217", "answers": ["Unilateral ptosis", "inverse Marcus-Gunn phenomenon"]}
+{"id": "218", "answers": ["choroideremia", "adult-onset foveomacular vitelliform dystrophy"]}
+{"id": "219", "answers": ["CDV3"]}
+{"id": "220", "answers": ["PPP1R2", "PPP1R1C", "PPP1R14A", "PPP1R27"]}
+{"id": "221", "answers": ["hyperthyroidism", "hypothyroidism", "combined pituitary hormone deficiencies, genetic form", "pituitary deficiency due to empty sella turcica syndrome", "non-acquired combined pituitary hormone deficiency", "non-acquired pituitary hormone deficiency"]}
+{"id": "222", "answers": ["inborn disorder of neurotransmitter metabolism and transport", "inborn disorder of gamma-aminobutyric acid metabolism", "metabolic disease involving other neurotransmitter deficiency", "inborn errors of metabolism", "gamma-amino butyric acid metabolism disorder"]}
+{"id": "223", "answers": ["granular cell cancer"]}
+{"id": "224", "answers": ["PICK1"]}
+{"id": "225", "answers": ["SLC39A3", "SLC39A8", "SLC39A6", "SLC39A10", "SLC39A12", "SLC30A3", "SLC39A1", "SLC39A11", "SLC39A7", "SLC30A7"]}
+{"id": "226", "answers": ["acellular anatomical structure"]}
+{"id": "227", "answers": ["anomaly of the tricuspid valve chordae"]}
+{"id": "228", "answers": ["5alpha-androstane-3beta,17alpha-diol", "5-Alpha-Androstane-3-Beta,17beta-Diol"]}
+{"id": "229", "answers": ["POLB"]}
+{"id": "230", "answers": ["neonatal brainstem dysfunction", "achalasia microcephaly syndrome", "respiratory malformation", "esophageal malformation"]}
+{"id": "231", "answers": ["Bifidobacteriales infectious disease"]}
+{"id": "232", "answers": ["Armodafinil", "Modafinil", "Tramazoline", "Benzodiazepine", "Loprazolam", "Solriamfetol", "Adrafinil"]}
+{"id": "233", "answers": ["ELAC1"]}
+{"id": "234", "answers": ["sensory ataxia", "hereditary ataxia"]}
+{"id": "235", "answers": ["genetic syndromic Pierre Robin syndrome"]}
+{"id": "236", "answers": ["CYB5A"]}
+{"id": "237", "answers": ["Noncanonical activation of NOTCH3", "NOTCH3 Intracellular Domain Regulates Transcription", "Notch-HLH transcription pathway"]}
+{"id": "238", "answers": ["Bosutinib", "Gabapentin enacarbil"]}
+{"id": "239", "answers": ["predisposition to invasive fungal disease due to CARD9 deficiency", "T-B+ severe combined immunodeficiency due to gamma chain deficiency", "severe combined immunodeficiency due to DCLRE1C deficiency"]}
+{"id": "240", "answers": ["conjunctival pterygium"]}
+{"id": "241", "answers": ["Isotretinoin"]}
+{"id": "242", "answers": ["SEPTIN11", "SEPTIN12", "SEPTIN14"]}
+{"id": "243", "answers": ["SLC22A4", "SLC22A5"]}
+{"id": "244", "answers": ["Pyrazole"]}
+{"id": "245", "answers": ["Pyrimidine catabolism", "Pyrimidine salvage"]}
+{"id": "246", "answers": ["Ridaforolimus", "Everolimus"]}
+{"id": "247", "answers": ["acellular anatomical structure"]}
+{"id": "248", "answers": ["cerebellar malformation", "isolated cerebellar vermis agenesis", "isolated hemispheric cerebellar hypoplasia"]}
+{"id": "249", "answers": ["NDUFS6", "ETFDH"]}
+{"id": "250", "answers": ["Idursulfase"]}
+{"id": "251", "answers": ["POF1B"]}
+{"id": "252", "answers": ["Fertilization", "Sperm Motility And Taxes", "Reproduction", "Interaction With Cumulus Cells And The Zona Pellucida"]}
+{"id": "253", "answers": ["Abnormality of the eye", "Abnormality of the integument", "Abnormality of head or neck", "Abnormality of prenatal development or birth", "Growth abnormality", "All", "Abnormality of the immune system"]}
+{"id": "254", "answers": ["infantile epileptic-dyskinetic encephalopathy"]}
+{"id": "255", "answers": ["CTNNB1", "AXIN1"]}
+{"id": "256", "answers": ["pituitary apoplexy", "Sheehan syndrome"]}
+{"id": "257", "answers": ["diamine N-acetyltransferase complex", "DiaA complex"]}
+{"id": "258", "answers": ["pancreas"]}
+{"id": "259", "answers": ["orofacial cleft", "cysts and fistulae of the face and oral cavity", "developmental defect during embryogenesis"]}
+{"id": "260", "answers": ["Cefazolin"]}
+{"id": "261", "answers": ["brachial plexus neuropathy", "nerve lesion", "neuritis", "brachial plexus neuropathy from injury", "amyotrophic neuralgia", "neuritis of upper limb", "brachial plexus neoplasm", "motor nerve neuritis"]}
+{"id": "262", "answers": ["nasal barbel", "nasal bridge", "nasal muscle", "nasal bone", "mesenchyme of fronto-nasal process"]}
+{"id": "263", "answers": ["CABIN1", "PICK1", "HIP1"]}
+{"id": "264", "answers": ["PIWIL4", "PIWIL2", "AGO2", "PIWIL1"]}
+{"id": "265", "answers": ["TVP23B", "TVP23A"]}
+{"id": "266", "answers": ["Terfenadine"]}
+{"id": "267", "answers": ["ocular onchocerciasis"]}
+{"id": "268", "answers": ["EEA1"]}
+{"id": "269", "answers": ["epithelioid malignant peripheral nerve sheath tumor"]}
+{"id": "270", "answers": ["perinatal lethal hypophosphatasia"]}
+{"id": "271", "answers": ["FABP4"]}
+{"id": "272", "answers": ["hereditary amyloidosis", "AFib amyloidosis", "apolipoprotein A-II amyloidosis", "ALys amyloidosis", "AApoAI amyloidosis"]}
+{"id": "273", "answers": ["acute gonococcal endometritis"]}
+{"id": "274", "answers": ["Meprednisone", "Prednisone acetate", "Prednisolone hemisuccinate", "Fluocinolone acetonide", "Fluclorolone", "Betamethasone phosphate", "Dexamethasone"]}
+{"id": "275", "answers": ["hereditary connective tissue disorder", "kyphoscoliotic Ehlers-Danlos syndrome", "connective tissue disease"]}
+{"id": "276", "answers": ["childhood endodermal sinus tumor", "pineal region yolk sac tumor", "yolk sac tumor of central nervous system", "central nervous system nongerminomatous germ cell tumor", "malignant pineal area germ cell neoplasm"]}
+{"id": "277", "answers": ["Ebola hemorrhagic fever"]}
+{"id": "278", "answers": ["vaginal squamous tumor"]}
+{"id": "279", "answers": ["keratin-based scale", "keratin-coated spine", "integumentary system layer", "non-keratinized stratified squamous epithelium", "corneal epithelium", "cell layer", "multi cell part structure", "ectoderm-derived structure"]}
+{"id": "280", "answers": ["TFAP2 (AP-2) family regulates transcription of other transcription factors", "Transcriptional regulation by the AP-2 (TFAP2) family of transcription factors"]}
+{"id": "281", "answers": ["skin disease"]}
+{"id": "282", "answers": ["Abnormality of the skin", "Deviated nasal septum", "Wide nasal bridge"]}
+{"id": "283", "answers": ["IRE1alpha activates chaperones", "XBP1(S) activates chaperone genes", "Unfolded Protein Response (UPR)"]}
+{"id": "284", "answers": ["Deposits immunoreactive to beta-amyloid protein"]}
+{"id": "285", "answers": ["Erlotinib", "Lithium cation", "Lenvatinib", "Pazopanib", "Buserelin", "Tandutinib"]}
+{"id": "286", "answers": ["uterine disease", "uterine cancer", "female reproductive system neoplasm", "corpus uteri neoplasm", "endometrium neoplasm", "uterine cervix neoplasm"]}
+{"id": "287", "answers": ["1,4-Dithiothreitol", "Glutathione disulfide", "Dithioerythritol"]}
+{"id": "288", "answers": ["ureteritis", "ureter tuberculosis", "pyoureter", "urethral syndrome", "ureter neoplasm"]}
+{"id": "289", "answers": ["7-thionicotinamide-adenine-dinucleotide phosphate", "Nicotinamide adenine dinucleotide phosphate", "NADH"]}
+{"id": "290", "answers": ["infantile liver failure"]}
+{"id": "291", "answers": ["nominal aphasia", "specific language impairment", "mixed receptive-expressive language disorder"]}
+{"id": "292", "answers": ["anti-basement membrane glomerulonephritis", "chondroitin-6-sulfaturia, defective cellular immunity, nephrotic syndrome", "familial nephrotic syndrome", "LAMB2-related infantile-onset nephrotic syndrome", "nephrotic syndrome ocular anomalies"]}
+{"id": "293", "answers": ["polyradiculoneuropathy", "polyneuropathy", "inflammatory demyelinating polyradiculoneuropathy", "demyelinating disease"]}
+{"id": "294", "answers": ["nucleus", "mitochondrion", "cytoplasm"]}
+{"id": "295", "answers": ["UBE2E1", "UBE2I", "UBE2G1", "UBE2J1", "UBE2L3", "UBE2L6", "UBE2G2", "UBE2C", "UBE2J2"]}
+{"id": "296", "answers": ["intracellular membrane-bounded organelle", "mitochondrial matrix", "mitochondrion"]}
+{"id": "297", "answers": ["PKA activation"]}
+{"id": "298", "answers": ["Tesevatinib"]}
+{"id": "299", "answers": ["SLC-mediated transmembrane transport"]}
+{"id": "300", "answers": ["CTCF", "PSEN1", "FSD1", "S100A8", "CPLX4", "PPIAL4G"]}
+{"id": "301", "answers": ["macular degeneration, X-linked atrophic", "macular dystrophy, X-linked", "occult macular dystrophy", "macular dystrophy, retinal"]}
+{"id": "302", "answers": ["myelomonocytic leukemia"]}
+{"id": "303", "answers": ["Naproxen", "Indomethacin", "Diclofenac"]}
+{"id": "304", "answers": ["PARP11", "PARP9"]}
+{"id": "305", "answers": ["Doxefazepam"]}
+{"id": "306", "answers": ["Eldelumab", "Plozalizumab"]}
+{"id": "307", "answers": ["cytosolic phospholipase-A2 alpha deficiency associated bleeding disorder", "familial thrombomodulin anomalies"]}
+{"id": "308", "answers": ["Regulation of gene expression in beta cells", "Regulation of beta-cell development"]}
+{"id": "309", "answers": ["Pyrimethamine", "Proguanil", "Pyronaridine"]}
+{"id": "310", "answers": ["facial cleft", "frontofacionasal dysplasia"]}
+{"id": "311", "answers": ["parasitic skin disease", "mite infestation", "tungiasis", "lice infestation", "tick infestation", "myiasis", "hirudiniasis", "parasitic infection"]}
+{"id": "312", "answers": ["Levobetaxolol", "Carteolol", "Metipranolol", "Timolol"]}
+{"id": "313", "answers": ["psychosocial short stature", "pituitary dwarfism"]}
+{"id": "314", "answers": ["CNTRL", "CEP250", "RBP2", "CNTLN"]}
+{"id": "315", "answers": ["EPOR"]}
+{"id": "316", "answers": ["syphilis", "latent syphilis", "neurosyphilis", "congenital syphilis", "asymptomatic neurosyphilis", "tabes dorsalis"]}
+{"id": "317", "answers": ["conjunctivitis", "Adomiparin"]}
+{"id": "318", "answers": ["Nafarelin", "Histrelin", "Leuprolide"]}
+{"id": "319", "answers": ["Localization of the PINCH-ILK-PARVIN complex to focal adhesions"]}
+{"id": "320", "answers": ["pyelonephritis"]}
+{"id": "321", "answers": ["PLAC9P1", "PLAC9"]}
+{"id": "322", "answers": ["BMPR1B", "BMP4", "BMP5", "BMPR2", "BMP6"]}
+{"id": "323", "answers": ["Griseofulvin", "Tioclomarol", "Ziprasidone", "Quingestanol", "Vinflunine", "Coumarin", "Rosuvastatin", "Etamiphylline", "Sulfadiazine"]}
+{"id": "324", "answers": ["RPS27", "RPL27", "RPL3", "RPS29", "NAP1L6P", "RPL26", "RPL27A", "RPS13"]}
+{"id": "325", "answers": ["hereditary breast ovarian cancer syndrome"]}
+{"id": "326", "answers": ["SERPINA6", "MRS2"]}
+{"id": "327", "answers": ["Hirschsprung disease-nail hypoplasia-dysmorphism syndrome", "Hirschsprung disease-type D brachydactyly syndrome", "Hirschsprung disease with ulnar polydactyly, polysyndactyly of big toes, and ventricular septal defect", "Hirschsprung disease-deafness-polydactyly syndrome"]}
+{"id": "328", "answers": ["Abnormal thyroid morphology", "Increased inflammatory response"]}
+{"id": "329", "answers": ["CTAGE1", "TCL6"]}
+{"id": "330", "answers": ["Lorpiprazole"]}
+{"id": "331", "answers": ["(S)-Hmg-Coa"]}
+{"id": "332", "answers": ["GNAL"]}
+{"id": "333", "answers": ["TCN1"]}
+{"id": "334", "answers": ["hyperthyroidism", "thyroid crisis (disease)", "hyperthyroxinemia, familial dysalbuminemic", "thyroid gland disease", "Plummer disease", "selective pituitary resistance to thyroid hormone", "familial hyperthyroidism due to mutations in TSH receptor", "toxic diffuse goiter", "generalized resistance to thyroid hormone"]}
+{"id": "335", "answers": ["Aminobenzoic acid", "Fluorouracil"]}
+{"id": "336", "answers": ["Cyproterone acetate"]}
+{"id": "337", "answers": ["NOTCH1"]}
+{"id": "338", "answers": ["Joubert syndrome with ocular defect", "Joubert syndrome with renal defect", "Joubert syndrome and related disorders", "Joubert syndrome with Jeune asphyxiating thoracic dystrophy"]}
+{"id": "339", "answers": ["Scavenging by Class F Receptors", "Vesicle-mediated transport", "ER-Phagosome pathway"]}
+{"id": "340", "answers": ["TOMM6", "C2orf83"]}
+{"id": "341", "answers": ["hyperbilirubinemia", "hereditary hyperbilirubinemia"]}
+{"id": "342", "answers": ["Raltitrexed", "Pralatrexate", "Choline magnesium trisalicylate"]}
+{"id": "343", "answers": ["RRP7A", "RRP12", "OPTN", "NIP7", "CRYGC"]}
+{"id": "344", "answers": ["HSF2", "TFAP2D", "HSFX4", "HSFX3", "HSF1"]}
+{"id": "345", "answers": ["congenital malabsorptive diarrhea 4", "congenital secretory diarrhea", "congenital diarrhea with enteropathy", "diarrhea 11, malabsorptive, congenital", "diarrheal disease", "diarrhea 9", "diarrhea 10, protein-losing enteropathy type", "syndromic congenital sodium diarrhea"]}
+{"id": "346", "answers": ["acellular anatomical structure", "multicellular anatomical structure"]}
+{"id": "347", "answers": ["protein complex involved in cell-cell adhesion", "protein complex involved in cell-matrix adhesion", "protein complex involved in cell adhesion", "calcineurin complex"]}
+{"id": "348", "answers": ["schneckenbecken dysplasia"]}
+{"id": "349", "answers": ["GBE1", "KIFAP3", "TKFC", "STBD1", "PGD", "OAZ1"]}
+{"id": "350", "answers": ["Emactuzumab", "Nebacumab", "Inclacumab", "Mavrilimumab", "Depatuxizumab"]}
+{"id": "351", "answers": ["Arimoclomol"]}
+{"id": "352", "answers": ["RNA Polymerase II Transcription", "RNA Polymerase II Pre-transcription Events", "RNA Polymerase II Transcription Initiation", "RNA Polymerase II Transcription Elongation"]}
+{"id": "353", "answers": ["NT5C2", "TYMS"]}
+{"id": "354", "answers": ["SPATA46"]}
+{"id": "355", "answers": ["Pantoprazole", "Dexloxiglumide", "Lansoprazole"]}
+{"id": "356", "answers": ["Ecallantide", "Icatibant"]}
+{"id": "357", "answers": ["Cardiomegaly", "Cardiomyopathy", "Left ventricular hypertrophy", "Restrictive cardiomyopathy", "Mitral regurgitation", "Tricuspid regurgitation", "Sudden cardiac death", "Ventriculomegaly"]}
+{"id": "358", "answers": ["Neoplasm of the skin", "Squamous cell carcinoma of the skin"]}
+{"id": "359", "answers": ["Signaling downstream of RAS mutants", "RAS GTPase cycle mutants", "Oncogenic MAPK signaling", "RAS signaling downstream of NF1 loss-of-function variants", "Signaling by MAPK mutants", "Signaling by MRAS-complex mutants", "Signaling by RAF1 mutants", "Signaling by moderate kinase activity BRAF mutants", "Signaling by MAP2K mutants"]}
+{"id": "360", "answers": ["RARS2", "IL13RA2", "PITRM1", "UBC", "TRMT10C", "RILPL2"]}
+{"id": "361", "answers": ["Guanabenz"]}
+{"id": "362", "answers": ["Panobinostat"]}
+{"id": "363", "answers": ["TACR3", "TACR1", "TACR2"]}
+{"id": "364", "answers": ["MK-0354"]}
+{"id": "365", "answers": ["genetic peripheral neuropathy", "peripheral neuropathy", "mitochondrial disease with peripheral neuropathy", "hereditary sensory, motor and autonomic neuropathy", "distal hereditary motor neuropathy", "Charcot-Marie-Tooth disease"]}
+{"id": "366", "answers": ["brain-lung-thyroid syndrome", "Flynn-Aird syndrome", "MOMO syndrome"]}
+{"id": "367", "answers": ["CLDN9"]}
+{"id": "368", "answers": ["SPX"]}
+{"id": "369", "answers": ["FGFR1", "MAPK1"]}
+{"id": "370", "answers": ["GRB10", "IRS2", "GRB2", "IRS1"]}
+{"id": "371", "answers": ["chronic mucocutaneous candidiasis (disease)"]}
+{"id": "372", "answers": ["HSD11B2", "HSD3B1", "NR3C1"]}
+{"id": "373", "answers": ["Miglustat", "Eliglustat", "Velaglucerase alfa", "Taliglucerase alfa", "Alglucerase"]}
+{"id": "374", "answers": ["inhalational anthrax", "anthrax infection", "gastrointestinal anthrax"]}
+{"id": "375", "answers": ["UBR1"]}
+{"id": "376", "answers": ["POT1"]}
+{"id": "377", "answers": ["Argadin", "Argifin"]}
+{"id": "378", "answers": ["congenital tricuspid stenosis", "Ebstein anomaly (disease)", "tricuspid atresia (disease)", "tricuspid valve agenesis"]}
+{"id": "379", "answers": ["Moclobemide", "Selegiline", "Rasagiline", "Furazolidone"]}
+{"id": "380", "answers": ["Pizotifen", "Iprindole", "Mazindol"]}
+{"id": "381", "answers": ["ISYNA1"]}
+{"id": "382", "answers": ["chronic Epstein-Barr virus infection syndrome"]}
+{"id": "383", "answers": ["SAS acetyltransferase complex", "ERBB3:ERBB2 complex", "phosphatidylinositol 3-kinase complex, class IB", "Sm-like protein family complex"]}
+{"id": "384", "answers": ["GLP1R", "GCGR"]}
+{"id": "385", "answers": ["Managlinat dialanetil"]}
+{"id": "386", "answers": ["EMILIN2", "ELN", "EMILIN3"]}
+{"id": "387", "answers": ["deltoid", "muscle organ", "multi-cellular organism", "skeletal muscle organ"]}
+{"id": "388", "answers": ["Fried's tooth and nail syndrome"]}
+{"id": "389", "answers": ["hemolytic anemia"]}
+{"id": "390", "answers": ["interstitial lung disease specific to childhood", "interstitial lung disease", "secondary interstitial lung disease specific to childhood associated with a metabolic disease", "interstitial lung disease specific to infancy"]}
+{"id": "391", "answers": ["chronic myelogenous leukemia, BCR-ABL1 positive"]}
+{"id": "392", "answers": ["Phenylacetic acid"]}
+{"id": "393", "answers": ["muscle structure"]}
+{"id": "394", "answers": ["acellular anatomical structure"]}
+{"id": "395", "answers": ["SFTPC"]}
+{"id": "396", "answers": ["neoplastic disease or syndrome", "cancer-related condition", "paraneoplastic syndrome", "carcinoid syndrome"]}
+{"id": "397", "answers": ["Silicon dioxide"]}
+{"id": "398", "answers": ["pseudoaminopterin syndrome", "craniofaciofrontodigital syndrome"]}
+{"id": "399", "answers": ["MT1F", "MT1H", "MT1B"]}
+{"id": "400", "answers": ["TNFRSF14"]}
+{"id": "401", "answers": ["peripheral nervous system disease"]}
+{"id": "402", "answers": ["Armodafinil", "Ramelteon"]}
+{"id": "403", "answers": ["p75 NTR receptor-mediated signalling", "p75NTR signals via NF-kB", "NFG and proNGF binds to p75NTR", "Regulated proteolysis of p75NTR", "p75NTR regulates axonogenesis", "p75NTR negatively regulates cell cycle via SC1", "Cell death signalling via NRAGE, NRIF and NADE", "Death Receptor Signalling", "Ceramide signalling", "p75NTR recruits signalling complexes"]}
+{"id": "404", "answers": ["Transcriptional Regulation by MECP2"]}
+{"id": "405", "answers": ["KCNN3"]}
+{"id": "406", "answers": ["dysautonomia", "autonomic neuropathy"]}
+{"id": "407", "answers": ["ZBTB49"]}
+{"id": "408", "answers": ["Damoctocog alfa pegol", "Pomalidomide", "Peginterferon alfacon-1", "Lenalidomide"]}
+{"id": "409", "answers": ["NDN"]}
+{"id": "410", "answers": ["Kasabach-Merritt syndrome"]}
+{"id": "411", "answers": ["Bacampicillin", "Cinoxacin"]}
+{"id": "412", "answers": ["Atomoxetine", "Dextroamphetamine", "Lisdexamfetamine", "Dexmethylphenidate"]}
+{"id": "413", "answers": ["rolandic epilepsy-paroxysmal exercise-induced dystonia-writer's cramp syndrome", "spasticity-ataxia-gait anomalies syndrome"]}
+{"id": "414", "answers": ["GATA1", "RIN1", "IL1R1"]}
+{"id": "415", "answers": ["AAMP"]}
+{"id": "416", "answers": ["drug-induced liver injury"]}
+{"id": "417", "answers": ["rectal neuroendocrine tumor G1", "neuroendocrine tumor of rectum, well differentiated, low or intermediate grade", "rectum neuroendocrine neoplasm"]}
+{"id": "418", "answers": ["lung adenocarcinoma in situ"]}
+{"id": "419", "answers": ["RNA Polymerase II Transcription", "Formation of RNA Pol II elongation complex", "Formation of the Early Elongation Complex", "RNA Pol II CTD phosphorylation and interaction with CE"]}
+{"id": "420", "answers": ["semantic dementia"]}
+{"id": "421", "answers": ["CSKMT"]}
+{"id": "422", "answers": ["HOXD11"]}
+{"id": "423", "answers": ["turnpenny-fry syndrome"]}
+{"id": "424", "answers": ["Imiquimod"]}
+{"id": "425", "answers": ["Respiratory electron transport", "Mitochondrial protein import", "Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins."]}
+{"id": "426", "answers": ["Abnormality of the respiratory system", "Abnormal cellular phenotype", "All", "Growth abnormality", "Abnormality of the immune system", "Abnormality of the breast", "Abnormality of blood and blood-forming tissues", "Abnormality of the thoracic cavity", "Abnormality of metabolism/homeostasis"]}
+{"id": "427", "answers": ["Aetiocholanolone"]}
+{"id": "428", "answers": ["Vestipitant", "Tenonitrozole", "Calcium cation", "BETA-METHYLLACTOSIDE", "Ciprofibrate"]}
+{"id": "429", "answers": ["neurotic depression", "hepatic encephalopathy"]}
+{"id": "430", "answers": ["SLCO1C1"]}
+{"id": "431", "answers": ["myelodysplastic/myeloproliferative disease", "myelodysplastic/myeloproliferative Neoplasm", "atypical chronic myeloid leukemia, BCR-ABL1 negative"]}
+{"id": "432", "answers": ["familial atypical multiple mole melanoma syndrome", "Carney-Stratakis syndrome", "melanoma and neural system tumor syndrome"]}
+{"id": "433", "answers": ["succinyl-CoA metabolic process", "succinate metabolic process"]}
+{"id": "434", "answers": ["secretory uterine corpus endometrioid adenocarcinoma", "fallopian tube endometrioid adenocarcinoma"]}
+{"id": "435", "answers": ["bone neoplasm", "hereditary neoplastic syndrome", "exostoses, multiple,", "exostosis", "disorder of O-xylosylglycan synthesis", "dysspondyloenchondromatosis", "multicentric osteolysis, nodulosis, and arthropathy"]}
+{"id": "436", "answers": ["RRP12", "RRP7A", "RRP36"]}
+{"id": "437", "answers": ["Complex I biogenesis", "Respiratory electron transport", "Mitochondrial protein import"]}
+{"id": "438", "answers": ["SLC8A1", "CALHM3"]}
+{"id": "439", "answers": ["AR"]}
+{"id": "440", "answers": ["respiratory malformation", "respiratory or mediastinal malformation", "pulmonary emphysema", "congenital pulmonary lymphangiectasia", "neonatal acute respiratory distress due to SP-B deficiency", "bronchopulmonary dysplasia", "mucopolysaccharidosis-like syndrome with congenital heart defects and hematopoietic disorders"]}
+{"id": "441", "answers": ["congenital tricuspid stenosis", "accessory tricuspid valve tissue", "tricuspid valve agenesis", "tricuspid valve disease", "anomaly of the tricuspid subvalvular apparatus", "straddling or overriding tricuspid valve"]}
+{"id": "442", "answers": ["anxiety disorder", "oculopharyngodistal myopathy"]}
+{"id": "443", "answers": ["lung carcinoma in situ", "gall bladder carcinoma in situ"]}
+{"id": "444", "answers": ["SULF2"]}
+{"id": "445", "answers": ["atrial fibrillation (disease)", "hyperthyroidism"]}
+{"id": "446", "answers": ["immune system process", "viral process"]}
+{"id": "447", "answers": ["ADCY1"]}
+{"id": "448", "answers": ["Levofloxacin", "Ofloxacin", "Norfloxacin", "Moxifloxacin"]}
+{"id": "449", "answers": ["laminopathy"]}
+{"id": "450", "answers": ["PET117", "NFS1", "TUSC2"]}
+{"id": "451", "answers": ["Ro 12-7310", "Sarecycline", "Norgestrienone", "Eravacycline"]}
+{"id": "452", "answers": ["Abnormal cellular phenotype", "Abnormality of the integument", "Abnormality of head or neck"]}
+{"id": "453", "answers": ["isolated autosomal dominant hypomagnesemia, Glaudemans type"]}
+{"id": "454", "answers": ["metabolic zone of liver"]}
+{"id": "455", "answers": ["SLC38A1", "SLC38A3", "SLC7A8", "GLS2", "SLC6A14"]}
+{"id": "456", "answers": ["Microtubule-dependent trafficking of connexons from Golgi to the plasma membrane"]}
+{"id": "457", "answers": ["angioma serpiginosum", "tufted angioma (disease)"]}
+{"id": "458", "answers": ["cytosol", "mitochondrion", "mitochondrial matrix", "extracellular exosome", "external side of plasma membrane", "protein-containing complex", "region of cytosol", "chromatin", "Rb-E2F complex", "nucleus"]}
+{"id": "459", "answers": ["mammary bud", "mammary gland smooth muscle", "mammary duct terminal end bud", "mammary duct", "mammary gland connective tissue", "thoracic mammary gland", "mammary gland cord", "mesenchyme of mammary gland", "mammary lobe"]}
+{"id": "460", "answers": ["Amikacin"]}
+{"id": "461", "answers": ["Retinal detachment", "Abnormality of the optic nerve", "Chorioretinal coloboma", "Ciliary body coloboma"]}
+{"id": "462", "answers": ["TTR"]}
+{"id": "463", "answers": ["thymoma", "noninvasive malignant thymoma", "thymic epithelial neoplasm", "invasive malignant thymoma", "malignant type AB thymoma", "malignant type A thymoma"]}
+{"id": "464", "answers": ["Pergolide"]}
+{"id": "465", "answers": ["2-Aminoethanimidic Acid"]}
+{"id": "466", "answers": ["Bietaserpine", "Flurbiprofen axetil", "Ramatroban", "Argatroban", "Macitentan", "Iloprost"]}
+{"id": "467", "answers": ["CNN2", "BMP6", "MMP7"]}
+{"id": "468", "answers": ["atypical endometrial hyperplasia", "endometrial hyperplasia"]}
+{"id": "469", "answers": ["amenorrhea (disease)", "primary ovarian failure", "uterine anomalies", "polycystic ovary syndrome"]}
+{"id": "470", "answers": ["myocardial ischemia", "coronary artery disease"]}
+{"id": "471", "answers": ["colon inflammatory polyp", "adenomatous colon polyp"]}
+{"id": "472", "answers": ["autosomal dominant osteosclerosis, Worth type"]}
+{"id": "473", "answers": ["toxic or drug-related embryofetopathy"]}
+{"id": "474", "answers": ["primary familial polycythemia due to EPO receptor mutation", "Chuvash polycythemia"]}
+{"id": "475", "answers": ["congenital disorder of glycosylation", "ablepharon macrostomia syndrome"]}
+{"id": "476", "answers": ["Rimexolone"]}
+{"id": "477", "answers": ["Diphenadione"]}
+{"id": "478", "answers": ["S-(2,4-dinitrophenyl)glutathione", "(9R,10R)-9-(S-glutathionyl)-10-hydroxy-9,10-dihydrophenanthrene", "(9S,10S)-9-(S-glutathionyl)-10-hydroxy-9,10-dihydrophenanthrene", "Glutathione disulfide"]}
+{"id": "479", "answers": ["follicular dendritic cell sarcoma"]}
+{"id": "480", "answers": ["Bempedoic acid"]}
+{"id": "481", "answers": ["CRX"]}
+{"id": "482", "answers": ["Mismatch repair (MMR) directed by MSH2:MSH6 (MutSalpha)", "Mismatch repair (MMR) directed by MSH2:MSH3 (MutSbeta)", "Defective Mismatch Repair Associated With MSH3", "Defective Mismatch Repair Associated With MSH6", "Defective Mismatch Repair Associated With MLH1"]}
+{"id": "483", "answers": ["DNAJB2"]}
+{"id": "484", "answers": ["respiratory tract infectious disease", "streptococcal pneumonia"]}
+{"id": "485", "answers": ["Delirium", "Memory impairment"]}
+{"id": "486", "answers": ["spinal cord disease", "genetic nervous system disorder"]}
+{"id": "487", "answers": ["Candoxatril", "Daglutril", "Thiorphan"]}
+{"id": "488", "answers": ["Rift valley fever"]}
+{"id": "489", "answers": ["CYP11B1", "CYP11B2"]}
+{"id": "490", "answers": ["hypohidrotic ectodermal dysplasia"]}
+{"id": "491", "answers": ["Geranylgeranyl diphosphate"]}
+{"id": "492", "answers": ["negative regulation of protein polymerization", "negative regulation of protein homodimerization activity", "negative regulation of protein binding", "negative regulation of protein processing", "negative regulation of protein-containing complex assembly"]}
+{"id": "493", "answers": ["SPHK1"]}
+{"id": "494", "answers": ["GAP43"]}
+{"id": "495", "answers": ["CREB1", "CREB3L2", "CREB3L4", "CREB3"]}
+{"id": "496", "answers": ["Quizartinib", "Midostaurin", "Gilteritinib", "Tandutinib"]}
+{"id": "497", "answers": ["partial deletion of chromosome 12", "12q15q21.1 microdeletion syndrome", "distal monosomy 12q", "12q14 microdeletion syndrome", "non-distal monosomy 12q"]}
+{"id": "498", "answers": ["Cornelia de Lange syndrome"]}
+{"id": "499", "answers": ["AICA ribonucleotide"]}
+{"id": "500", "answers": ["macular degeneration", "disorder of iron metabolism and transport"]}
+{"id": "501", "answers": ["Nizatidine"]}
+{"id": "502", "answers": ["Erythropoietin activates Phospholipase C gamma (PLCG)"]}
+{"id": "503", "answers": ["RNA Polymerase II Transcription", "Transcriptional regulation by the AP-2 (TFAP2) family of transcription factors", "Nuclear Receptor transcription pathway", "FOXO-mediated transcription", "Transcriptional Regulation by TP53", "Transcriptional Regulation by VENTX", "Transcriptional Regulation by MECP2", "Notch-HLH transcription pathway", "Transcriptional regulation by RUNX2"]}
+{"id": "504", "answers": ["NWD1", "WDR24", "WDR27", "WDR73", "WDR49", "WDR25"]}
+{"id": "505", "answers": ["N-(2-AMINOETHYL)-2-{3-CHLORO-4-[(4-ISOPROPYLBENZYL)OXY]PHENYL} ACETAMIDE", "(2R)-N-{4-[Ethyl(phenyl)sulfamoyl]-2-methylphenyl}-3,3,3-trifluoro-2-hydroxy-2-methylpropanamide", "4-[(3-CHLORO-4-{[(2R)-3,3,3-TRIFLUORO-2-HYDROXY-2-METHYLPROPANOYL]AMINO}PHENYL)SULFONYL]-N,N-DIMETHYLBENZAMIDE", "4-[4-(4-methoxyphenyl)-5-methyl-1H-pyrazol-3-yl]benzene-1,3-diol", "4-({(2R,5S)-2,5-DIMETHYL-4-[(2R)-3,3,3-TRIFLUORO-2-HYDROXY-2-METHYLPROPANOYL]PIPERAZIN-1-YL}CARBONYL)BENZONITRILE", "Adenosine 5'-[gamma-thio]triphosphate"]}
+{"id": "506", "answers": ["otitis media with effusion"]}
+{"id": "507", "answers": ["hormone-mediated signaling pathway", "negative regulation of growth hormone secretion", "regulation of protein-containing complex assembly", "insulin-like growth factor receptor signaling pathway", "regulation of insulin secretion", "regulation of protein phosphorylation"]}
+{"id": "508", "answers": ["D-alpha-Tocopherol acetate", "alpha-Tocopherol acetate", "Vitamin E", "alpha-Tocopherol succinate", "Tocopherol", "Tocofersolan"]}
+{"id": "509", "answers": ["Adefovir dipivoxil"]}
+{"id": "510", "answers": ["anterior pituitary gland disease", "pituitary adenoma", "hypophysitis", "adenohypophysitis", "pituitary apoplexy", "hyperpituitarism", "panhypophysitis"]}
+{"id": "511", "answers": ["acellular anatomical structure", "endoderm-derived structure", "structure with developmental contribution from neural crest", "mesoderm-derived structure", "multicellular anatomical structure", "ectoderm-derived structure"]}
+{"id": "512", "answers": ["ALG14"]}
+{"id": "513", "answers": ["Piroxicam", "Diclofenac"]}
+{"id": "514", "answers": ["UNC13B"]}
+{"id": "515", "answers": ["TYRO3", "TEK"]}
+{"id": "516", "answers": ["TFR2", "TFRC"]}
+{"id": "517", "answers": ["Pentose phosphate pathway"]}
+{"id": "518", "answers": ["SPAG5", "SPAG5-AS1", "ATG5", "SIPA1L2", "PDS5B", "SIPA1L3"]}
+{"id": "519", "answers": ["Constrictive median neuropathy", "Hand pain", "Thenar muscle atrophy"]}
+{"id": "520", "answers": ["Mendelian disease", "inherited odontologic disease", "dentin dysplasia-sclerotic bones syndrome"]}
+{"id": "521", "answers": ["CISH", "BCL2L11"]}
+{"id": "522", "answers": ["combined immunodeficiency with faciooculoskeletal anomalies", "cerebellar-facial-dental syndrome", "intellectual disability-obesity-brain malformations-facial dysmorphism syndrome"]}
+{"id": "523", "answers": ["benign neoplasm of oral cavity", "benign neoplasm of pharynx"]}
+{"id": "524", "answers": ["hyperthyroxinemia", "hyperthyroidism", "familial gestational hyperthyroidism", "hyperthyroxinemia, euthyroid, caused by generalized 5-prime-deiodinase deficiency"]}
+{"id": "525", "answers": ["Prasugrel"]}
+{"id": "526", "answers": ["SMARCA5"]}
+{"id": "527", "answers": ["acromegaly", "familial hyperprolactinemia", "obesity disorder", "aromatase deficiency"]}
+{"id": "528", "answers": ["PPI-2458"]}
+{"id": "529", "answers": ["lipomyelomeningocele"]}
+{"id": "530", "answers": ["PRKG1", "SLC6A4"]}
+{"id": "531", "answers": ["SMTNL1"]}
+{"id": "532", "answers": ["Tramiprosate", "Lorcaserin"]}
+{"id": "533", "answers": ["Teduglutide", "Candesartan", "Candesartan cilexetil", "Amlodipine"]}
+{"id": "534", "answers": ["Methantheline", "Propantheline", "Mepenzolate"]}
+{"id": "535", "answers": ["IPs transport between nucleus and cytosol"]}
+{"id": "536", "answers": ["PTGIS", "PTGDS", "TBXAS1", "PTGS1"]}
+{"id": "537", "answers": ["pacman dysplasia"]}
+{"id": "538", "answers": ["RAB8A"]}
+{"id": "539", "answers": ["familial pterygium of the conjunctiva"]}
+{"id": "540", "answers": ["FAM220A", "PARP9"]}
+{"id": "541", "answers": ["saliva", "saliva-secreting gland", "oral gland", "oral siphon"]}
+{"id": "542", "answers": ["Vidarabine"]}
+{"id": "543", "answers": ["CCL23"]}
+{"id": "544", "answers": ["non-syndromic uterovaginal malformation"]}
+{"id": "545", "answers": ["Tideglusib", "Alsterpaullone", "3-({[(3S)-3,4-dihydroxybutyl]oxy}amino)-1H,2'H-2,3'-biindol-2'-one", "(2S)-1-(1H-INDOL-3-YL)-3-{[5-(3-METHYL-1H-INDAZOL-5-YL)PYRIDIN-3-YL]OXY}PROPAN-2-AMINE", "3-[3-(2,3-Dihydroxy-Propylamino)-Phenyl]-4-(5-Fluoro-1-Methyl-1h-Indol-3-Yl)-Pyrrole-2,5-Dione", "6-bromoindirubin-3'-oxime"]}
+{"id": "546", "answers": ["PTGS1", "PTGS2"]}
+{"id": "547", "answers": ["pleomorphic breast carcinoma"]}
+{"id": "548", "answers": ["urolithiasis", "nephrolithiasis", "urinary system disease", "lower urinary tract calculus", "obsolete hyperuricemia (disease)"]}
+{"id": "549", "answers": ["intracranial liposarcoma"]}
+{"id": "550", "answers": ["Fluvastatin", "Pitavastatin", "Rosuvastatin", "Atorvastatin"]}
+{"id": "551", "answers": ["MMS19"]}
+{"id": "552", "answers": ["disorder of glutamate decarboxylase"]}
+{"id": "553", "answers": ["PUDP"]}
+{"id": "554", "answers": ["muscle tissue", "skeletal muscle tissue", "smooth muscle tissue"]}
+{"id": "555", "answers": ["malignant mixed neoplasm"]}
+{"id": "556", "answers": ["tetanus"]}
+{"id": "557", "answers": ["cytosol", "membrane", "cytoplasm"]}
+{"id": "558", "answers": ["Metalloprotease DUBs"]}
+{"id": "559", "answers": ["Carbamazepine"]}
+{"id": "560", "answers": ["TIMM8B"]}
+{"id": "561", "answers": ["Neoplasm of the stomach", "Gastrointestinal stroma tumor", "Neoplasm of the small intestine", "Neoplasm of the colon", "Esophageal neoplasm", "Neoplasm of the rectum", "Sarcoma", "Intestinal obstruction", "Gastrointestinal hemorrhage"]}
+{"id": "562", "answers": ["Tourette syndrome"]}
+{"id": "563", "answers": ["defect in conserved oligomeric Golgi complex", "microcephaly-brain defect-spasticity-hypernatremia syndrome"]}
+{"id": "564", "answers": ["Clindamycin", "Cortisone acetate"]}
+{"id": "565", "answers": ["KCNK12", "KCNK1", "KCNK18", "KCNK3"]}
+{"id": "566", "answers": ["ARPC3", "ARPC2", "ARPC5L"]}
+{"id": "567", "answers": ["extramedullary plasmacytoma", "solitary plasmacytoma of chest wall"]}
+{"id": "568", "answers": ["Tanespimycin"]}
+{"id": "569", "answers": ["Tideglusib", "3-({[(3S)-3,4-dihydroxybutyl]oxy}amino)-1H,2'H-2,3'-biindol-2'-one", "Phosphoaminophosphonic Acid-Adenylate Ester", "6-bromoindirubin-3'-oxime", "3-[3-(2,3-Dihydroxy-Propylamino)-Phenyl]-4-(5-Fluoro-1-Methyl-1h-Indol-3-Yl)-Pyrrole-2,5-Dione", "Alsterpaullone"]}
+{"id": "570", "answers": ["SPRED1"]}
+{"id": "571", "answers": ["fibroepithelial polyp", "reactive cutaneous fibrous lesion"]}
+{"id": "572", "answers": ["RUNX1 regulates transcription of genes involved in differentiation of HSCs"]}
+{"id": "573", "answers": ["RUNX1 regulates transcription of genes involved in differentiation of myeloid cells", "RUNX1 regulates transcription of genes involved in differentiation of HSCs"]}
+{"id": "574", "answers": ["inborn disorder of methionine cycle and sulfur amino acid metabolism", "autosomal recessive extra-oral halitosis", "methionine adenosyltransferase deficiency", "inherited amino acid metabolic disorder"]}
+{"id": "575", "answers": ["PPP1R14A"]}
+{"id": "576", "answers": ["Ecallantide", "Icatibant", "Conestat alfa"]}
+{"id": "577", "answers": ["Calcium cation"]}
+{"id": "578", "answers": ["diabetes mellitus (disease)", "type 2 diabetes mellitus", "malignant mesothelioma (disease)", "mesothelioma"]}
+{"id": "579", "answers": ["primary cutaneous amyloidosis"]}
+{"id": "580", "answers": ["syndromic disease", "Gilbert syndrome", "familial intrahepatic cholestasis", "cataract skeletal anomalies"]}
+{"id": "581", "answers": ["Thalidomide"]}
+{"id": "582", "answers": ["OTUD7B"]}
+{"id": "583", "answers": ["Ipilimumab", "Nivolumab"]}
+{"id": "584", "answers": ["PICK1", "AKT1", "PRKCH", "PRKCB", "PRKCE", "PRKCG", "PRKAA1", "PRKCZ"]}
+{"id": "585", "answers": ["trichofolliculoma", "pilosebaceous hamartoma"]}
+{"id": "586", "answers": ["Tramazoline", "Brompheniramine", "Cyproheptadine", "Ethchlorvynol", "Thonzylamine", "Propylhexedrine", "HY10275"]}
+{"id": "587", "answers": ["IL1B", "IL1A", "IL1RAP"]}
+{"id": "588", "answers": ["CIAO1"]}
+{"id": "589", "answers": ["Bosentan"]}
+{"id": "590", "answers": ["Inositol phosphate metabolism"]}
+{"id": "591", "answers": ["LRPAP1", "PPP1CA", "APP", "GGA2"]}
+{"id": "592", "answers": ["CFL1", "ABCB4", "SPRY2"]}
+{"id": "593", "answers": ["Lowe-Kohn-Cohen syndrome"]}
+{"id": "594", "answers": ["PHGDH", "SDS"]}
+{"id": "595", "answers": ["1-ACETYL-2-CARBOXYPIPERIDINE"]}
+{"id": "596", "answers": ["Apraclonidine", "Lansoprazole", "Cysteamine", "Cisapride", "Sulindac"]}
+{"id": "597", "answers": ["Chondroitin sulfate"]}
+{"id": "598", "answers": ["AKR1C3"]}
+{"id": "599", "answers": ["UBR4", "RAD18", "UBE3B"]}
+{"id": "600", "answers": ["RARA", "RXRA", "RARG", "RXRG"]}
+{"id": "601", "answers": ["POF1B", "ARPC5L"]}
+{"id": "602", "answers": ["Charcot-Marie-Tooth disease"]}
+{"id": "603", "answers": ["familial visceral amyloidosis"]}
+{"id": "604", "answers": ["Zinc efflux and compartmentalization by the SLC30 family"]}
+{"id": "605", "answers": ["familial hyperaldosteronism"]}
+{"id": "606", "answers": ["congenital tricuspid stenosis", "tricuspid valve agenesis", "Ebstein anomaly (disease)", "tricuspid atresia (disease)", "tricuspid valve disease", "arrhythmogenic right ventricular dysplasia", "tricuspid valve prolapse (disease)", "anomaly of the tricuspid subvalvular apparatus"]}
+{"id": "607", "answers": ["infantile glycine encephalopathy", "neonatal glycine encephalopathy", "atypical glycine encephalopathy"]}
+{"id": "608", "answers": ["ependymoblastoma", "adult central nervous system primitive neuroectodermal neoplasm", "pediatric cerebral ependymoblastoma", "pediatric infratentorial ependymoblastoma", "central nervous system primitive neuroectodermal neoplasm", "central nervous system Ewing sarcoma/peripheral primitive neuroectodermal tumor"]}
+{"id": "609", "answers": ["TP53AIP1", "TP53BP2", "TRIAP1", "TP53BP1", "TP53INP1", "TP53I3", "PDCD5", "PPP1R13B", "TP53RK"]}
+{"id": "610", "answers": ["achalasia (disease)", "idiopathic achalasia", "alacrima, achalasia, and intellectual disability syndrome", "achalasia microcephaly syndrome", "deafness-vitiligo-achalasia syndrome", "Moyamoya disease with early-onset achalasia", "spinocerebellar degeneration with slow eye movements", "Oroacral syndrome, Verloes-Koulischer type", "proximal myopathy with extrapyramidal signs"]}
+{"id": "611", "answers": ["ACHE"]}
+{"id": "612", "answers": ["inborn disorder of fatty acid oxidation and ketone body metabolism", "disorder of fatty acid oxidation and ketogenesis", "disorder of carnitine cycle and carnitine transport", "inherited fatty acid metabolism disorder", "beta-ketothiolase deficiency", "3-hydroxyacyl-CoA dehydrogenase deficiency"]}
+{"id": "613", "answers": ["genetic nervous system disorder", "myalgic encephalomeyelitis/chronic fatigue syndrome", "Ullrich congenital muscular dystrophy", "skeletal dysplasia-epilepsy-short stature syndrome", "arthrogryposis due to muscular dystrophy", "metabolic disease involving other neurotransmitter deficiency", "cognitive impairment - coarse facies - heart defects - obesity - pulmonary involvement - short stature - skeletal dysplasia syndrome", "intellectual disability-seizures-macrocephaly-obesity syndrome", "oculopharyngodistal myopathy", "intellectual disability-obesity-prognathism-eye and skin anomalies syndrome"]}
+{"id": "614", "answers": ["Activation of SMO"]}
+{"id": "615", "answers": ["Fluvastatin", "Mevastatin", "Pitavastatin", "Lovastatin", "Ezetimibe", "Simvastatin"]}
+{"id": "616", "answers": ["Coproporphyrinogen III"]}
+{"id": "617", "answers": ["hypertrophic cardiomyopathy", "intrinsic cardiomyopathy", "cardiomyopathy"]}
+{"id": "618", "answers": ["MT4", "ZNF843", "MT1E", "TEX13D", "MT1G", "FER1L6", "AMZ1", "RNF224", "MT1X", "ZNF474"]}
+{"id": "619", "answers": ["RAF1", "BRAF"]}
+{"id": "620", "answers": ["Cerlapirdine"]}
+{"id": "621", "answers": ["desmoplastic small round cell tumor"]}
+{"id": "622", "answers": ["Becaplermin"]}
+{"id": "623", "answers": ["CCR1", "CCL7"]}
+{"id": "624", "answers": ["ketoacidosis due to monocarboxylate transporter-1 deficiency", "beta-ketothiolase deficiency", "methylmalonic aciduria/acidemia and homocystinuria"]}
+{"id": "625", "answers": ["ovarian germ cell tumor", "childhood teratoma of the ovary", "childhood germ cell tumor", "childhood ovarian yolk sac tumor", "childhood ovarian embryonal carcinoma", "pediatric ovarian dysgerminoma", "childhood gonadal germ cell tumor"]}
+{"id": "626", "answers": ["inherited auditory system disease", "syndromic genetic deafness"]}
+{"id": "627", "answers": ["Methazolamide"]}
+{"id": "628", "answers": ["SLC10A7"]}
+{"id": "629", "answers": ["orofacial cleft"]}
+{"id": "630", "answers": ["USP9Y", "USP19", "USP11", "USP2", "UBD"]}
+{"id": "631", "answers": ["kaposiform hemangioendothelioma", "familial sick sinus syndrome"]}
+{"id": "632", "answers": ["Decreased mucosal sucrase-isomaltase activity", "Malabsorption", "Autosomal recessive inheritance", "Abdominal pain", "Abdominal distention", "Vomiting", "Abdominal colic", "Nephrolithiasis"]}
+{"id": "633", "answers": ["WFDC10A", "WFDC2", "WFDC13", "WFDC12", "WFDC10B", "WFDC3", "WFDC5", "WFDC11", "WFDC9"]}
+{"id": "634", "answers": ["GAPLINC"]}
+{"id": "635", "answers": ["uremia", "peripheral neuropathy", "autonomic neuropathy", "kidney failure", "ischemic neuropathy", "autoimmune neuropathy", "inflammatory and toxic neuropathy", "diabetic neuropathy", "polyneuropathy"]}
+{"id": "636", "answers": ["neurofibromatosis", "neurofibromatosis type 1 due to NF1 mutation or intragenic deletion"]}
+{"id": "637", "answers": ["HNRNPDL", "HNRNPD", "HNRNPH1", "HNRNPL"]}
+{"id": "638", "answers": ["PAMR1"]}
+{"id": "639", "answers": ["Belinostat", "Abexinostat", "Pracinostat"]}
+{"id": "640", "answers": ["Zinc transporters", "Zinc influx into cells by the SLC39 gene family", "Zinc efflux and compartmentalization by the SLC30 family", "SLC-mediated transmembrane transport", "Sodium-coupled sulphate, di- and tri-carboxylate transporters"]}
+{"id": "641", "answers": ["adult-onset myasthenia gravis"]}
+{"id": "642", "answers": ["hematopoietic and lymphoid cell neoplasm", "lymphoma", "lymphoid leukemia (disease)", "precursor lymphoblastic lymphoma/leukemia", "neoplasm of immature B and T cells"]}
+{"id": "643", "answers": ["systemic lupus erythematosus (disease)"]}
+{"id": "644", "answers": ["Osteoporosis", "Reduced bone mineral density", "Bone pain", "Osteopenia", "Craniosynostosis"]}
+{"id": "645", "answers": ["Avatrombopag"]}
+{"id": "646", "answers": ["hereditary motor and sensory neuropathy, Okinawa type", "autosomal recessive axonal hereditary motor and sensory neuropathy"]}
+{"id": "647", "answers": ["Dysphagia"]}
+{"id": "648", "answers": ["Bunazosin"]}
+{"id": "649", "answers": ["spirochaetales infections", "Borrelia infectious disease"]}
+{"id": "650", "answers": ["hypoblast (generic)", "thyroid primordium", "hypobranchial element", "hypobranchial 2 bone"]}
+{"id": "651", "answers": ["aniridia - intellectual disability syndrome", "aniridia-ptosis-intellectual disability-familial obesity syndrome", "aniridia-renal agenesis-psychomotor retardation syndrome", "aniridia-cerebellar ataxia-intellectual disability syndrome"]}
+{"id": "652", "answers": ["beta-D-Galactosamine"]}
+{"id": "653", "answers": ["MTTP", "PLTP", "LRPAP1", "HADHB"]}
+{"id": "654", "answers": ["C8B"]}
+{"id": "655", "answers": ["Mefenorex", "Avasimibe", "Tioclomarol", "Cefozopran", "Mefruside"]}
+{"id": "656", "answers": ["thiopurine S-methyltransferase deficiency", "nucleoside diphosphate-linked moiety X Motif 15 deficiency"]}
+{"id": "657", "answers": ["ENHO"]}
+{"id": "658", "answers": ["CTSH", "CTSF", "CTSO", "CTSV", "CTSW", "CTSZ", "CTSS", "CTSL"]}
+{"id": "659", "answers": ["acquired factor XIII deficiency", "acquired coagulation factor deficiency"]}
+{"id": "660", "answers": ["STING1", "IFI16", "CGAS"]}
+{"id": "661", "answers": ["vestigial structure", "mesoderm-derived structure"]}
+{"id": "662", "answers": ["Prednisolone"]}
+{"id": "663", "answers": ["familial thyroid carcinoma", "medullary thyroid gland carcinoma"]}
+{"id": "664", "answers": ["muscular dystrophy, pseudohypertrophic, with Internalized capillaries", "muscular dystrophy, scapulohumeral", "muscular dystrophy-dystroglycanopathy (congenital)", "muscular dystrophy, congenital, with rapid progression", "Becker muscular dystrophy", "peripheral neuropathy-myopathy-hoarseness-hearing loss syndrome", "congenital myopathy with internal nuclei and atypical cores"]}
+{"id": "665", "answers": ["Magnesium carbonate", "Cyclothiazide", "Ethoxzolamide", "Cimetidine"]}
+{"id": "666", "answers": ["Omalizumab"]}
+{"id": "667", "answers": ["pancreatic intraductal papillary-mucinous carcinoma"]}
+{"id": "668", "answers": ["JDP2", "MGA", "POLR3D", "POLR2D"]}
+{"id": "669", "answers": ["RHOG", "ARHGAP1", "RND1"]}
+{"id": "670", "answers": ["Lonafarnib", "Fluvastatin"]}
+{"id": "671", "answers": ["borderline ovarian serous tumor", "serous neoplasm", "malignant ovarian serous tumor", "ovarian epithelial tumor", "ovarian cystadenoma", "ovarian serous adenocarcinoma"]}
+{"id": "672", "answers": ["Monopotassium phosphate"]}
+{"id": "673", "answers": ["Kinesins", "Post-chaperonin tubulin folding pathway", "Mitotic Prometaphase", "COPI-dependent Golgi-to-ER retrograde traffic", "RHO GTPases activate IQGAPs", "Gap junction assembly", "Microtubule-dependent trafficking of connexons from Golgi to the plasma membrane", "Carboxyterminal post-translational modifications of tubulin", "Formation of tubulin folding intermediates by CCT/TriC"]}
+{"id": "674", "answers": ["adrenal insufficiency"]}
+{"id": "675", "answers": ["ESR1"]}
+{"id": "676", "answers": ["ABHD6"]}
+{"id": "677", "answers": ["testicular trophoblastic tumor", "uterine corpus choriocarcinoma", "non-gestational choriocarcinoma", "gestational choriocarcinoma", "choriocarcinoma of ovary"]}
+{"id": "678", "answers": ["Opitz G/BBB syndrome", "X-linked Opitz G/BBB syndrome"]}
+{"id": "679", "answers": ["TTR"]}
+{"id": "680", "answers": ["glomerulonephritis", "familial nephrotic syndrome"]}
+{"id": "681", "answers": ["NCAM1", "CACNA1S"]}
+{"id": "682", "answers": ["silver-Russell syndrome due to 7p11.2p13 microduplication", "silver-Russell syndrome due to 11p15 microduplication", "silver-Russell syndrome due to maternal uniparental disomy of chromosome 11", "silver-Russell syndrome due to maternal uniparental disomy of chromosome 7", "silver-Russell syndrome due to an imprinting defect of 11p15"]}
+{"id": "683", "answers": ["PRXL2C"]}
+{"id": "684", "answers": ["DIP2A", "NEUROG1"]}
+{"id": "685", "answers": ["Netrin-1 signaling"]}
+{"id": "686", "answers": ["5-Bromonicotinamide"]}
+{"id": "687", "answers": ["Manidipine"]}
+{"id": "688", "answers": ["Mendelian disease", "Tonoki syndrome"]}
+{"id": "689", "answers": ["Prednimustine", "Ublituximab", "Edrecolomab"]}
+{"id": "690", "answers": ["Squamous cell carcinoma", "Testicular neoplasm"]}
+{"id": "691", "answers": ["SMAC (DIABLO) binds to IAPs", "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes"]}
+{"id": "692", "answers": ["SMDT1"]}
+{"id": "693", "answers": ["thyroid gland", "nephron tubule"]}
+{"id": "694", "answers": ["congenital mitral valve insufficiency and/or stenosis", "congenital mitral malformation", "congenital mitral stenosis (disease)"]}
+{"id": "695", "answers": ["T-B- severe combined immunodeficiency", "severe combined immunodeficiency (disease)", "severe combined immunodeficiency due to DNA-PKcs deficiency", "severe combined immunodeficiency due to DCLRE1C deficiency", "severe combined immunodeficiency due to LCK deficiency", "severe combined immunodeficiency, autosomal recessive, T cell-negative, B cell-negative, NK cell-positive", "short-limb skeletal dysplasia with severe combined immunodeficiency", "adenosine deaminase deficiency", "reticular dysgenesis"]}
+{"id": "696", "answers": ["Schnitzler syndrome"]}
+{"id": "697", "answers": ["SEZ6L2"]}
+{"id": "698", "answers": ["Alteplase"]}
+{"id": "699", "answers": ["acute transudative otitis media", "serous otitis media", "otitis media (disease)", "otitis media with effusion"]}
+{"id": "700", "answers": ["Becaplermin"]}
+{"id": "701", "answers": ["TBC1D10B", "TBC1D15", "TBC1D21", "RAB30"]}
+{"id": "702", "answers": ["NDUFAF1", "NDUFA1"]}
+{"id": "703", "answers": ["nucleus", "cyclin A1-CDK2 complex", "cytosol", "cyclin A2-CDK2 complex", "cyclin E2-CDK2 complex", "nucleoplasm", "cyclin E1-CDK2 complex", "cytoplasm"]}
+{"id": "704", "answers": ["G6PD"]}
+{"id": "705", "answers": ["2,6-Diamino-(S)-9-[2-(Phosphonomethoxy)Propyl]Purine", "Forodesine"]}
+{"id": "706", "answers": ["Norethynodrel"]}
+{"id": "707", "answers": ["congestive heart failure"]}
+{"id": "708", "answers": ["STING1"]}
+{"id": "709", "answers": ["nanophthalmos", "microphthalmia, Lenz type", "microphthalmia with linear skin defects syndrome", "microphthalmia-ankyloblepharon-intellectual disability syndrome", "microphthalmia with brain and digit anomalies", "syndromic microphthalmia", "Matthew-Wood syndrome"]}
+{"id": "710", "answers": ["Treacher-Collins syndrome 1", "X-linked syndromic intellectual disability"]}
+{"id": "711", "answers": ["TMOD3"]}
+{"id": "712", "answers": ["ACADSB"]}
+{"id": "713", "answers": ["CHL1 interactions"]}
+{"id": "714", "answers": ["Phenobarbital"]}
+{"id": "715", "answers": ["PPP1R13B"]}
+{"id": "716", "answers": ["Oxatomide"]}
+{"id": "717", "answers": ["ULBP1", "ULBP3"]}
+{"id": "718", "answers": ["Rucaparib"]}
+{"id": "719", "answers": ["PPIB", "PEX5"]}
+{"id": "720", "answers": ["combined immunodeficiency due to STK4 deficiency"]}
+{"id": "721", "answers": ["malignant tumor of extrahepatic bile duct", "bile duct neoplasm", "bile duct sarcoma", "intrahepatic bile duct cancer", "biliary tract cancer", "extrahepatic bile duct sarcoma", "extrahepatic bile duct neoplasm"]}
+{"id": "722", "answers": ["rectal neoplasm", "rectal carcinoma", "rectosigmoid junction cancer", "colorectal cancer", "rectum sarcoma", "rectum lymphoma", "anus cancer", "epithelial neoplasm of rectum"]}
+{"id": "723", "answers": ["hair anomaly", "Marie Unna hereditary hypotrichosis", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome"]}
+{"id": "724", "answers": ["Methylphenidate"]}
+{"id": "725", "answers": ["intestinal infectious disease", "parasitic intestinal disease"]}
+{"id": "726", "answers": ["intestinal disease due to fat malabsorption", "lysine malabsorption syndrome", "celiac disease", "intestinal disease due to vitamin absorption anomaly", "blind loop syndrome", "tropical sprue", "autoimmune enteropathy"]}
+{"id": "727", "answers": ["creatine transporter deficiency"]}
+{"id": "728", "answers": ["Abdominal pain", "Abdominal distention", "Nausea and vomiting", "Serositis"]}
+{"id": "729", "answers": ["ABO"]}
+{"id": "730", "answers": ["thymic undifferentiated carcinoma", "lymphoepithelioma-like thymic carcinoma"]}
+{"id": "731", "answers": ["protein-DNA complex"]}
+{"id": "732", "answers": ["Methionine"]}
+{"id": "733", "answers": ["MOXD1"]}
+{"id": "734", "answers": ["blood vessel endothelium"]}
+{"id": "735", "answers": ["IGF1", "IGFBP4", "IGF2"]}
+{"id": "736", "answers": ["potassium deficiency"]}
+{"id": "737", "answers": ["hyperkalemic renal tubular acidosis"]}
+{"id": "738", "answers": ["Aldesleukin", "Canakinumab", "Tocilizumab", "Anakinra"]}
+{"id": "739", "answers": ["Nizatidine"]}
+{"id": "740", "answers": ["zinc-responsive necrolytic acral erythema"]}
+{"id": "741", "answers": ["Dimerization of procaspase-8"]}
+{"id": "742", "answers": ["TMED10"]}
+{"id": "743", "answers": ["non-specific granulomatous orchitis"]}
+{"id": "744", "answers": ["oculocerebrodental syndrome"]}
+{"id": "745", "answers": ["TF"]}
+{"id": "746", "answers": ["Mecasermin"]}
+{"id": "747", "answers": ["ovarian serous cystadenofibroma", "ovarian clear cell adenofibroma"]}
+{"id": "748", "answers": ["Chlorpheniramine"]}
+{"id": "749", "answers": ["Rucaparib", "Olaparib", "Niraparib", "Iniparib", "Veliparib", "Talazoparib"]}
+{"id": "750", "answers": ["Efinaconazole", "Tavaborole", "Miconazole"]}
+{"id": "751", "answers": ["Chlorotrianisene", "Testosterone", "Diethylstilbestrol", "Raloxifene"]}
+{"id": "752", "answers": ["ALX4", "ODAPH"]}
+{"id": "753", "answers": ["Lhermitte-Duclos disease", "X-linked parkinsonism-spasticity syndrome"]}
+{"id": "754", "answers": ["skeletal muscle organ", "oviduct epithelium", "muscle organ", "nephron tubule", "nasal cavity epithelium", "nasal cavity mucosa"]}
+{"id": "755", "answers": ["Cyclobarbital", "Pirlindole", "Trimethadione", "Fabomotizole", "Febarbamate", "Iprindole", "Delorazepam", "Pomalidomide", "Moclobemide"]}
+{"id": "756", "answers": ["Bococizumab", "MK-0354"]}
+{"id": "757", "answers": ["mycotic corneal ulcer"]}
