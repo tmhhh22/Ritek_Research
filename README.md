@@ -47,7 +47,7 @@ Chạy lần lượt, mỗi notebook chạy từ trên xuống:
 
 | Thành phần | Giá trị |
 | --- | --- |
-| Tập validation | 15% train, `random_state=42` (4.294 / 758 câu) |
+| Tập validation | 15% train, `random_state=42` (4294 / 758 câu) |
 | Bộ mã hoá | `BAAI/bge-small-en-v1.5` (33.360.000 tham số), vector chuẩn hoá, tiền tố truy vấn của bge |
 | Văn bản nút | `tên (loại).` + trường mô tả theo loại, tối đa 80 từ |
 | Bộ phân loại loại đáp án | TF-IDF (1–2 gram) + Logistic Regression, đầu vào: câu hỏi + loại topic |
@@ -59,7 +59,7 @@ Chạy lần lượt, mỗi notebook chạy từ trên xuống:
 
 Tổng số tham số mô hình khoảng **3,12 tỷ** (< 7B). Mọi tham số được chọn trên validation; tập test chỉ chạy một lần.
 
-## Kết quả trên tập test (2.801 câu, đơn vị %)
+## Kết quả trên tập test (2801 câu, đơn vị %)
 
 | Truy hồi | Hit@1 | Recall@20 | F2 |
 | --- | --- | --- | --- |
