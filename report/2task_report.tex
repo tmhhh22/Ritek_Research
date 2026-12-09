@@ -1,0 +1,970 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit}
+\usepackage[hidelinks]{hyperref}
+\usepackage[numbers]{natbib}
+\usepackage{float}
+\usepackage{array}
+
+\makeatletter
+\renewcommand{\verbatim@font}{\small\ttfamily}
+\makeatother
+
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\refname}{Tài liệu tham khảo}
+\renewcommand{\contentsname}{Mục lục}
+\renewcommand{\abstractname}{Tóm tắt}
+
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+% Chèn hình; nếu chưa có file thì hiện khung đỏ thay vì báo lỗi
+\newcommand{\hinh}[3]{%
+  \begin{figure}[H]\centering
+  \IfFileExists{figures/#1}{\includegraphics[width=0.8\linewidth]{figures/#1}}%
+    {\fbox{\parbox{0.8\linewidth}{\centering\vspace{1.5cm}\textcolor{red}{Thiếu file figures/\detokenize{#1}}\vspace{1.5cm}}}}
+  \caption{#2}\label{#3}\end{figure}}
+
+\title{Truy hồi đồ thị con và hỏi đáp trên đồ thị tri thức y sinh:\\
+       nghiên cứu trên tập Prime của benchmark RiTeK}
+\author{Tạ Minh Huế\\ Trường Đại học Công nghệ -- ĐHQGHN}
+\date{Tháng 12/2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Báo cáo nghiên cứu bài toán truy hồi đồ thị con và hỏi đáp trên tập Prime của benchmark RiTeK, trong đó câu hỏi y sinh được trả lời bằng các thực thể của đồ thị tri thức PrimeKG (129375 nút, 18 loại quan hệ). Phân tích khám phá cho thấy ba đặc điểm chi phối thiết kế: các đáp án của một câu luôn cùng một loại thực thể, đáp án thường nằm trong vài bước từ thực thể chủ đề nhưng vùng lân cận rất lớn, và một phần đáng kể thực thể chủ đề là nhiễu (điển hình là ATP6V1G1P2, xuất hiện ở 13\% câu hỏi). Dựa trên đó, em đề xuất truy hồi R3 kết hợp độ tương đồng ngữ nghĩa, xác suất loại đáp án và khoảng cách trên đồ thị, có cơ chế dự phòng khi thực thể chủ đề đáng ngờ; sau đó một mô hình ngôn ngữ 3B tham số chọn đáp án từ 10 ứng viên đầu. Trên tập test, R3 đạt Hit@1 18,6\% / Recall@20 52,8\% / F2 24,3\% và cấu hình hỏi đáp tốt nhất đạt EM F1 21,46 và ROUGE F1 28,12, gấp khoảng 6 lần mô hình ngôn ngữ không dùng truy hồi. Phân tích lỗi cho thấy 47\% câu không có đáp án đúng trong 10 ứng viên đầu, nên truy hồi là vấn đề chính.
+\end{abstract}
+
+% =====================================================================
+\section{Giới thiệu}
+
+Báo cáo này làm việc với tập con Prime của RiTeK và thực hiện hai nhiệm vụ: (1) phân tích khám phá dữ liệu (EDA) trên bộ câu hỏi và đồ thị tri thức; (2) khảo sát phương pháp và thực nghiệm hai bài toán: truy hồi đồ thị con và hỏi đáp. Mọi mô hình dùng trong báo cáo là mô hình mở với tổng số tham số dưới 7 tỷ.
+
+Đóng góp chính của báo cáo:
+\begin{itemize}[nosep]
+  \item Một phân tích khám phá chỉ ra các đặc điểm của dữ liệu ảnh hưởng trực tiếp tới mô hình, trong đó có hiện tượng thực thể chủ đề nhiễu ATP6V1G1P2 và việc đáp án của một câu luôn cùng loại.
+  \item Bộ truy hồi R3 được thiết kế từ các phát hiện EDA, kèm ablation cho thấy đóng góp của từng thành phần.
+  \item Một pipeline hỏi đáp dùng LLM 3B chọn đáp án trong danh sách ứng viên, và phân tích lỗi, tách lỗi do truy hồi với lỗi do LLM.
+\end{itemize}
+
+% =====================================================================
+\section{Dữ liệu và phân tích khám phá (Task 1)}
+
+\subsection{Tổng quan RiTeK-Prime và đồ thị tri thức}
+
+RiTeK-Prime~\cite{huang2026ritek} là tập con đã được lọc lại từ STaRK-Prime \cite{wu2024stark}, gồm 5052 câu hỏi huấn luyện và 2801 câu hỏi kiểm tra. Mỗi bản ghi gồm câu hỏi, tập đáp án (ánh xạ từ id nút sang tên thực thể) và topic entity là nút mà câu hỏi xoay quanh. Ngoài ra repo cung cấp bản ``instruction'' của cùng các câu hỏi, trong đó đáp án được nối thành một chuỗi cách nhau bởi dấu phẩy; đây là định dạng mà script chấm điểm hỏi đáp sử dụng. Báo cáo dùng file with\_topic\_entity vì nó có id nút đáp án (cần cho metric retrieval); file instruction chỉ dùng để hiểu định dạng mà script chấm hỏi đáp nhận.
+
+Đồ thị tri thức đi kèm là PrimeKG \cite{chandak2023primekg}, được xây dựng từ 20 nguồn dữ liệu y sinh. Em đã tải bản đã xử lý của STaRK và kiểm chứng rằng id nút trong RiTeK khớp với KG này: toàn bộ 18124/18124 cặp (id, tên) xuất hiện trong bộ câu hỏi đều trùng khớp. Bảng~\ref{tab:kg-stats} tóm tắt số liệu của KG.
+
+\begin{table}[ht]
+\centering
+\caption{Thống kê đồ thị tri thức (tự đo).}
+\label{tab:kg-stats}
+\begin{tabular}{lr}
+\toprule
+Thuộc tính & Giá trị \\
+\midrule
+Số nút & 129.375 \\
+Số cặp nút có quan hệ & 4.050.249 \\
+Số cạnh có hướng (mỗi cặp lưu 2 chiều) & 8.100.498 \\
+Bậc trung bình / trung vị & 62,6 / 4 \\
+Số loại nút / loại quan hệ & 10 / 18 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Mỗi bước phân tích dưới đây được trình bày theo ba phần: mục đích, kết quả và nhận xét kèm hệ quả cho Task 2.
+
+\subsection{Phân tích bộ câu hỏi}
+
+\paragraph{A1. Cấu trúc và chất lượng dữ liệu.}
+\begin{itemize}
+  \item \textbf{Mục đích:} kiểm tra dữ liệu có đọc đúng, có thiếu hay trùng lặp không; kiểm tra có câu nào xuất hiện ở cả tập train và test không; bản \texttt{instruction} có khớp với bản \texttt{with\_topic\_entity} không.
+
+  \item \textbf{Kết quả:} Bảng~\ref{tab:a1}.
+  \begin{table}[H]
+\centering
+\caption{Kiểm tra chất lượng dữ liệu (A1).}
+\label{tab:a1}
+\begin{tabular}{lrr}
+\toprule
+Kiểm tra & Train & Test \\
+\midrule
+Số câu & 5.052 & 2.801 \\
+\texttt{question\_id} trùng / câu hỏi trùng / câu không có đáp án & 0 / 0 / 0 & 0 / 0 / 0 \\
+Câu không có thực thể chủ đề & 27 & 18 \\
+Tên đáp án có khoảng trắng thừa & 5 & 3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+  \item \textbf{Nhận xét:} Về mặt chất lượng, bộ dữ liệu không ghi nhận câu hỏi trùng lặp hay mẫu nào thiếu đáp án nên không cần loại bỏ dòng dữ liệu nào. Kết quả cũng cho thấy không có hiện tượng rò rỉ dữ liệu giữa hai tập train và test với 0 \texttt{question\_id} và 0 câu hỏi trùng nhau, đảm bảo kết quả đánh giá trên tập test phản ánh đúng khả năng tổng quát hóa. Tuy nhiên, dữ liệu vẫn có hai điểm cần xử lý: có 27 câu trong tập train và 18 câu trong tập test bị thiếu topic khiến việc duyệt BFS trực tiếp từ topic trên KG không khả thi và cần phương án dự phòng ở Task 2; đồng thời, phần đáp án có 8 câu (5 train, 3 test) chứa khoảng trắng thừa (cả 5 tên ở train đều thuộc loại pathway, xem B2) nên bắt buộc phải chuẩn hóa trước mọi phép so khớp. 
+\end{itemize}
+
+\paragraph{A2. Số đáp án mỗi câu hỏi.}
+\begin{itemize}
+  \item \textbf{Mục đích:} Khảo sát số đáp án đúng của mỗi câu hỏi, làm căn cứ chọn số đáp án mô hình nên trả về, vì con số này ảnh hưởng trực tiếp tới F2 và precision/recall.
+
+  \item \textbf{Kết quả:} Bảng~\ref{tab:a2} và Hình~\ref{fig:a2}.
+  \begin{table}[H]
+\centering
+\caption{Thống kê số đáp án mỗi câu hỏi (A2).}
+\label{tab:a2}
+\begin{tabular}{lrr}
+\toprule
+Thống kê & Train & Test \\
+\midrule
+Số câu & 5.052 & 2.801 \\
+Trung bình & 2,59 & 2,47 \\
+Độ lệch chuẩn & 3,25 & 2,96 \\
+Nhỏ nhất / trung vị / lớn nhất & 1 / 1 / 20 & 1 / 1 / 20 \\
+Phân vị 25 / 75 & 1 / 3 & 1 / 3 \\
+Tỷ lệ câu có đúng 1 đáp án & 62,9\% & 63,2\% \\
+Số câu có đúng 20 đáp án & 16 & 2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\hinh{a2_n_answers.png}{Phân phối số đáp án mỗi câu hỏi trên train và test.}{fig:a2}
+
+  \item \textbf{Nhận xét:} Phân phối số lượng đáp án trên mỗi câu hỏi lệch phải mạnh, đạt đỉnh duy nhất tại mốc 1 đáp án nhưng phần đuôi kéo dài tới 20 đáp án. Nếu mô hình luôn cố định trả về 1 đáp án, precision có thể cao nhưng recall sẽ giảm sút đáng kể trên khoảng 37\% số câu hỏi có nhiều đáp án; do đó, số lượng đáp án trả về $k$ nên được tinh chỉnh trên tập validation hoặc thay thế bằng một ngưỡng điểm linh hoạt thay vì cố định. Đáng chú ý, phân phối giữa hai tập train và test gần như tương đồng, với tỷ lệ câu có 1 đáp án đều xấp xỉ 63\% và giá trị trung bình lần lượt là 2,59 so với 2,47. Sự nhất quán này là cơ sở vững chắc cho thấy giá trị $k$ tối ưu chọn được từ tập validation có thể áp dụng hiệu quả trên tập test.
+
+  Ở phía đuôi phân phối, số lượng câu hỏi tại mốc 20 không có hiện tượng nhô lên bất thường so với mốc 18--19, cho thấy nhiều khả năng các câu hỏi có trên 20 đáp án đã được lọc bỏ khỏi bộ dữ liệu thay vì bị cắt bớt. Nhờ vậy, danh sách Top-20 luôn đủ sức chứa toàn bộ các đáp án đúng, đồng nghĩa với việc chỉ số Recall@20 hoàn toàn có thể đạt mức tối đa trên mọi câu hỏi.
+\end{itemize}
+
+\paragraph{A3. Độ dài câu hỏi và tên đáp án.}
+\begin{itemize}
+  \item \textbf{Mục đích:} Khảo sát số từ trên mỗi câu hỏi và đáp án để ước lượng độ dài prompt đưa vào LLM và giới hạn số token cần sinh ra.
+
+  \item \textbf{Kết quả:} Bảng~\ref{tab:a3} và Hình~\ref{fig:a3}. Ví dụ một tên đáp án dài có chứa dấu phẩy (trích phần đầu):
+
+  {\small\texttt{4,6-Dideoxy-4-\{[4,5,6-Trihydroxy-3-(Hydroxymethyl)Cyclohex-2-En-1-Yl]\ldots}}
+  \begin{table}[H]
+  \centering
+  \caption{Số từ của câu hỏi và của tên đáp án trên tập train (A3).}
+  \label{tab:a3}
+  \begin{tabular}{lrr}
+  \toprule
+  Thống kê & Câu hỏi & Tên đáp án \\
+  \midrule
+  Số lượng & 5.052 & 13.099 \\
+  Trung bình & 22,8 & 2,04 \\
+  Độ lệch chuẩn & 9,1 & 1,64 \\
+  Nhỏ nhất / trung vị / lớn nhất & 5 / 21 / 97 & 1 / 1 / 17 \\
+  Phân vị 25 / 75 & 17 / 27 & 1 / 2 \\
+  Tỷ lệ có đúng 1 từ & -- & 53,6\% \\
+  Tỷ lệ có từ 3 từ trở xuống & -- & 86,1\% \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+  \hinh{a3_lengths.png}{Độ dài câu hỏi (a) và tên đáp án (b) trên tập train.}{fig:a3}
+
+  \item \textbf{Nhận xét:} Về độ dài văn bản, các câu hỏi có độ dài trung bình 22,8 từ (trung vị 21 từ, tối đa 97 từ), tương đương chỉ khoảng 30 token -- rất ngắn so với giới hạn đầu vào của LLM. Do đó, phần lớn dung lượng prompt sẽ được dành cho danh sách các ứng viên (bao gồm tên, loại, quan hệ và mô tả ngắn), với mỗi ứng viên tiêu tốn khoảng 50--100 token. Ở chiều ngược lại, 54\% tên đáp án chỉ gồm 1 từ và 86\% có từ 3 từ trở xuống, giúp LLM chỉ cần sinh ra một lượng nhỏ token cho mỗi đáp án và cho phép thiết lập tham số \texttt{max\_new\_tokens} ở mức thấp để tăng tốc độ suy luận.
+
+  Tuy nhiên, một số tên hóa chất có độ dài rất lớn và chứa sẵn dấu phẩy bên trong (ví dụ ở phần Kết quả). Đặc điểm này khiến chỉ số Exact Match rất dễ bị sai lệch nếu LLM sao chép thiếu dù chỉ một ký tự, đồng thời không thể dùng dấu phẩy làm ký tự phân tách các đáp án; vì vậy, đầu ra của mô hình bắt buộc phải được định dạng dưới dạng danh sách (list) JSON.
+\end{itemize}
+
+\paragraph{A4. Quan hệ giữa thực thể chủ đề và câu hỏi.}
+\begin{itemize}
+  \item \textbf{Mục đích:} Biết tỷ lệ tên topic nằm nguyên văn trong câu, số câu không có topic, số câu có topic nằm trong đáp án. Từ đó đánh giá độ tin cậy của topic entity khi dùng nó làm điểm xuất phát để tìm trên đồ thị.
+
+  \item \textbf{Kết quả:} Bảng~\ref{tab:a4} và Bảng~\ref{tab:a4-top}.
+  \begin{table}[H]
+  \centering
+  \caption{Thực thể chủ đề so với câu hỏi và đáp án (A4).}
+  \label{tab:a4}
+  \begin{tabular}{lrr}
+  \toprule
+  & Train & Test \\
+  \midrule
+  Tỷ lệ câu có tên topic nằm nguyên văn trong câu hỏi & 42,7\% & 41,9\% \\
+  Số câu không có topic & 27 & 18 \\
+  Số câu có topic nằm trong tập đáp án & 135 & 92 \\
+  \midrule
+  \multicolumn{3}{l}{Gộp cả hai tập (7853 câu):} \\
+  \quad Số topic khác nhau & \multicolumn{2}{r}{4195} \\
+  \quad Câu có topic ATP6V1G1P2 & \multicolumn{2}{r}{1037 (13,2\%)} \\
+  \quad\quad trong đó hỏi về gene/protein / có nhắc tên ATP6V1G1P2 & \multicolumn{2}{r}{100\% / 0\%} \\
+  \quad Câu có topic đáng ngờ ($\geq$ 50 lần, tên không có trong câu) & \multicolumn{2}{r}{1694 (21,6\%)} \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+
+  \begin{table}[H]
+  \centering
+  \caption{10 topic phổ biến nhất (gộp train và test) và tỷ lệ câu có nhắc tên topic.}
+  \label{tab:a4-top}
+  \begin{tabular}{p{0.55\linewidth}rr}
+  \toprule
+  Topic & Số câu & Có tên trong câu \\
+  \midrule
+  ATP6V1G1P2 & 1037 & 0\% \\
+  Medical Cannabis & 165 & 0\% \\
+  prostate cancer aggressiveness quantitative trait locus on chromosome 19 & 115 & 0\% \\
+  disease or disorder & 107 & 0\% \\
+  Sertraline & 100 & 1\% \\
+  intracellular anatomical structure & 98 & 0\% \\
+  anatomical structure & 95 & 100\% \\
+  drug psychosis & 73 & 0\% \\
+  Translation of structural proteins & 33 & 3\% \\
+  Mendelian disease & 28 & 29\% \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+
+  \item \textbf{Nhận xét:} Tên topic chỉ xuất hiện nguyên văn trong 42,7\% câu train và 41,9\% câu test do câu hỏi thường diễn đạt lại tên thực thể (ví dụ ``congenital systemic veins anomaly'' được viết thành ``congenital vena cava anomalies''). Vì vậy, nếu tự tìm topic bằng cách dò tên trong câu hỏi thì hơn một nửa số câu sẽ không tìm được, nên \texttt{topic\_id} có sẵn cần được sử dụng làm điểm xuất phát. Tuy nhiên, dữ liệu cho thấy \texttt{topic\_id} không phải lúc nào cũng phản ánh đúng nội dung: trong tổng số 4195 topic, ATP6V1G1P2 chiếm tới 1037/7853 câu (13,2\%), nhưng khi kiểm tra toàn bộ 1037 câu này, 100\% đều hỏi về gene/protein và không nhắc tới tên ATP6V1G1P2. Điều này cho thấy ATP6V1G1P2 có thể chỉ là topic mặc định gán cho một nhóm câu hỏi, do đó việc tìm đáp án bằng BFS từ nút này nhiều khả năng sẽ đi sai hướng.
+
+  Hiện tượng tương tự cũng xảy ra ở nhiều topic phổ biến khác khi hầu như không bao giờ xuất hiện trong câu hỏi, chẳng hạn Medical Cannabis (165 câu, 0\%), disease or disorder (107 câu, 0\%) hay Sertraline (100 câu, 1\%). Khi đánh dấu ``đáng ngờ'' những câu có topic xuất hiện từ 50 lần trở lên nhưng tên topic không có trong câu hỏi, kết quả thu được 1694 câu (chiếm 21,6\%). Tuy nhiên, topic anatomical structure (95 câu) có tên trong câu ở 100\% câu, ngược hẳn với các topic phổ biến khác. Như vậy ngưỡng ``phổ biến'' và ``không có tên trong câu'' phải luôn xét cùng nhau, chỉ tần suất cao thôi thì chưa đủ để coi là nhiễu. Tóm lại, khoảng 1/5 bộ dữ liệu chứa topic nhiễu và nhóm này nên được truy xuất bằng phương pháp tìm kiếm theo văn bản trên KG. 
+
+  Ngoài ra, có hai trường hợp biên cần xử lý riêng trong quá trình sinh ứng viên: thứ nhất, 27 câu train và 18 câu test hoàn toàn không có topic entity dù câu hỏi vẫn nhắc rõ thực thể, nên không thể khởi chạy BFS mà cần tìm kiếm theo văn bản trên toàn bộ KG; thứ hai, ở 135 câu train và 92 câu test mà chính topic là một trong các đáp án, quá trình duyệt BFS bắt buộc phải giữ lại cả nút topic thay vì chỉ lấy các nút láng giềng của nó.
+\end{itemize}
+
+\paragraph{A5. Phân phối đáp án và độ phủ giữa train và test.}
+\begin{itemize}
+  \item \textbf{Mục đích:} Kiểm tra xem mô hình có nguy cơ thiên vị về các đáp án phổ biến không, và test có nhiều đáp án mới chưa từng gặp không.
+
+  \item \textbf{Kết quả:} Bảng~\ref{tab:a5}, Bảng~\ref{tab:a5-top} và Hình~\ref{fig:a5}.
+  \begin{table}[H]
+  \centering
+  \caption{Phân phối đáp án và độ phủ train--test (A5).}
+  \label{tab:a5}
+  \begin{tabular}{lr}
+  \toprule
+  Thống kê & Giá trị \\
+  \midrule
+  Số thực thể đáp án khác nhau (train) & 7.985 \\
+  Tỷ lệ thực thể chỉ là đáp án đúng 1 lần & 70,6\% \\
+  Tỷ lệ lượt đáp án ở test đã từng là đáp án ở train & 57,5\% \\
+  Số câu train có tên đáp án nằm nguyên văn trong câu hỏi & 235 (4,7\%) \\
+  Số câu train có tên đáp án chứa dấu phẩy & 302 (6,0\%) \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+
+  \begin{table}[H]
+  \centering
+  \caption{10 đáp án xuất hiện nhiều nhất trên tập train.}
+  \label{tab:a5-top}
+  \begin{tabular}{lr@{\hspace{2.5em}}lr}
+  \toprule
+  Đáp án & Số lần & Đáp án & Số lần \\
+  \midrule
+  cerebellar vermis & 105 & cytosol & 39 \\
+  nasal cavity epithelium & 76 & decidua & 37 \\
+  quadriceps femoris & 49 & myocardium & 36 \\
+  TTR & 42 & deltoid & 35 \\
+  plasma membrane & 40 & extracellular region & 32 \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+  \hinh{a5_long_tail.png}{Số lần là đáp án theo thứ hạng thực thể trên tập train (thang log-log).}{fig:a5}
+
+  \item \textbf{Nhận xét:} Tập train có tới 7985 thực thể đáp án khác nhau, trong đó 70,6\% chỉ xuất hiện đúng 1 lần; ngược lại, một số ít thực thể lại lặp lại rất nhiều lần như cerebellar vermis (105 lần), nasal cavity epithelium (76), quadriceps femoris (49), TTR (42) và plasma membrane (40). Trên biểu đồ log-log, phân phối này tạo thành một đường thẳng dốc xuống, đặc trưng của phân phối đuôi dài, khiến mô hình học từ tập train dễ bị thiên vị về các đáp án phổ biến, trong khi phần lớn đáp án quá hiếm để có thể học trực tiếp. Điều này càng rõ ràng hơn khi chỉ 57,5\% số lượt đáp án ở tập test từng xuất hiện làm đáp án ở tập train, còn 42,5\% là thực thể hoàn toàn mới. Vì gần một nửa số đáp án kiểm thử chưa từng xuất hiện, bài toán không thể giải quyết bằng cách huấn luyện một bộ phân loại ``học thuộc'' đáp án mà bắt buộc phải tìm kiếm trên KG thông qua bước retrieval.
+
+  Bên cạnh đó, dữ liệu tập train cũng chỉ ra hai điểm quan trọng cho quá trình xử lý và định dạng kết quả. Thứ nhất, có 235 câu train (4,7\%) chứa nguyên văn tên đáp án ngay trong câu hỏi; dù phép so khớp chuỗi giữa câu hỏi và tên nút là một tín hiệu mạnh cho nhóm này, tỷ lệ nhỏ khiến nó chỉ nên đóng vai trò bổ trợ chứ không thể là chiến lược chính. Thứ hai, có 302 câu train (6,0\%) chứa ít nhất một tên đáp án có dấu phẩy bên trong, do đó không thể tách các đáp án bằng dấu phẩy mà đầu ra của mô hình bắt buộc phải ở dạng list JSON.
+\end{itemize}
+
+\paragraph{A6. Kiểu câu hỏi.}
+\begin{itemize}
+  \item \textbf{Mục đích:} Đếm cụm từ mở đầu, từ khoá chỉ loại đáp án (drug, gene, disease\dots), để xem có dự đoán được loại đáp án từ câu hỏi không, tạo tiền đề cho việc lọc ứng viên theo loại ở Task 2.
+
+  \item \textbf{Kết quả:} Bảng~\ref{tab:a6-open} và Bảng~\ref{tab:a6-kw}. Mỗi loại được nhận diện bằng một nhóm từ khoá, ví dụ drug: \textit{drug, medication, medicine, treatment, therap}; gene/protein: \textit{gene, protein}; disease: \textit{disease, condition, disorder, syndrome}.
+  \begin{table}[H]
+  \centering
+  \caption{10 cụm hai từ mở đầu phổ biến nhất trên tập train (A6).}
+  \label{tab:a6-open}
+  \begin{tabular}{lr@{\hspace{2.5em}}lr}
+  \toprule
+  \multicolumn{2}{c}{Mở đầu chung chung} & \multicolumn{2}{c}{Mở đầu lộ loại đáp án} \\
+  \cmidrule(lr){1-2}\cmidrule(lr){3-4}
+  Cụm từ & Số câu & Cụm từ & Số câu \\
+  \midrule
+  Could you & 641 & Which gene & 267 \\
+  Can you & 443 & What disease & 157 \\
+  What are & 301 & Which anatomical & 156 \\
+  What is & 256 & Which genes & 124 \\
+  Please find & 164 & Identify genes & 114 \\
+  \midrule
+  Tổng & 1.805 & Tổng & 818 \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+
+  \begin{table}[H]
+  \centering
+  \caption{Tỷ lệ câu train chứa từ khoá của từng loại (trái) và số loại từ khoá khớp trên mỗi câu (phải).}
+  \label{tab:a6-kw}
+  \begin{tabular}{lr@{\hspace{3em}}cr}
+  \toprule
+  Loại & Tỷ lệ câu & Số loại khớp & Tỷ lệ câu \\
+  \midrule
+  gene/protein & 60,3\% & 0 & 2,5\% \\
+  disease & 37,8\% & 1 & 42,7\% \\
+  drug & 24,0\% & 2 & 46,8\% \\
+  effect/phenotype & 17,1\% & 3 & 7,6\% \\
+  pathway & 14,1\% & 4 & 0,3\% \\
+  anatomy & 7,3\% & \multicolumn{2}{l}{(trung bình 1,60 loại/câu)} \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+
+  \item \textbf{Nhận xét:} Các câu hỏi được diễn đạt với nhiều cách mở đầu đa dạng và phần lớn chỉ nói chung chung: trong 10 cụm từ mở đầu phổ biến nhất (chiếm 2.623 câu), có tới 1.805 câu bắt đầu bằng những mẫu như ``Could you'', ``Can you'', ``What are'', ``What is'' hay ``Please find'', trong khi chỉ 818 câu lộ rõ loại đáp án ngay từ đầu (như ``Which genes'', ``What disease'', ``Which anatomical'', ``Identify genes''). Do đó, thông tin xác định loại đáp án thường nằm ở phần giữa câu chứ không thể suy đoán chỉ từ vài từ mở đầu.
+
+  Tương tự, phương pháp đếm từ khóa cũng không đủ tin cậy để xác định loại đáp án. Khi thống kê theo từ khóa, tổng tỷ lệ các loại vượt quá 100\% (chẳng hạn gene/protein 60,3\%, disease 37,8\%, drug 24,0\%\dots), với 54,8\% số câu khớp từ khóa của từ 2 loại trở lên và 2,5\% không khớp loại nào. Nguyên nhân là từ khóa có thể đại diện cho loại đáp án cần tìm hoặc chỉ đóng vai trò một điều kiện ràng buộc trong câu hỏi, ví dụ ở câu ``What disease is linked to the HTR1A gene/protein\dots'', đáp án là bệnh còn ``gene/protein'' chỉ là điều kiện. Vì vậy, ở Task 2 cần xây dựng một bộ phân loại học trực tiếp từ dữ liệu, với nhãn là loại nút thật của đáp án được trích xuất từ KG.
+\end{itemize}
+
+\subsection{Phân tích đồ thị tri thức}
+
+\paragraph{B1. Thống kê KG.} 
+
+\paragraph{B1.1. Số nút và số quan hệ theo loại.}
+\begin{itemize}
+  \item \textbf{Mục đích:} Kiểm tra KG gồm những loại thực thể và quan hệ nào, loại nào chiếm phần lớn. Từ đó biết loại quan hệ nào sẽ chi phối số ứng viên khi mở rộng BFS.
+
+  \item \textbf{Kết quả:} Hình~\ref{fig:b1types}.
+  \hinh{b1_types.png}{Số nút theo loại (a) và số quan hệ theo loại, thang log (b).}{fig:b1types}
+
+  \item \textbf{Nhận xét:} Từ biểu đồ (a), hai loại nút chiếm tỷ lệ lớn nhất trên toàn bộ đồ thị là \texttt{biological\_process} (28642 nút, chiếm 22,14\%) và \texttt{gene/protein} (27671 nút, chiếm 21,39\%); chỉ riêng hai nhóm này đã chiếm tới 43,5\% tổng số nút. Ngược lại, các loại nút hiếm như \texttt{exposure} chỉ có 818 nút (0,63\%). Sự chênh lệch này tạo ra rủi ro mất cân bằng lớp: nếu \texttt{exposure} xuất hiện trong đáp án, mô hình sẽ có rất ít mẫu để học, dễ dẫn đến thiên vị về các lớp phổ biến (như \texttt{gene/protein}) và dự đoán sai ở các lớp hiếm. Mức độ ảnh hưởng thực tế sẽ phụ thuộc vào tỷ lệ xuất hiện của \texttt{exposure} trong tập đáp án và sẽ được kiểm chứng cụ thể ở bước B2.
+
+  Ở chiều quan hệ, biểu đồ (b) cho thấy sự phân bố còn lệch hơn nữa: \texttt{carrier} là quan hệ hiếm nhất với chỉ 864 quan hệ (0,02\%), trong khi \texttt{expression present} phổ biến nhất với 1.518.203 quan hệ -- cao gấp 1757 lần so với \texttt{carrier}. Sự chênh lệch cực lớn này (hơn 1,5 triệu so với 864 cặp) tác động trực tiếp đến quá trình duyệt BFS: khi đi qua các cạnh dày đặc như \texttt{expression present} hoặc \texttt{synergistic interaction}, số lượng ứng viên sẽ bùng nổ, trái ngược hoàn toàn với việc chỉ thu được vài ứng viên khi đi qua \texttt{carrier}. Hệ quả là số ứng viên giữa các câu hỏi biến động rất mạnh, cho thấy cần một cơ chế thu hẹp ứng viên, được phân tích ở B3.
+\end{itemize}
+
+\paragraph{B1.2. Phân phối bậc và các nút hub.}
+\begin{itemize}
+  \item \textbf{Mục đích:} Đo mức độ mất cân đối về số kết nối giữa các nút. Điều này quyết định chạy BFS có bị ``bùng nổ'' số ứng viên hay không.
+
+  \item \textbf{Kết quả:} Bảng~\ref{tab:b12}, Bảng~\ref{tab:b12-hub} và Hình~\ref{fig:b1deg}.
+  \begin{table}[H]
+  \centering
+  \caption{Thống kê bậc của nút trong KG (B1.2).}
+  \label{tab:b12}
+  \begin{tabular}{lr}
+  \toprule
+  Thống kê & Giá trị \\
+  \midrule
+  Số nút & 129.375 \\
+  Trung bình / độ lệch chuẩn & 62,6 / 420,4 \\
+  Nhỏ nhất / trung vị / lớn nhất & 1 / 4 / 17.355 \\
+  Phân vị 25 / 75 & 1 / 22 \\
+  Số nút bậc 0 (cô lập) & 0 \\
+  \midrule
+  \multicolumn{2}{l}{Hub lớn nhất \textit{multi-cellular organism}:} \\
+  \quad Số nút sau 1 bước & 17.355 (13,4\% KG) \\
+  \quad Số nút sau 2 bước & 49.617 (38,4\% KG) \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+
+  \begin{table}[H]
+  \centering
+  \caption{10 nút có bậc cao nhất, đều thuộc loại anatomy.}
+  \label{tab:b12-hub}
+  \begin{tabular}{lr@{\hspace{2.5em}}lr}
+  \toprule
+  Nút & Bậc & Nút & Bậc \\
+  \midrule
+  multi-cellular organism & 17.355 & spleen & 16.600 \\
+  small intestine & 16.855 & intestine & 16.542 \\
+  testis & 16.743 & dorsolateral prefrontal cortex & 16.513 \\
+  fallopian tube & 16.742 & esophagus & 16.476 \\
+  prostate gland & 16.619 & stomach & 16.473 \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+  \hinh{b1_degree.png}{Phân phối bậc của nút (thang log-log).}{fig:b1deg}
+
+  \item \textbf{Nhận xét:} Từ Hình~\ref{fig:b1deg} ta thấy phân phối lệch phải rất mạnh: giá trị trung vị chỉ là 4 trong khi trung bình lên tới 62,6 do bị kéo bởi một số ít nút có bậc rất cao, đồng thời không có nút nào bị cô lập hoàn toàn. Điều này cho thấy phần lớn các nút chỉ kết nối với vài láng giềng, nhưng toàn bộ cấu trúc đồ thị lại bị chi phối bởi một số ít nút hub. Điển hình nhất là \textit{multi-cellular organism} với bậc 17.355, kết nối trực tiếp tới 13,4\% tổng số nút và chỉ sau 2 bước mở rộng đã chạm tới 49.617 nút (38,4\% toàn KG). Vì vậy, những câu hỏi có topic là hub hoặc nằm gần hub sẽ tạo ra tập ứng viên khổng lồ, vừa làm chậm pipeline vừa khiến đáp án đúng bị chìm giữa hàng chục nghìn nút sai, gây khó khăn cho bước xếp hạng và đòi hỏi một cơ chế thu hẹp ứng viên (B3).
+
+  Đặc biệt, cả 10/10 nút có bậc cao nhất đều thuộc loại anatomy (như \textit{multi-cellular organism}, \textit{small intestine}, \textit{testis}\dots), hoàn toàn tương đồng với kết quả ở mục A5 khi các đáp án xuất hiện nhiều nhất (\textit{cerebellar vermis}, \textit{nasal cavity epithelium}, \textit{quadriceps femoris}) phần lớn cũng thuộc nhóm giải phẫu. Hệ quả là các hub anatomy này sẽ thường xuyên lọt vào danh sách ứng viên của rất nhiều câu hỏi, kể cả những câu không hề hỏi về giải phẫu. Do đó, bước xếp hạng bắt buộc phải phân biệt được khi nào một nút anatomy thực sự là đáp án của câu hỏi, thay vì đẩy chúng lên đầu chỉ dựa trên độ phổ biến.
+\end{itemize}
+
+\paragraph{B1.3. Kiểm chứng giả thuyết về ATP6V1G1P2.}
+\begin{itemize}
+  \item \textbf{Mục đích:} Kiểm chứng giả thuyết từ A4: ATP6V1G1P2 bị gán làm topic cho 1.037 câu (13,2\%) vì nó là một hub hoặc nằm cạnh các hub.
+
+  \item \textbf{Kết quả:} Bảng~\ref{tab:b13}.
+  \begin{table}[H]
+  \centering
+  \caption{Vị trí của ATP6V1G1P2 trong KG (B1.3).}
+  \label{tab:b13}
+  \begin{tabular}{lr}
+  \toprule
+  Thuộc tính & Giá trị \\
+  \midrule
+  Bậc của ATP6V1G1P2 & 4 \\
+  Thứ hạng theo bậc & 61.572 / 129.375 \\
+  \midrule
+  \multicolumn{2}{l}{4 láng giềng (đều là anatomy, nối qua \texttt{expression present}):} \\
+  \quad \textit{dorsolateral prefrontal cortex} & bậc 16.513 \\
+  \quad \textit{frontal cortex} & bậc 15.888 \\
+  \quad \textit{cerebral cortex} & bậc 15.150 \\
+  \quad \textit{cerebellum} & bậc 15.082 \\
+  \midrule
+  Số nút trong vòng 2 bước & 18.632 (14,4\% KG) \\
+  \quad trong đó gene/protein & 18.627 / 27.671 (67,3\%) \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+
+  \item \textbf{Nhận xét:} Để lý giải hiện tượng của ATP6V1G1P2, giả thuyết thứ nhất, nút này là một hub đã bị bác bỏ, bởi thực tế nó chỉ có bậc 4 và đứng thứ 61572/129375, tức nằm ngay gần mức trung vị của toàn KG. Ngược lại, giả thuyết thứ hai, ATP6V1G1P2 nằm sát các hub lại được xác nhận hoàn toàn: cả 4 láng giềng của nó đều là các nút anatomy (\textit{cerebral cortex}, \textit{frontal cortex}, \textit{cerebellum}, \textit{dorsolateral prefrontal cortex}) nối qua quan hệ \texttt{expression present} và đều là những hub lớn có bậc từ 15.082 đến 16.513. Chỉ sau 2 bước đi qua các hub này, ATP6V1G1P2 chạm tới 18.632 nút (14,4\% toàn KG), trong đó có tới 18.627 nút gene/protein (2/3 (67,3\%) tổng số gene/protein của cả đồ thị). Vì vậy, ATP6V1G1P2 dễ dàng thoả mãn điều kiện ``topic nối được tới đáp án trong vòng 3 bước'' của quy trình sinh dữ liệu cho hàng loạt câu hỏi có đáp án là gene/protein, giải thích vì sao 100\% câu hỏi thuộc nhóm này đều hỏi về gene/protein nhưng không một câu nào nhắc tới tên nó; nói cách khác, ATP6V1G1P2 được gán dựa trên vị trí cấu trúc trên đồ thị chứ không phải nội dung câu hỏi.
+
+  Do đó, đối với các câu hỏi có topic là ATP6V1G1P2, dù việc chạy BFS 2 bước từ topic vẫn chạm tới nhiều đáp án gene nhưng lại trả về khoảng 18600 ứng viên -- gần như toàn bộ là gene/protein -- nên hầu như không giúp thu hẹp không gian tìm kiếm. Vì vậy, pipeline xem nhóm câu hỏi này như trường hợp không có topic và chuyển sang tìm kiếm theo văn bản trên toàn bộ KG, tương tự cách xử lý đối với 45 câu hỏi bị khuyết topic.
+\end{itemize}
+
+\paragraph{B1.4. Độ phủ văn bản theo loại nút.}
+\begin{itemize}
+  \item \textbf{Mục đích:} Biết loại nút nào có mô tả bằng chữ. Nút không có mô tả chỉ được embed bằng tên, nên khó tìm theo nghĩa ở Task 2.
+
+  \item \textbf{Định nghĩa:} một nút được coi là ``có mô tả'' nếu trong \texttt{details} có ít nhất một trường là chuỗi dài từ 5 từ trở lên (giá trị \texttt{nan} bị loại).
+
+  \item \textbf{Kết quả:} Bảng~\ref{tab:b14}.
+  \begin{table}[H]
+  \centering
+  \caption{Tỷ lệ nút có mô tả theo loại (B1.4).}
+  \label{tab:b14}
+  \begin{tabular}{lrr}
+  \toprule
+  Loại nút & Số nút & Tỷ lệ có mô tả \\
+  \midrule
+  gene/protein & 27.671 & 89,8\% \\
+  disease & 17.080 & 89,8\% \\
+  drug & 7.957 & 80,0\% \\
+  pathway & 2.516 & 48,7\% \\
+  anatomy, biological\_process, cellular\_component, & \multirow{2}{*}{74.151} & \multirow{2}{*}{0\%} \\
+  effect/phenotype, exposure, molecular\_function & & \\
+  \midrule
+  Toàn KG & 129.375 & 36,9\% \\
+  \midrule
+  \multicolumn{3}{l}{Trường văn bản dài của pathway:} \\
+  \quad \texttt{displayName} (tên đầy đủ) & 1.211 nút & \\
+  \quad \texttt{definition} (mô tả thật) & 15 nút & \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+
+  \item \textbf{Nhận xét:} Theo định nghĩa, có 36,9\% số nút sở hữu mô tả nhưng mức độ phân bố rất không đều, chỉ tập trung ở 4 loại gồm gene/protein (89,8\%), disease (89,8\%), drug (80,0\%) và pathway (48,7\%). Ngược lại, 6 loại còn lại (anatomy, \texttt{biological\_process}, \texttt{cellular\_component}, effect/phenotype, exposure và \texttt{molecular\_function}) hoàn toàn không có mô tả, khiến cho 74.151 nút (57,3\% toàn KG) chỉ có duy nhất trường tên. Vì hơn một nửa KG chỉ dựa vào vài từ ngắn của tên nút để tạo embedding, việc tìm kiếm theo ngữ nghĩa sẽ kém hiệu quả đối với các nhóm này. Đặc biệt, anatomy là loại của nhiều đáp án xuất hiện nhiều nhất ở A5 và là loại của cả 10 hub lớn nhất ở mục B1.2, nhưng lại nằm trong nhóm không có mô tả. Do đó, văn bản đại diện cho mỗi ứng viên cần được bổ sung thêm thông tin cấu trúc như loại nút và quan hệ với topic (ví dụ: ``cerebellar vermis (anatomy). Relation to topic: expression present'') thay vì chỉ dùng tên.
+
+  Về mặt số liệu, tỷ lệ 36,9\% cao hơn mức 15,29\% được công bố trong README do khác biệt về định nghĩa, khi tài liệu README nhiều khả năng chỉ tính phần mô tả lâm sàng của bệnh và thuốc. Hơn nữa, kết quả khảo sát chi tiết các trường văn bản (mục 4.2) cho thấy trường dài phổ biến nhất ở pathway thực chất là \texttt{displayName} -- tức tên đầy đủ của pathway chứ không phải mô tả, trong khi chỉ có 15 nút pathway thực sự có trường \texttt{definition}. Điều này cho thấy tỷ lệ 48,7\% của pathway chủ yếu đến từ tên dài, và trên thực tế loại nút này gần như không có mô tả.
+\end{itemize}
+
+\paragraph{B2. Loại nút của đáp án và của topic.}
+\begin{itemize}
+  \item \textbf{Mục đích:} Biết đáp án thường thuộc loại nút nào; kiểm tra các đáp án trong cùng một câu có luôn cùng loại không, từ đó xem xét có thể lọc ứng viên theo loại hay không; xem loại topic cho biết gì về loại đáp án.
+
+  \item \textbf{Kết quả:} Bảng~\ref{tab:b2} và Hình~\ref{fig:b2}. Trên tập train, \textbf{100\% câu hỏi có mọi đáp án cùng một loại nút}; 51,5\% số cặp (topic, đáp án) có cùng loại (6.727/13.066 cặp, đường chéo của Hình~\ref{fig:b2}).
+  \begin{table}[H]
+  \centering
+  \caption{Tỷ lệ của từng loại nút trong KG và trong tập đáp án train (B2).}
+  \label{tab:b2}
+  \begin{tabular}{lrr}
+  \toprule
+  Loại nút & Trong KG & Trong đáp án \\
+  \midrule
+  drug & 6,2\% & 32,9\% \\
+  disease & 13,2\% & 23,6\% \\
+  gene/protein & 21,4\% & 22,7\% \\
+  anatomy & 10,8\% & 5,3\% \\
+  effect/phenotype & 11,8\% & 4,3\% \\
+  cellular\_component & 3,2\% & 4,2\% \\
+  pathway & 1,9\% & 4,1\% \\
+  biological\_process & 22,1\% & 2,7\% \\
+  exposure & 0,6\% & 0,1\% \\
+  molecular\_function & 8,6\% & 0\% \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+  \hinh{b2_topic_answer_types.png}{Số cặp (loại topic, loại đáp án) trên tập train; màu theo thang log.}{fig:b2}
+
+  \item \textbf{Nhận xét:} 100\% câu hỏi đều có toàn bộ đáp án thuộc cùng một loại nút, biến việc xác định loại đáp án thành bài toán phân loại đơn nhãn. Tuy nhiên, do nhãn dự đoán trên tập test có thể sai sót, việc lọc cứng (loại bỏ hoàn toàn ứng viên khác loại) sẽ làm mất đáp án đúng mỗi khi bộ phân loại dự đoán nhầm; thay vào đó, hệ thống nên áp dụng lọc mềm (cộng thêm điểm ưu tiên cho ứng viên đúng loại) hoặc giữ lại 2 loại có xác suất cao nhất. Cả 5 tên ở tập train chứa khoảng trắng thừa được phát hiện ở mục A1 đều thuộc loại pathway, qua đó cho thấy lỗi định dạng này bắt nguồn từ dữ liệu nguồn của các nút pathway.
+
+  Phân bố loại nút của đáp án tập trung áp đảo vào ba nhóm chính gồm drug (32,9\%), disease (23,6\%) và gene/protein (22,7\%), chiếm tổng cộng gần 80\% toàn bộ đáp án. Tỷ lệ này khác biệt lớn so với phân bố nút trên toàn KG ở mục B1.1: drug chỉ chiếm 6,2\% số nút nhưng lại chiếm tới 32,9\% đáp án, disease chiếm 13,2\% số nút nhưng chiếm 23,6\% đáp án; ngược lại, \texttt{biological\_process} chiếm 22,1\% số nút nhưng chỉ xuất hiện ở 2,7\% đáp án, còn \texttt{molecular\_function} chiếm 8,6\% số nút nhưng không bao giờ là đáp án. Điều này cho thấy quy trình sinh câu hỏi ưu tiên ba nhóm drug, disease và gene/protein, nên mô hình cần tập trung tối ưu trên ba loại này vì chúng quyết định phần lớn kết quả. Trong khi đó, anatomy chỉ chiếm 5,3\% đáp án nhưng lại đứng đầu về tần suất lặp lại ở mục A5, chứng tỏ các đáp án anatomy tập trung vào một số ít nút hub thay vì phân bổ đều; còn exposure chỉ chiếm 0,1\% đáp án nên vấn đề mất cân bằng lớp của nhóm này gần như không ảnh hưởng tới hiệu năng chung.
+
+  Bảng chéo giữa loại topic và loại đáp án cho thấy mối liên hệ chặt chẽ giúp thu hẹp không gian dự đoán. Trên đường chéo chính, có tới 51,5\% số cặp có đáp án cùng loại với topic, nổi bật là disease → disease (2.279), drug → drug (2.050) và gene/protein → gene/protein (1.437), trong đó một phần lớn nhóm gene/protein → gene/protein bắt nguồn từ các câu có topic nhiễu ATP6V1G1P2. Các ô đậm ngoài đường chéo phản ánh những dạng câu hỏi trọng tâm như gene/protein → drug (1.426), gene/protein → disease (483), disease → drug (635) và disease → effect/phenotype (444), đồng thời nhiều tổ hợp hoàn toàn không xuất hiện (chẳng hạn topic exposure chỉ dẫn tới disease, drug và gene/protein). Vì loại của topic đã có sẵn và giúp giới hạn đáng kể khả năng về loại đáp án, bộ phân loại loại đáp án ở Task 2 nên nhận đồng thời cả câu hỏi lẫn loại topic làm đầu vào.
+
+\end{itemize}
+
+\paragraph{B3. Khoảng cách từ topic tới đáp án và kích thước vùng lân cận.}
+\begin{itemize}
+  \item \textbf{Mục đích:} Chọn cách sinh ứng viên cho Task 2: đi bao nhiêu bước ($k$) từ topic để vừa giữ được hầu hết đáp án (độ phủ cao), vừa có số ứng viên xử lý được.
+
+  \item \textbf{Kết quả:} Hàm BFS được kiểm tra trên trường hợp biết trước (Tazemetostat cách \textit{epithelioid sarcoma} đúng 1 bước). Chạy BFS 3 bước từ topic của 1.000 câu train lấy ngẫu nhiên (2.517 đáp án): 1,2\% đáp án là chính topic, 40,3\% cách 1 bước, 30,6\% cách 2 bước, 27,5\% cách 3 bước và 0,4\% nằm xa hơn. Bảng~\ref{tab:b3} và Hình~\ref{fig:b3} đặt độ phủ cạnh số ứng viên; ba cột cuối đếm lại trên 200 câu đầu của mẫu, chỉ giữ các nút cùng loại với đáp án thật. Bảng~\ref{tab:b3-atp} tách riêng nhóm câu có topic ATP6V1G1P2.
+  \begin{table}[H]
+  \centering\small
+  \caption{Độ phủ đáp án và số ứng viên theo số bước $k$ (B3).}
+  \label{tab:b3}
+  \begin{tabular}{crrrrrr}
+  \toprule
+  & \multicolumn{2}{c}{Độ phủ} & \multicolumn{2}{c}{Số ứng viên} & \multicolumn{2}{c}{Sau lọc theo loại thật} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+  $k$ & Đáp án & Câu đủ đáp án & Trung vị & Phân vị 90 & Trung vị & Phân vị 90 \\
+  \midrule
+  1 & 41,5\% & 46,0\% & 33 & 961 & 10 & 844 \\
+  2 & 72,1\% & 70,8\% & 8.171 & 27.840 & 838 & 18.627 \\
+  3 & 99,6\% & 99,5\% & 53.997 & 72.997 & 6.940 & 26.848 \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+  \begin{table}[H]
+  \centering\small
+  \caption{Độ phủ đáp án / số ứng viên trung vị, tách theo nhóm topic (1000 câu).}
+  \label{tab:b3-atp}
+  \begin{tabular}{lccc}
+  \toprule
+  Nhóm & $k=1$ & $k=2$ & $k=3$ \\
+  \midrule
+  Topic thường (860 câu) & 48,9\% / 50 & 76,3\% / 5.320 & 99,5\% / 53.496 \\
+  Topic ATP6V1G1P2 (140 câu) & 0\% / 5 & 48,3\% / 18.636 & 100\% / 53.997 \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+  \hinh{b3_coverage_vs_k.png}{Độ phủ đáp án (trục trái) và số ứng viên, thang log (trục phải), theo số bước $k$.}{fig:b3}
+
+  \item \textbf{Nhận xét:} Không có giá trị $k$ nào vừa đảm bảo độ phủ cao vừa giữ được tập ứng viên gọn nhẹ: $k=1$ chỉ phủ 41,5\% đáp án (trung vị 33 ứng viên), $k=2$ phủ 72,1\%, còn $k=3$ phủ tới 99,6\% nhưng trung vị vọt lên gần 54.000 ứng viên (khoảng 42\% KG), cho thấy chỉ dựa vào số bước thì không thể sinh ứng viên hiệu quả. Chỉ 0,4\% đáp án nằm ngoài 3 bước; kết hợp với tên file trung gian mà script \texttt{redefine.py} của repo đọc vào, điều này gợi ý bộ dữ liệu chỉ giữ những câu có topic nối được tới đáp án trong vòng 3 bước.
+
+  Khi kết hợp lọc theo loại đáp án, số lượng ứng viên giảm khoảng 8--10 lần mà không làm mất đáp án (khi dùng loại thật, tức mức tối ưu lý thuyết; trong thực tế loại phải được dự đoán và có thể sai). Tại $k=3$ trung vị giảm còn 6.940, ngoại trừ các câu hỏi về gene vốn đi 3 bước chạm tới gần như toàn bộ nút gene/protein. Từ đó, bước sinh ứng viên cho Task 2 được thiết kế theo hướng lấy toàn bộ nút trong vòng 3 bước từ topic (bảo toàn 99,6\% độ phủ) kết hợp lọc theo loại đáp án dự đoán thông qua cơ chế lọc mềm hoặc giữ lại 2 loại có xác suất cao nhất.
+
+  Đối với các topic thông thường, có tới 48,9\% đáp án là láng giềng trực tiếp của topic và nằm gói gọn trong một tập chỉ khoảng 50 ứng viên, chứng tỏ khoảng cách tới topic là tín hiệu xếp hạng rất mạnh. Thay vì loại bỏ cứng các nút ở xa, mô hình sử dụng công thức trừ điểm theo khoảng cách. Ngược lại, ở 140/1.000 câu hỏi mang topic ATP6V1G1P2, duyệt BFS từ topic hoàn toàn không hiệu quả khi độ phủ chỉ đạt 0\% ở $k=1$ và 48,3\% ở $k=2$ với khoảng 18.600 ứng viên. Nhóm câu này cùng với các câu thiếu topic được chuyển sang tìm kiếm theo văn bản trên toàn bộ các nút thuộc loại dự đoán, giúp đạt độ phủ 100\% với lượng ứng viên ít hơn.
+
+  Với quy mô khoảng 7.000 ứng viên cho mỗi câu hỏi, tốc độ suy luận không phải vấn đề đáng ngại do embedding của mọi nút chỉ cần tính trước một lần và phép tính cosine với vài nghìn vector diễn ra rất nhanh. Thách thức thực sự nằm ở độ chính xác xếp hạng, làm sao đưa 2--3 đáp án đúng lọt vào top 20 giữa hàng nghìn ứng viên cùng loại. Để giải quyết, ta xếp hạng trực tiếp các ứng viên bằng một điểm kết hợp ba tín hiệu: độ tương đồng cosine giữa câu hỏi và nút, xác suất loại đáp án, và mức phạt theo khoảng cách tới topic (bộ truy hồi R3, Mục 4.3); 20 ứng viên đầu được giữ lại và LLM chọn đáp án cuối cùng từ 10 ứng viên đầu.
+\end{itemize}
+
+\subsection{Tổng kết: các vấn đề ảnh hưởng tới mô hình}
+
+Bảng~\ref{tab:eda-summary} gom các phát hiện EDA và cách chúng được xử lý trong Task 2.
+\begin{table}[H]
+\centering
+\caption{Phát hiện EDA và cách xử lý trong pipeline.}
+\label{tab:eda-summary}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.47\linewidth}>{\raggedright\arraybackslash}p{0.45\linewidth}}
+\toprule
+Phát hiện & Cách xử lý ở Task 2 \\
+\midrule
+42,5\% đáp án test chưa từng xuất hiện ở train (A5) & Tìm đáp án trên KG bằng bước truy hồi, không học thuộc đáp án \\
+Phân phối số đáp án của train và test gần như giống nhau (A2) & Chọn mọi tham số trên tập validation tách từ train \\
+Topic nhiều khi là nhiễu: ATP6V1G1P2 chiếm 13,2\% số câu, khoảng 1/5 số câu có topic đáng ngờ (A4, B1.3) & Đánh dấu topic đáng ngờ và chuyển sang tìm trên toàn KG (cơ chế dự phòng) \\
+Mọi đáp án của một câu luôn cùng một loại; loại topic gợi ý loại đáp án (B2) & Bộ phân loại loại đáp án (đầu vào: câu hỏi và loại topic), dùng để lọc 2 loại và cộng điểm \\
+99,6\% đáp án nằm trong 3 bước nhưng vùng 3 bước rất lớn do các hub (B1.2, B3) & Duyệt tới 3 bước, phạt điểm theo khoảng cách thay vì cắt cứng \\
+57,3\% nút chỉ có tên, không có mô tả (B1.4) & Văn bản của nút gồm tên và loại; quan hệ với topic đưa vào prompt của LLM \\
+Tên đáp án chứa dấu phẩy, không tách được theo dấu phẩy (A3, A5) & LLM trả về danh sách số thứ tự dạng JSON; tên lấy lại chính xác từ KG \\
+Topic đôi khi chính là đáp án (A4) & Giữ nút topic trong danh sách ứng viên \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Khảo sát phương pháp (Task 2)}
+
+Các phương pháp trả lời câu hỏi trên đồ thị tri thức có văn bản chia thành năm hướng.
+
+\paragraph{LLM không truy hồi:} Hỏi thẳng LLM và để mô hình trả lời bằng kiến thức đã học. Cách này đơn giản nhưng LLM nhỏ thiếu kiến thức chuyên sâu và hay sinh tên thực thể không có trong KG. Hướng này được dùng làm mốc dưới (Q1).
+
+\paragraph{Truy hồi văn bản:} Coi mỗi nút là một tài liệu (tên cộng mô tả) và xếp hạng bằng BM25 hoặc bộ mã hoá dày (dense retriever). STaRK~\cite{wu2024stark} đánh giá hướng này trên STaRK-Prime và cho thấy các bộ truy hồi văn bản thuần tuý đạt kết quả thấp, vì chúng bỏ qua cấu trúc quan hệ mà câu hỏi yêu cầu.
+
+\paragraph{Duyệt đồ thị:} Bắt đầu từ topic entity và mở rộng theo cạnh để thu hẹp tập ứng viên. Hướng này khai thác cấu trúc nhưng nhạy với chất lượng topic entity và có thể gặp số lượng lớn ứng viên khi đi qua các nút có bậc lớn.
+
+\paragraph{LLM suy luận trên đồ thị:} Think-on-Graph~\cite{sun2023tog} để LLM lặp đi lặp lại việc chọn quan hệ và nút tiếp theo trên KG, nên có thể giải thích được đường suy luận. Đổi lại, cần nhiều lần gọi LLM cho mỗi câu hỏi và phụ thuộc nhiều vào năng lực của LLM.
+
+\paragraph{Mạng nơ-ron đồ thị và đồ thị con:} GNN-RAG~\cite{mavromatis2024gnnrag} dùng GNN để tìm ứng viên và đường đi trên KG rồi đưa đường đi cho LLM. G-Retriever~\cite{he2024gretriever} truy hồi một đồ thị con bằng bài toán Prize-Collecting Steiner Tree (PCST) và mã hoá nó cho LLM. Các hướng này cần huấn luyện thêm và tốn tài nguyên hơn.
+
+$\Rightarrow$ Với yêu cầu đề bài: GPU T4, mô hình dưới 7 tỷ tham số, không huấn luyện lại LLM, em chọn hướng: truy hồi văn bản bằng bộ mã hoá dày, kết hợp tín hiệu từ đồ thị (khoảng cách, loại nút), sau đó để LLM nhỏ chọn đáp án từ danh sách ứng viên ngắn.
+
+% =====================================================================
+\section{Phương pháp đề xuất}
+
+\subsection{Tổng quan pipeline}
+
+Hình~\ref{fig:pipeline} mô tả pipeline. Câu hỏi được mã hoá và so với văn bản của mọi nút; song song, một bộ phân loại dự đoán loại đáp án. Bộ truy hồi R3 kết hợp các tín hiệu này với khoảng cách trên đồ thị để xếp hạng ứng viên; 10 ứng viên đầu được đưa cho LLM chọn đáp án.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners, align=center, minimum height=1cm, text width=2.6cm, font=\small},
+  arr/.style={-{Stealth}, thick}]
+\node[box] (q) {Câu hỏi $q$\\+ thực thể chủ đề};
+\node[box, right=1.2cm of q, yshift=1.2cm] (enc) {Bộ mã hoá\\bge-small};
+\node[box, right=1.2cm of q] (cls) {Bộ phân loại\\loại đáp án};
+\node[box, right=1.2cm of q, yshift=-1.2cm] (bfs) {BFS 3 bước\\trên KG};
+\node[box, right=1.2cm of cls] (r3) {Bộ truy hồi R3\\(xếp hạng)};
+\node[box, right=1.2cm of r3] (llm) {Qwen2.5-3B\\chọn từ top-10};
+\node[box, below=1cm of llm] (ans) {Đáp án\\(tên từ KG)};
+\draw[arr] (q) -- (enc); \draw[arr] (q) -- (cls); \draw[arr] (q) -- (bfs);
+\draw[arr] (enc) -- (r3); \draw[arr] (cls) -- (r3); \draw[arr] (bfs) -- (r3);
+\draw[arr] (r3) -- (llm); \draw[arr] (llm) -- (ans);
+\end{tikzpicture}
+\caption{Pipeline truy hồi và hỏi đáp.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Biểu diễn văn bản của nút}
+
+Mỗi nút được biến thành một đoạn văn bản ngắn dạng ``\textit{tên (loại).} + các trường mô tả'', giới hạn 80 từ. Các trường được chọn theo loại nút: với drug là description, indication và mechanism\_of\_action (mỗi trường tối đa 40 từ); với disease là định nghĩa đầu tiên có trong mondo\_definition, orphanet\_definition, umls\_description, kèm mayo\_symptoms; với gene/protein là tên đầy đủ (\texttt{name}), tối đa 5 bí danh (\texttt{alias}) và phần tóm tắt chức năng (\texttt{summary}); với pathway là definition nếu có. Văn bản của toàn bộ 129.375 nút được mã hoá một lần bằng \textbf{bge-small-en-v1.5} và lưu lại.
+
+\subsection{Các bộ truy hồi}
+
+\paragraph{R1 -- Truy hồi dày trên toàn KG:} Câu hỏi được mã hoá kèm tiền tố truy vấn mà bge yêu cầu (\textit{``Represent this sentence for searching relevant passages: ''} đặt trước câu hỏi) và mọi nút được xếp theo độ tương đồng cosine $\cos(q,v)$ giữa vector câu hỏi và vector nút.
+
+\paragraph{R2 -- Truy hồi dày trong vùng lân cận:} Chỉ xếp hạng các nút cách thực thể chủ đề không quá $1$ bước (tìm bằng BFS), theo $\cos(q,v)$. 
+
+\paragraph{R3 -- Truy hồi kết hợp loại và khoảng cách:} Một bộ phân loại TF-IDF + logistic regression, huấn luyện trên tập train, dự đoán xác suất loại đáp án $P(\tau\mid q)$, tức xác suất để đáp án của câu hỏi $q$ thuộc loại nút $\tau$ (một trong 10 loại của KG); đầu vào là câu hỏi nối thêm một token biểu diễn loại của topic entity. Tập ứng viên là các nút cách topic entity tối đa 3 bước và thuộc một trong hai loại có xác suất cao nhất. Mỗi ứng viên được chấm điểm
+\begin{equation}
+  s(v) = \cos(q,v) + \beta\, P\big(\mathrm{type}(v)\mid q\big) - \gamma\, d(t_q, v),
+  \label{eq:r3}
+\end{equation}
+trong đó $v$ là một nút ứng viên, $t_q$ là topic entity của câu hỏi $q$, $\mathrm{type}(v)$ là loại của nút $v$ và $d(t_q,v)\in\{0,1,2,3\}$ là khoảng cách BFS từ topic entity tới $v$. Hai hệ số $\beta, \gamma \geq 0$ điều chỉnh trọng số của hai số hạng sau và được chọn trên tập validation. Số hạng thứ hai đẩy các nút đúng loại lên; số hạng thứ ba ưu tiên nút gần topic entity nhưng không loại hẳn nút xa.
+
+\paragraph{Cơ chế dự phòng.} Khi câu hỏi không có topic entity, hoặc topic entity ``đáng ngờ'' (xuất hiện từ 25 lần trở lên trong tập train và tên không có trong câu hỏi, điển hình là ATP6V1G1P2), R3 bỏ bước duyệt đồ thị và xếp hạng trên toàn KG bằng hai số hạng đầu của~\eqref{eq:r3}, tức không có số hạng khoảng cách, nhưng vẫn chỉ giữ các nút thuộc 2 loại có xác suất cao nhất. Ngưỡng 25 lần được đếm trên 4.294 câu train dùng để huấn luyện, tương đương ngưỡng 50 lần trên toàn bộ 7.853 câu ở A4. Trên validation, 151/758 câu (19,9\%) bị đánh dấu đáng ngờ, sát với tỷ lệ 21,6\% ở A4; trong đó ATP6V1G1P2 chiếm 94 câu.
+
+\subsection{Hỏi đáp}
+
+Em so sánh bốn cấu hình:
+\begin{itemize}[nosep]
+  \item \textbf{Q1:} LLM trả lời trực tiếp, không có ứng viên.
+  \item \textbf{Q2:} lấy tên của ứng viên đứng đầu R3, không dùng LLM.
+  \item \textbf{Q3:} lấy tên của $k$ ứng viên đầu R3, không dùng LLM ($k=3$ chọn trên validation).
+  \item \textbf{Q4:} đưa 10 ứng viên đầu R3 cho LLM chọn.
+\end{itemize}
+Ở Q4, mỗi ứng viên được trình bày bằng số thứ tự, tên, loại, mô tả rút gọn (30 từ) và nhãn quan hệ với thực thể chủ đề; tên thực thể chủ đề không được đưa vào prompt để tránh LLM bị nhiễu bởi các thực thể chủ đề sai. Prompt yêu cầu LLM chọn các ứng viên thoả \emph{tất cả} điều kiện của câu hỏi, ưu tiên thực thể cụ thể, và trả lời bằng một danh sách số thứ tự dạng JSON. Các số được ánh xạ ngược về tên chính xác trong KG, nhờ vậy tránh được lỗi tách đáp án theo dấu phẩy và lỗi LLM viết sai tên. Nếu không đọc được danh sách, hệ thống chọn ứng viên thứ nhất. Prompt đầy đủ ở Phụ lục~\ref{app:prompt}.
+
+% =====================================================================
+\section{Thực nghiệm}
+
+\subsection{Thiết lập}
+\label{sec:setup}
+
+\paragraph{Chia dữ liệu.} RiTeK-Prime không có tập validation, nên em tách ngẫu nhiên 15\% tập train (\texttt{random\_state=42}) làm validation: 4294 câu để huấn luyện bộ phân loại và 758 câu để chọn tham số. Mọi lựa chọn thiết kế và tham số được quyết định trên validation; tập test 2801 câu chỉ được chạy \textbf{một lần} với cấu hình cuối cùng.
+
+\paragraph{Độ đo truy hồi.} Với $R_q$ là danh sách xếp hạng và $A_q$ là tập đáp án:
+\begin{align}
+  \mathrm{Hit@1} &= \mathbb{1}[v_1\in A_q], \qquad
+  \mathrm{Recall@20} = \frac{|R_q^{(20)}\cap A_q|}{|A_q|},\\
+  F_2 &= \frac{5\,P\,R}{4P+R},\quad P=\frac{|S\cap A_q|}{|S|},\ R=\frac{|S\cap A_q|}{|A_q|},
+\end{align}
+trong đó $S$ là $k=5$ nút đầu của $R_q$. F2 coi trọng recall gấp đôi precision. Mỗi độ đo được lấy trung bình trên các câu hỏi.
+
+\paragraph{Độ đo hỏi đáp.} Dùng script \texttt{Evaluation/evaluate\_qa.py} của RiTeK: đáp án dự đoán và đáp án chuẩn được chuẩn hoá rồi so khớp theo hai cách, khớp chính xác (Exact Match, EM) và trùng từ (ROUGE-1); từ đó tính precision, recall và F1 cho mỗi câu và lấy trung bình.
+
+\paragraph{Mô hình và phần cứng.} Bảng~\ref{tab:models} liệt kê các mô hình. Tổng số tham số khoảng 3,12 tỷ, dưới giới hạn 7 tỷ. Mọi thí nghiệm chạy trên Kaggle với một GPU NVIDIA T4 (16 GB); LLM chạy ở fp16, giải mã tham lam (greedy), batch 8 câu, tối đa 64 token đầu ra.
+
+\begin{table}[H]
+\centering
+\caption{Các mô hình sử dụng.}
+\label{tab:models}
+\begin{tabular}{llr}
+\toprule
+Thành phần & Mô hình & Số tham số \\
+\midrule
+Bộ mã hoá & BAAI/bge-small-en-v1.5 & 33.360.000 \\
+LLM & Qwen/Qwen2.5-3B-Instruct & 3.085.938.688 \\
+Bộ phân loại loại đáp án & TF-IDF + hồi quy logistic & không đáng kể \\
+\midrule
+\textbf{Tổng} & & \textbf{$\approx$ 3,12 tỷ} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Chọn tham số trên validation}
+\begin{table}[H]
+\centering
+\caption{Tìm kiếm lưới $\beta \times \gamma$ trên validation (\%): 8 cấu hình có F2 cao nhất và kiểm tra tăng thêm $\beta$ với $\gamma = 0{,}15$.}
+\label{tab:grid}
+\begin{tabular}{ccccc}
+\toprule
+$\beta$ & $\gamma$ & Hit@1 & Recall@20 & F2 \\
+\midrule
+\textbf{1,0} & \textbf{0,15} & 19,5 & 55,0 & \textbf{25,9} \\
+1,0 & 0,20 & 19,3 & 54,2 & 25,7 \\
+1,0 & 0,30 & 18,9 & 53,9 & 25,7 \\
+1,0 & 0,10 & 19,1 & 55,2 & 25,6 \\
+0,5 & 0,15 & 18,7 & 54,9 & 25,6 \\
+0,5 & 0,10 & 19,1 & 55,3 & 25,5 \\
+0,5 & 0,20 & 17,0 & 54,2 & 25,3 \\
+0,3 & 0,10 & 17,4 & 55,2 & 25,2 \\
+\midrule
+2,0 & 0,15 & 19,8 & 54,8 & 25,7 \\
+5,0 & 0,15 & 19,7 & 54,3 & 25,6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Ở R1, giá trị F2 lần lượt là 7,4; 10,9; 11,8; 12,3; 10,8 với $k = 1, 2, 3, 5, 10$. Tương tự, với R3, F2 đạt đỉnh 25,9 ở $k = 5$ và gần như bằng phẳng trong khoảng $k = 4$--$6$. Do đó ta chọn $k = 5$ cho mọi cấu hình. Từ Bảng~\ref{tab:grid} ta thấy F2 tốt nhất là 25,9 với $\beta = 1$ và $\gamma = 0{,}15$; tăng $\beta$ lên 2 hay 5 không cải thiện thêm (F2 lần lượt 25,7 và 25,6). Các ô dẫn đầu chênh nhau chưa tới 1 điểm phần trăm, nhỏ hơn sai số chuẩn khi đo trên 758 câu, nên tinh chỉnh thêm có thể dẫn tới overfit trên validation.
+
+\subsection{Kết quả truy hồi đồ thị con}
+
+\begin{table}[H]
+\centering
+\caption{Kết quả truy hồi (\%). Validation: 758 câu; test: 2801 câu.}
+\label{tab:retrieval}
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{3}{c}{Validation} & \multicolumn{3}{c}{Test} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Phương pháp & Hit@1 & Recall@20 & F2 & Hit@1 & Recall@20 & F2 \\
+\midrule
+R1 & 11,0 & 30,1 & 12,3 & 11,1 & 29,8 & 12,3 \\
+R2 ($K=1$) & 9,8 & 37,2 & 17,7 & 10,1 & 35,2 & 16,6 \\
+R3 & \textbf{19,5} & \textbf{55,0} & \textbf{25,9} & \textbf{18,6} & \textbf{52,8} & \textbf{24,3} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Trên cả 2 tập, R3 luôn cho kết quả tốt nhất ở cả 3 độ đo. Trên test, F2 của R3 (24,3) gấp khoảng 2 lần R1 (12,3); Recall@20 tăng từ 29,8 lên 52,8. So sánh R2 với R1, ta thấy cắt theo vùng lân cận làm Recall@20 và F2 tăng, nhưng Hit@1 lại giảm nhẹ (11,0 xuống 9,8). Cắt cứng theo khoảng cách bỏ mất đáp án ở xa (với $K=1$, gần 60\% đáp án nằm ngoài vùng 1 bước, xem B3) và không biết loại đáp án cần tìm, nên không đưa được đúng nút lên đầu.
+
+\subsection{Kết quả hỏi đáp}
+
+\begin{table}[H]
+\centering
+\caption{Kết quả hỏi đáp trên tập test (\%). Cột cuối là số đáp án trung bình mỗi câu.}
+\label{tab:qa}
+\begin{tabular}{lccccccc}
+\toprule
+& \multicolumn{3}{c}{Exact Match} & \multicolumn{3}{c}{ROUGE-1} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Cấu hình & P & R & F1 & P & R & F1 & \#đáp án \\
+\midrule
+Q1: LLM, không truy hồi & 4,76 & 4,25 & 3,58 & 8,68 & 8,80 & 7,43 & -- \\
+Q2: top-1 của R3 & 18,64 & 11,77 & 13,10 & 26,98 & 19,61 & 21,31 & 1 \\
+Q3: top-3 của R3 & 16,92 & \textbf{30,62} & 19,18 & 24,03 & \textbf{35,94} & 26,13 & 3 \\
+Q4: LLM chọn từ top-10 R3 & \textbf{22,92} & 27,69 & \textbf{21,46} & \textbf{29,41} & 33,39 & \textbf{28,12} & 2,85 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{EM F1 và ROUGE F1 (\%) trên validation và test.}
+\label{tab:qa-val}
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{EM F1} & \multicolumn{2}{c}{ROUGE F1} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Cấu hình & Validation & Test & Validation & Test \\
+\midrule
+Q1 & 3,44 & 3,58 & 8,26 & 7,43 \\
+Q2 & 13,42 & 13,10 & 22,46 & 21,31 \\
+Q3 & 19,97 & 19,18 & 27,92 & 26,13 \\
+Q4 & \textbf{22,19} & \textbf{21,46} & \textbf{29,83} & \textbf{28,12} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Ba nhận xét chính:
+\begin{enumerate}[nosep]
+  \item \textbf{Truy hồi đóng góp nhiều nhất.} Không có truy hồi, LLM chỉ đạt EM F1 3,58; có truy hồi (Q4) đạt 21,46, gấp khoảng 6 lần. ROUGE F1 của Q1 cũng chỉ 7,43, tức câu trả lời của LLM hiếm khi trùng cả từng phần với tên đúng, nên điểm thấp nhiều khả năng do LLM 3B thiếu kiến thức y sinh chuyên sâu chứ không chỉ do viết tên khác với KG.
+  \item \textbf{LLM có ích nhờ precision.} Q4 hơn Q3 2,22 điểm EM F1 trên validation và 2,28 điểm trên test. Mức hơn lặp lại gần như nguyên vẹn trên hai tập độc lập. Từ Q3 sang Q4, EM precision tăng 6 điểm (16,92 lên 22,92) trong khi recall chỉ giảm khoảng 3 điểm (30,62 xuống 27,69): LLM loại bớt ứng viên sai thay vì trả về cố định 3 đáp án.
+  \item \textbf{Không có dấu hiệu overfit.} Từ validation sang test, EM F1 của các cấu hình có tham số chọn trên validation (Q2--Q4) giảm nhẹ và đồng đều (0,3--0,8 điểm), ROUGE F1 giảm 1,2--1,8 điểm; thứ tự Q1 < Q2 < Q3 < Q4 giữ nguyên ở cả hai độ đo.
+\end{enumerate}
+
+\subsection{Ablation}
+
+\paragraph{Các thành phần của R3.}
+\begin{table}[H]
+\centering
+\caption{Ablation bộ truy hồi R3 (\%): bỏ lần lượt từng thành phần, giữ nguyên $\beta$, $\gamma$.}
+\label{tab:ablation-r3}
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{3}{c}{Validation} & \multicolumn{3}{c}{Test} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Cấu hình & Hit@1 & Recall@20 & F2 & Hit@1 & Recall@20 & F2 \\
+\midrule
+R3 đầy đủ & \textbf{19,5} & \textbf{55,0} & \textbf{25,9} & \textbf{18,6} & \textbf{52,8} & \textbf{24,3} \\
+\quad bỏ loại đáp án & 5,1 & 45,8 & 18,9 & 5,2 & 45,1 & 18,4 \\
+\quad bỏ phạt khoảng cách & 15,0 & 37,8 & 15,6 & 15,1 & 36,7 & 15,8 \\
+\quad bỏ cơ chế dự phòng & 18,2 & 54,5 & 25,6 & 17,5 & 51,9 & 23,8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Kết quả thử nghiệm ablation (Bảng~\ref{tab:ablation-r3}) cho thấy hai thành phần chính của mô hình bổ trợ cho nhau. Khi bỏ phạt khoảng cách, chỉ số Recall@20 giảm từ 55,0 xuống còn 37,8, khẳng định việc ưu tiên các nút gần topic là chìa khóa để đưa đáp án đúng lọt vào top 20. Ngược lại, khi bỏ thông tin loại đáp án (cả lọc 2 loại và cộng điểm theo xác suất loại), chỉ số Hit@1 giảm từ 19,5 xuống chỉ còn 5,1, chứng tỏ ràng buộc về loại đáp án giữ vai trò quyết định trong việc đẩy đúng nút mục tiêu lên đầu danh sách bằng cách loại bỏ các ứng viên sai loại dù có độ tương đồng cosine cao. Cơ chế dự phòng chỉ đóng góp nhỏ: bỏ nó làm F2 giảm 0,3 điểm trên validation và 0,5 điểm trên test, nhỏ nhưng cùng chiều trên cả hai tập. Cả ba kết luận đều lặp lại trên tập test.
+
+\paragraph{Số ứng viên đưa cho LLM và cách viết prompt.}
+
+Đọc thử 20 câu với prompt đầu tiên (v1) cho thấy LLM thường chọn quá nhiều ứng viên và hay chọn các khái niệm chung. Prompt v2 thêm ba quy tắc: đáp án phải thoả mọi điều kiện, ưu tiên thực thể cụ thể, không chọn ứng viên chỉ có vẻ liên quan; v3: chỉ chọn khi chắc chắn. Bảng~\ref{tab:prompt} cho thấy với 20 ứng viên, cả ba prompt đều thua Q3; v2 hơn v1 khoảng 2 điểm EM F1, còn v3 gần như không khác v2. Tuy nhiên, giảm từ 20 xuống 10 ứng viên có thay đổi lớn nhất (+3,2 điểm EM F1 so với v2 với 20 ứng viên) và là cấu hình duy nhất vượt Q3. Mẫu chỉ có 100 câu nên cấu hình này được kiểm tra lại trên toàn bộ validation ở Bảng~\ref{tab:ncand}.
+
+\begin{table}[H]
+\centering
+\caption{Chọn prompt và số ứng viên trên 100 câu đầu của validation (\%).}
+\label{tab:prompt}
+\begin{tabular}{lccccc}
+\toprule
+Cấu hình & EM P & EM R & EM F1 & ROUGE F1 & \#đáp án \\
+\midrule
+Q3: top-3 của R3 (không LLM) & 18,67 & \textbf{32,40} & 21,04 & 30,11 & 3 \\
+Prompt v1, 20 ứng viên & 17,73 & 27,85 & 18,44 & 27,62 & 4,47 \\
+Prompt v2, 20 ứng viên & 20,63 & 29,72 & 20,59 & 29,40 & 4,13 \\
+Prompt v3, 20 ứng viên & 21,90 & 28,56 & 20,87 & 29,31 & 3,76 \\
+Prompt v2, 10 ứng viên & \textbf{24,72} & 30,00 & \textbf{23,82} & \textbf{32,20} & 3,04 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Mức trần recall là tỷ lệ đáp án đúng có mặt trong $n$ ứng viên đầu của R3: LLM chỉ chọn trong danh sách nên không cấu hình nào vượt được mức này. Thêm ứng viên nâng mức trần (38,9 lên 55,0) nhưng LLM cũng chọn nhiều hơn (1,84 lên 4,30 đáp án) và precision giảm (25,61 xuống 22,57); 10 ứng viên cân bằng tốt nhất hai xu hướng nên đạt EM F1 và ROUGE F1 cao nhất. Ngay cả 20 ứng viên cũng chỉ chiếm khoảng 2000 token, rất xa giới hạn 32768 token của Qwen2.5-3B, nên kết quả kém hơn do LLM nhỏ bị phân tâm khi danh sách dài.
+
+\begin{table}[H]
+\centering
+\caption{Q4 với số ứng viên khác nhau trên toàn bộ validation (\%).}
+\label{tab:ncand}
+\begin{tabular}{ccccccc}
+\toprule
+Số ứng viên & Mức trần recall & EM P & EM R & EM F1 & ROUGE F1 & \#đáp án \\
+\midrule
+5 & 38,9 & \textbf{25,61} & 25,25 & 21,95 & 29,20 & 1,84 \\
+10 & 47,8 & 24,14 & 28,75 & \textbf{22,19} & \textbf{29,83} & 2,75 \\
+20 & 55,0 & 22,57 & \textbf{29,91} & 21,29 & 29,02 & 4,30 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Phân tích lỗi và thảo luận}
+
+\subsection{Lỗi do truy hồi hay do LLM}
+
+Với cấu hình Q4 trên tập test, mỗi câu được xếp vào một trong ba nhóm (Bảng~\ref{tab:abc}): (A) không có đáp án đúng nào trong 10 ứng viên đầu, LLM không thể trả lời đúng; (B) có đáp án đúng trong 10 ứng viên nhưng LLM không chọn được đáp án đúng nào; (C) LLM chọn đúng ít nhất một đáp án.
+
+\begin{table}[ht]
+\centering
+\caption{Phân nhóm 2.801 câu test theo nguồn gốc lỗi (Q4).}
+\label{tab:abc}
+\begin{tabular}{lrr}
+\toprule
+Nhóm & Số câu & Tỷ lệ \\
+\midrule
+A & 1326 & 47,3\% \\
+B & 449 & 16,0\% \\
+C & 1026 & 36,6\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Gần một nửa số câu thất bại ngay từ bước truy hồi, nên Q4 chỉ có thể trả lời đúng tối đa 52,7\% số câu. Khi đáp án đã có trong danh sách, LLM chọn đúng ở 1026/1475 câu, khoảng 70\%. Lỗi do truy hồi nhiều gần gấp ba lỗi do LLM, vì vậy ưu tiên cải thiện truy hồi. Tuy nhiên, ablation cho thấy chỉ tăng số ứng viên đưa cho LLM không phải là cách giải quyết; cần xếp hạng tốt hơn để đáp án lọt vào 10 vị trí đầu.
+
+\subsection{Các kiểu lỗi của LLM}
+
+Em đã lấy 25 câu ngẫu nhiên từ 449 câu nhóm B và gán cho mỗi câu một kiểu lỗi chính (Bảng~\ref{tab:error-types}). Nhãn được gán bằng cách đọc thủ công, là đánh giá chủ quan, không phải ý kiến chuyên gia y khoa. Với cỡ mẫu 25, mỗi tỷ lệ có sai số khoảng $\pm$10 điểm phần trăm nên chỉ nên đọc như xu hướng.
+
+\begin{table}[H]
+\centering
+\caption{Kiểu lỗi của LLM trên 25 câu nhóm B.}
+\label{tab:error-types}
+\small
+\begin{tabular}{p{0.36\linewidth}cp{0.50\linewidth}}
+\toprule
+Kiểu lỗi & Số câu & Ví dụ \\
+\midrule
+1. Nhãn chuẩn không đầy đủ hoặc câu hỏi có vấn đề & 3 & Hỏi bệnh giống choriocarcinoma xuất phát ở tinh hoàn: LLM chọn \textit{choriocarcinoma of testis}, nhãn chuẩn chỉ có \textit{childhood testicular choriocarcinoma} \\
+2. Chỉ thoả một phần điều kiện & 4 & Hỏi target chung của hydrocortisone butyrate và 2-methoxyestradiol: LLM chọn HSD11B2, HSD3B1, chỉ liên quan tới thuốc thứ nhất \\
+3. Khớp bề mặt từ khoá & 5 & Hỏi gene tham gia ``electron transfer'': LLM chọn ETFDH vì trùng chữ; đáp án là COX7A2 \\
+4. Chọn khái niệm quá chung & 3 & LLM chọn \textit{lipodystrophy} thay vì bệnh cụ thể \textit{pressure-induced localized lipoatrophy} \\
+5. Chọn thực thể đã nhắc trong câu hỏi & 3 & Hỏi pathway liên quan tới \textit{Signaling by PTK6}: LLM chọn chính \textit{Signaling by PTK6} \\
+6. Ứng viên gần như đồng dạng & 3 & Cả 10 ứng viên đều là tiểu đơn vị V-ATPase; văn bản không đủ để phân biệt \\
+7. Suy luận sai rõ ràng & 4 & Tên \textit{Stimuli-sensing channels} khớp mô tả ``pain, touch, temperature'' nhưng LLM chọn một pathway MAPK \\
+\midrule
+Tổng & 25 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Từ Bảng~\ref{tab:error-types}, có bốn nhận xét:
+\begin{itemize}[nosep]
+  \item \textbf{Một phần lỗi đến từ nhãn.} Ở khoảng 1/8 số câu (kiểu 1), câu trả lời của LLM hợp lý nhưng không có trong nhãn chuẩn. Đáp án của bộ dữ liệu được sinh từ KG, nên thực thể đúng nhưng thiếu cạnh trong KG sẽ không thành đáp án. Vì vậy EM đánh giá thấp chất lượng thật; ROUGE bù được một phần khi hai tên trùng nhiều từ.
+  \item \textbf{LLM thiếu thông tin cấu trúc.} Ở kiểu 2 và 6 (7/25 câu), điều kiện quyết định nằm trong quan hệ trên đồ thị, trong khi prompt chỉ có mô tả ứng viên và quan hệ trực tiếp với topic.
+  \item \textbf{LLM nhỏ không làm theo hết chỉ dẫn.} Prompt đã yêu cầu ưu tiên thực thể cụ thể nhưng kiểu 4 vẫn xuất hiện; kiểu 3 và 7 cho thấy LLM thường dựa vào trùng từ khoá thay vì suy luận.
+  \item \textbf{Không thấy thiên vị vị trí.} Ở 7/25 câu, đáp án đúng nằm ngay vị trí thứ nhất mà LLM vẫn bỏ qua, nên lỗi đến từ suy luận chứ không phải do chỉ chọn vài ứng viên đầu.
+\end{itemize}
+
+
+% =====================================================================
+\section{Kết luận và hạn chế}
+
+Báo cáo đã phân tích RiTeK-Prime và xây dựng một pipeline truy hồi -- hỏi đáp dưới giới hạn 7 tỷ tham số. Các phát hiện EDA (đáp án cùng loại, đáp án gần thực thể chủ đề, thực thể chủ đề nhiễu) được chuyển trực tiếp thành các thành phần của bộ truy hồi R3, và ablation xác nhận mỗi thành phần đều có đóng góp. Trên tập test, cấu hình tốt nhất đạt EM F1 21,46 và ROUGE F1 28,12; truy hồi là thành phần đóng góp lớn nhất và cũng là vấn đề chính.
+
+\paragraph{Hạn chế.}
+\begin{itemize}[nosep]
+  \item 47,3\% câu test không có đáp án đúng trong 10 ứng viên đầu; bộ mã hoá nhỏ (33 triệu tham số) và việc 57,3\% nút chỉ có tên giới hạn chất lượng xếp hạng.
+  \item LLM chỉ thấy mô tả ứng viên và quan hệ trực tiếp với topic, không thấy các quan hệ nhiều bước mà nhiều câu hỏi yêu cầu.
+  \item Số đáp án LLM chọn gần như không tương quan với số đáp án đúng (hệ số 0,08).
+  \item Nhãn chuẩn chưa đầy đủ làm EM đánh giá thấp hệ thống; phân tích lỗi dựa trên mẫu nhỏ và đánh giá chủ quan. Tham số được chọn trên một lần chia validation duy nhất.
+\end{itemize}
+
+\paragraph{Hướng phát triển.} Thêm bộ xếp hạng lại (cross-encoder) để đưa đáp án vào top-10; đưa đường đi trên KG giữa topic và ứng viên vào prompt, theo hướng của G-Retriever hay Think-on-Graph; thử LLM lớn hơn trong giới hạn 7 tỷ tham số.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\section{Cấu hình và prompt}
+\label{app:prompt}
+
+\begin{table}[H]
+\centering
+\caption{Tham số cuối cùng.}
+\label{tab:config}
+\begin{tabular}{l>{\raggedright\arraybackslash}p{0.6\linewidth}}
+\toprule
+Tham số & Giá trị \\
+\midrule
+Chia validation & 15\% train, \texttt{random\_state=42} (4294 / 758 câu) \\
+Văn bản nút & tối đa 80 từ; mỗi trường của drug tối đa 40 từ \\
+Bán kính BFS (R3) & 3 bước; giữ 2 loại có xác suất cao nhất \\
+$\beta$, $\gamma$ & 1,0; 0,15 \\
+Ngưỡng topic đáng ngờ & $\geq$ 25 lần trong train và tên không có trong câu \\
+$k$ cho F2 & 5 \\
+Q3 & 3 ứng viên đầu \\
+Q4 & 10 ứng viên, mô tả 30 từ, prompt v2, greedy, batch 8, tối đa 64 token \\
+Q1 & greedy, batch 8, tối đa 128 token \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Prompt Q4 (v2).} Thông điệp hệ thống:
+\begin{verbatim}
+You are a biomedical expert. You answer questions by selecting
+entities from a list of candidates retrieved from a medical
+knowledge graph.
+\end{verbatim}
+Thông điệp người dùng gồm câu hỏi, danh sách ứng viên và chỉ dẫn. Mỗi ứng viên một dòng: văn bản của nút cắt còn 30 từ, kèm quan hệ trực tiếp với topic (nếu có) hoặc số bước tới topic:
+\begin{verbatim}
+Question: <câu hỏi>
+
+Candidates:
+1. <tên> (<loại>). <mô tả> [directly linked to the question's
+   main entity by: <quan hệ>]
+2. <tên> (<loại>). <mô tả> [2 hops from the question's main entity]
+...
+10. ...
+
+Select the candidates that correctly answer the question. Rules:
+- A correct answer must satisfy ALL conditions stated in the question.
+- Prefer specific entities over broad, general categories.
+- The question may have one or many correct answers: select every
+  candidate that fits, but do not select candidates that only seem
+  related.
+Reply with only a JSON list of candidate numbers, for example [2]
+or [1, 5]. Do not explain.
+\end{verbatim}
+
+\paragraph{Prompt Q1.} Thông điệp hệ thống là ``You are a biomedical expert.''; thông điệp người dùng gồm câu hỏi và chỉ dẫn:
+\begin{verbatim}
+Question: <câu hỏi>
+
+Answer the question with the names of the correct biomedical
+entities. Reply with only a JSON list of names, for example
+["aspirin"] or ["EDN1", "EDN2"]. Do not explain.
+\end{verbatim}
+
+\paragraph{Hướng dẫn chạy.} Xem \texttt{README.md} trong repo: chạy lần lượt các notebook \texttt{00} đến \texttt{04} trên Kaggle (GPU T4, Python 3.13).
+
+\end{document}
