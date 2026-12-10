@@ -41,7 +41,10 @@ Chạy lần lượt, mỗi notebook chạy từ trên xuống:
 | 4 | `03-retrieval` | có | `outputs/retrieval_val.csv`, `retrieval_test.csv`, `r3_val_top20.json`, `r3_test_top20.json` |
 | 5 | `04-qa` | có | `outputs/qa_val.csv`, `qa_test.csv`, `raw_Q*_*.json`, `error_groups_test.csv`, `error_labels_B25.csv` |
 
-`04-qa` đọc file ứng viên do `03-retrieval` xuất ra. Trên Kaggle, tải `r3_val_top20.json` và `r3_test_top20.json` lên thành một dataset rồi thêm vào Input của `04-qa`; phần validation đọc theo `CAND_PATH` (sửa theo đường dẫn trong bảng Input), phần test tìm file bằng `glob`. Bước sinh trên test lưu tiến độ sau mỗi batch, nên nếu phiên bị ngắt có thể chạy lại ô đó để tiếp tục.
+**Lưu ý khi chạy `04-qa`.** Notebook này cần GPU cho LLM nhưng không cần KG: nó chỉ đọc danh sách ứng viên do `03-retrieval` xuất ra, gồm `r3_val_top20.json` và `r3_test_top20.json`. Hai file này **có sẵn trong `outputs/` của repo**, nên có thể bỏ qua bước chạy lại `03-retrieval`:
+
+1. Trên Kaggle, tạo một dataset từ hai file `outputs/r3_val_top20.json` và `outputs/r3_test_top20.json`, rồi thêm dataset đó vào phần *Input* của notebook `04-qa`.
+2. Ở ô đầu của mục 1, sửa `CAND_PATH` thành đường dẫn của `r3_val_top20.json` trong dataset vừa thêm. Phần chạy trên test tự tìm `r3_test_top20.json` bằng `glob`, không cần sửa.
 
 ## Cấu hình thực nghiệm
 
