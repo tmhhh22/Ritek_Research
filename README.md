@@ -5,17 +5,17 @@ Mã nguồn và notebook cho bài nghiên cứu trên tập Prime của benchmar
 - **Task 1:** phân tích khám phá dữ liệu (EDA) trên bộ câu hỏi và đồ thị tri thức PrimeKG.
 - **Task 2:** truy hồi đồ thị con (Hit@1, Recall@20, F2) và hỏi đáp (Exact Match, ROUGE-1: P/R/F1).
 
-Báo cáo đầy đủ: `report/main.pdf` (nguồn LaTeX trong `report/`, biên dịch bằng XeLaTeX).
+Báo cáo đầy đủ: `report/2task_report.pdf` (nguồn LaTeX trong `report/`, biên dịch bằng XeLaTeX).
 
 ## Cấu trúc thư mục
 
 ```
 notebooks/
-  00_setup_kg.ipynb      tải PrimeKG (bản xử lý của STaRK), dựng danh sách kề CSR, kiểm tra id
-  01_eda_qa.ipynb        EDA bộ câu hỏi (A1–A6), tách tập validation
-  02_eda_kg.ipynb        EDA đồ thị tri thức (B1–B3)
-  03_retrieval.ipynb     embedding toàn KG, R1/R2/R3, ablation, xuất ứng viên cho QA
-  04_qa.ipynb            Q1–Q4 với Qwen2.5-3B-Instruct, chọn prompt, phân tích lỗi
+  00-setup-kg.ipynb      tải PrimeKG (bản xử lý của STaRK), dựng danh sách kề CSR, kiểm tra id
+  01-eda-qa.ipynb        EDA bộ câu hỏi (A1–A6), tách tập validation
+  02-eda-kg.ipynb        EDA đồ thị tri thức (B1–B3)
+  03-retrieval.ipynb     embedding toàn KG, R1/R2/R3, ablation, xuất ứng viên cho QA
+  04-qa.ipynb            Q1–Q4 với Qwen2.5-3B-Instruct, chọn prompt, phân tích lỗi
 src/metrics.py           Hit@1, Recall@20, F-beta
 outputs/                 kết quả (csv, json) và file trung gian
 report/                  báo cáo LaTeX, PDF và hình
@@ -35,19 +35,19 @@ Chạy lần lượt, mỗi notebook chạy từ trên xuống:
 
 | Bước | Notebook | GPU | Đầu ra chính |
 | --- | --- | --- | --- |
-| 1 | `00_setup_kg` | không | kiểm tra KG (129.375 nút, 8.100.498 cạnh có hướng) |
-| 2 | `01_eda_qa` | không | `figures/a*.png`, `outputs/val_ids.json` |
-| 3 | `02_eda_kg` | không | `figures/b*.png`, `outputs/b3_hops.csv` |
-| 4 | `03_retrieval` | có | `outputs/retrieval_val.csv`, `retrieval_test.csv`, `r3_val_top20.json`, `r3_test_top20.json` |
-| 5 | `04_qa` | có | `outputs/qa_val.csv`, `qa_test.csv`, `raw_Q*_*.json`, `error_groups_test.csv`, `error_labels_B25.csv` |
+| 1 | `00-setup-kg` | không | kiểm tra KG (129.375 nút, 8.100.498 cạnh có hướng) |
+| 2 | `01-eda-qa` | không | `figures/a*.png`, `outputs/val_ids.json` |
+| 3 | `02-eda-kg` | không | `figures/b*.png`, `outputs/b3_hops.csv` |
+| 4 | `03-retrieval` | có | `outputs/retrieval_val.csv`, `retrieval_test.csv`, `r3_val_top20.json`, `r3_test_top20.json` |
+| 5 | `04-qa` | có | `outputs/qa_val.csv`, `qa_test.csv`, `raw_Q*_*.json`, `error_groups_test.csv`, `error_labels_B25.csv` |
 
-`04_qa` đọc file ứng viên do `03_retrieval` xuất ra. Trên Kaggle, tải `r3_val_top20.json` và `r3_test_top20.json` lên thành một dataset rồi thêm vào Input của `04_qa`; phần validation đọc theo `CAND_PATH` (sửa theo đường dẫn trong bảng Input), phần test tìm file bằng `glob`. Bước sinh trên test lưu tiến độ sau mỗi batch, nên nếu phiên bị ngắt có thể chạy lại ô đó để tiếp tục.
+`04-qa` đọc file ứng viên do `03-retrieval` xuất ra. Trên Kaggle, tải `r3_val_top20.json` và `r3_test_top20.json` lên thành một dataset rồi thêm vào Input của `04-qa`; phần validation đọc theo `CAND_PATH` (sửa theo đường dẫn trong bảng Input), phần test tìm file bằng `glob`. Bước sinh trên test lưu tiến độ sau mỗi batch, nên nếu phiên bị ngắt có thể chạy lại ô đó để tiếp tục.
 
 ## Cấu hình thực nghiệm
 
 | Thành phần | Giá trị |
 | --- | --- |
-| Tập validation | 15% train, `random_state=42` (4.294 / 758 câu) |
+| Tập validation | 15% train, `random_state=42` (4294 / 758 câu) |
 | Bộ mã hoá | `BAAI/bge-small-en-v1.5` (33.360.000 tham số), vector chuẩn hoá, tiền tố truy vấn của bge |
 | Văn bản nút | `tên (loại).` + trường mô tả theo loại, tối đa 80 từ |
 | Bộ phân loại loại đáp án | TF-IDF (1–2 gram) + Logistic Regression, đầu vào: câu hỏi + loại topic |
@@ -59,7 +59,7 @@ Chạy lần lượt, mỗi notebook chạy từ trên xuống:
 
 Tổng số tham số mô hình khoảng **3,12 tỷ** (< 7B). Mọi tham số được chọn trên validation; tập test chỉ chạy một lần.
 
-## Kết quả trên tập test (2.801 câu, đơn vị %)
+## Kết quả trên tập test (2801 câu, đơn vị %)
 
 | Truy hồi | Hit@1 | Recall@20 | F2 |
 | --- | --- | --- | --- |
